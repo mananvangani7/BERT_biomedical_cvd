@@ -1,0 +1,1544 @@
+2026-03-11 18:13:03  INFO      ======================================================================
+2026-03-11 18:13:03  INFO      DISEASE NER  v4  —  3 BERT + GLiNER, vote 2/4, streaming output
+2026-03-11 18:13:03  INFO        M1 : pruas/BENT-PubMedBERT-NER-Disease
+2026-03-11 18:13:03  INFO        M2 : OpenMed/OpenMed-NER-DiseaseDetect-BioMed-335M
+2026-03-11 18:13:03  INFO        M3 : alvaroalon2/biobert_diseases_ner  (replaces d4data)
+2026-03-11 18:13:03  INFO        M4 : urchade/gliner_mediumv2.1
+2026-03-11 18:13:03  INFO        Output CSV (live): /home/satyartha.p/Manan/CVD_BERT_phase1/results/disease/disease_NER_BERT3+GLiNER4_threshold2of4_results.csv
+2026-03-11 18:13:03  INFO      ======================================================================
+2026-03-11 18:13:03  INFO      ============================================================
+2026-03-11 18:13:03  INFO      PyTorch version : 2.6.0+cu118
+2026-03-11 18:13:03  INFO      CUDA available  : True
+2026-03-11 18:13:03  INFO      CUDA version    : 11.8
+2026-03-11 18:13:03  INFO        GPU 0: Tesla V100-SXM2-32GB  (34.1 GB)
+2026-03-11 18:13:03  INFO      ============================================================
+2026-03-11 18:13:03  INFO      Loading corpus: /home/satyartha.p/Manan/CVD_BERT_phase1/cvd_testset_25py_preprocessed.csv
+2026-03-11 18:13:03  INFO      Raw corpus shape: (775, 10)
+2026-03-11 18:13:03  INFO      Corpus after dropna: 775 rows
+2026-03-11 18:13:04  INFO      UMLS lookup loaded: 363,485 entries from /home/satyartha.p/Manan/CVD_BERT_phase1/umls_lookups/disease_lookup.json
+2026-03-11 18:13:04  INFO      Loading models …
+2026-03-11 18:13:10  INFO        Loading: pruas/BENT-PubMedBERT-NER-Disease
+2026-03-11 18:13:16  INFO        OK: pruas/BENT-PubMedBERT-NER-Disease
+2026-03-11 18:13:16  INFO        Loading: OpenMed/OpenMed-NER-DiseaseDetect-BioMed-335M
+2026-03-11 18:13:20  INFO        OK: OpenMed/OpenMed-NER-DiseaseDetect-BioMed-335M
+2026-03-11 18:13:20  INFO        Loading: alvaroalon2/biobert_diseases_ner
+2026-03-11 18:13:23  INFO        OK: alvaroalon2/biobert_diseases_ner
+2026-03-11 18:13:23  INFO        Loading GLiNER: urchade/gliner_mediumv2.1
+2026-03-11 18:13:31  INFO        GLiNER OK
+2026-03-11 18:13:31  INFO      All models loaded.
+2026-03-11 18:13:31  INFO      Streaming CSV open (new): /home/satyartha.p/Manan/CVD_BERT_phase1/results/disease/disease_NER_BERT3+GLiNER4_threshold2of4_results.csv
+2026-03-11 18:19:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00000775.jsonl  (775 rows)
+2026-03-11 18:19:56  INFO      Streaming CSV closed: /home/satyartha.p/Manan/CVD_BERT_phase1/results/disease/disease_NER_BERT3+GLiNER4_threshold2of4_results.csv  (775 rows written)
+2026-03-11 18:19:56  INFO        Stats — FINAL:
+2026-03-11 18:19:56  INFO          abstracts_no_entities                        :          5
+2026-03-11 18:19:56  INFO          abstracts_processed                          :        775
+2026-03-11 18:19:56  INFO          abstracts_with_entities                      :        770
+2026-03-11 18:19:56  INFO          entities_accepted                            :      4,535
+2026-03-11 18:19:56  INFO          l1_drop_blocklist                            :        366
+2026-03-11 18:19:56  INFO          l1_drop_empty_after_boundary                 :      1,024
+2026-03-11 18:19:56  INFO          l1_drop_pure_numeric                         :         21
+2026-03-11 18:19:56  INFO          l1_drop_too_short                            :         22
+2026-03-11 18:19:56  INFO          negated_entities                             :      2,380
+2026-03-11 18:19:56  INFO          offset_failures                              :      9,020
+2026-03-11 18:19:56  INFO          umls_resolved                                :      2,489
+2026-03-11 18:19:56  INFO          umls_unresolved                              :      2,046
+2026-03-11 18:19:56  INFO      ================================================================================
+2026-03-11 18:19:56  INFO      RANDOM SAMPLE — DISEASE  (10 of 775 rows)
+2026-03-11 18:19:56  INFO      ================================================================================
+2026-03-11 18:19:56  INFO        PMID    : 22414884
+2026-03-11 18:19:56  INFO        Year    : 2012
+2026-03-11 18:19:56  INFO        Journal : Seminars in perinatology
+2026-03-11 18:19:56  INFO        Title   : Managing the patent ductus arteriosus in the premature neonate: a new look at what we thought we kne
+2026-03-11 18:19:56  INFO        disease_m1_raw                          : of the ductus arteriosus(0.69); patent(0.98); ductus arteriosus closure(0.83); the ductus arteriosus(0.74)
+2026-03-11 18:19:56  INFO        disease_m2_raw                          : patency of the ductus arteriosus(0.87); patent ductus arteriosus(0.96); patency of the ductus arteriosus(0.76); prematur
+2026-03-11 18:19:56  INFO        disease_m3_raw                          : Over recent years, the clinical approach to patency of the ductus arteriosus in the premature neonate has been the subje
+2026-03-11 18:19:56  INFO        disease_gliner_raw                      : nan
+2026-03-11 18:19:56  INFO        disease_accepted_raw                    : Over recent years, the clinical approach to patency of the ductus arteriosus in the premature neonate has been the subje
+2026-03-11 18:19:56  INFO        disease_accepted_normalized             : Over recent years, the clinical approach to patency of the ductus arteriosus in the premature neonate has been the subje
+2026-03-11 18:19:56  INFO        disease_confidence_scores               : Over recent years, the clinical approach to patency of the ductus arteriosus in the premature neonate has been the subje
+2026-03-11 18:19:56  INFO        disease_umls_cui                        : nan
+2026-03-11 18:19:56  INFO        disease_umls_canonical                  : nan
+2026-03-11 18:19:56  INFO        disease_negated                         : nan
+2026-03-11 18:19:56  INFO        disease_vote_distribution               : 2/4=2; 3/4=2
+2026-03-11 18:19:56  INFO        disease_total_extracted                 : 4
+2026-03-11 18:19:56  INFO        disease_total_accepted                  : 4
+2026-03-11 18:19:56  INFO        offset_failures                         : closure. The pros and cons of prophylactic vs therapeutic indomethacin, of early vs late therapy, of high - vs low - dos
+2026-03-11 18:19:56  INFO        processing_notes                        : nan
+2026-03-11 18:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:19:56  INFO        PMID    : 36622338
+2026-03-11 18:19:56  INFO        Year    : 2023
+2026-03-11 18:19:56  INFO        Journal : Blood advances
+2026-03-11 18:19:56  INFO        Title   : Comorbidities in transplant recipients with acute myeloid leukemia receiving low-intensity condition
+2026-03-11 18:19:56  INFO        disease_m1_raw                          : acute(0.99); myeloid leukemia(0.99); arrhythmia(0.83); valvular(0.91); disease(0.89); psychiatric(0.95); disease(0.94); 
+2026-03-11 18:19:56  INFO        disease_m2_raw                          : acute myeloid leukemia(0.97); cardiac comorbidity(0.94); arrhythmia(0.96); valvular disease(0.96); psychiatric disease(0
+2026-03-11 18:19:56  INFO        disease_m3_raw                          : Older age and a high burden of comorbidities often drive the selection of low - intensity conditioning regimens in allog
+2026-03-11 18:19:56  INFO        disease_gliner_raw                      : nan
+2026-03-11 18:19:56  INFO        disease_accepted_raw                    : acute myeloid leukemia; arrhythmia; valvular disease; psychiatric disease; pulmonary dysfunction; cardiac, psychiatric, 
+2026-03-11 18:19:56  INFO        disease_accepted_normalized             : acute myeloid leukemia; arrhythmia; valvular disease; psychiatric disease; pulmonary dysfunction; cardiac, psychiatric, 
+2026-03-11 18:19:56  INFO        disease_confidence_scores               : acute myeloid leukemia:0.750; arrhythmia:0.750; valvular disease:0.750; psychiatric disease:0.750; pulmonary dysfunction
+2026-03-11 18:19:56  INFO        disease_umls_cui                        : acute myeloid leukemia=C0023467; arrhythmia=C0003811; psychiatric disease=C0004936; pulmonary dysfunction=C1709770
+2026-03-11 18:19:56  INFO        disease_umls_canonical                  : acute myeloid leukemia=Acute myeloid leukemia; arrhythmia=Cardiac arrhythmia; psychiatric disease=Mental disorder; pulmo
+2026-03-11 18:19:56  INFO        disease_negated                         : NRM|1409:1412; In a combined model|1412:1434
+2026-03-11 18:19:56  INFO        disease_vote_distribution               : 1/4=15; 2/4=1; 3/4=6
+2026-03-11 18:19:56  INFO        disease_total_extracted                 : 22
+2026-03-11 18:19:56  INFO        disease_total_accepted                  : 7
+2026-03-11 18:19:56  INFO        offset_failures                         : cardiac comorbidity(m1) | Older age and a high burden of comorbidities often drive the selection of low - intensity cond
+2026-03-11 18:19:56  INFO        processing_notes                        : nan
+2026-03-11 18:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:19:56  INFO        PMID    : 18705251
+2026-03-11 18:19:56  INFO        Year    : 2008
+2026-03-11 18:19:56  INFO        Journal : Journal of the Indian Medical Association
+2026-03-11 18:19:56  INFO        Title   : Prevalence of hypertension in patients with new onset type 2 diabetes mellitus.
+2026-03-11 18:19:56  INFO        disease_m1_raw                          : hypertension(0.98); type(0.99); 2 diabetes mellitus(0.99); type(0.99); 2 diabetes mellitus(0.99); hypertension(0.98); di
+2026-03-11 18:19:56  INFO        disease_m2_raw                          : hypertension(0.96); type 2 diabetes mellitus(0.96); type 2 diabetes mellitus(0.96); hypertension(0.96); diabetes(0.94); 
+2026-03-11 18:19:56  INFO        disease_m3_raw                          : This study was conducted to find out the prevalence of(1.00); hypertension(1.00); in newly diagnosed patients with(1.00)
+2026-03-11 18:19:56  INFO        disease_gliner_raw                      : hypertension(0.54); hypertension(0.51); hypertension(0.57); cardiac hypertrophy(0.52); hypertension(0.50)
+2026-03-11 18:19:56  INFO        disease_accepted_raw                    : hypertension; type 2 diabetes mellitus; type 2 diabetes mellitus; diabetes; related complications. Overall 42% (210/500)
+2026-03-11 18:19:56  INFO        disease_accepted_normalized             : hypertension; type 2 diabetes mellitus; type 2 diabetes mellitus; diabetes; related complications. Overall 42% (210/500)
+2026-03-11 18:19:56  INFO        disease_confidence_scores               : hypertension:1.000; type 2 diabetes mellitus:0.750; type 2 diabetes mellitus:0.750; diabetes:0.750; related complication
+2026-03-11 18:19:56  INFO        disease_umls_cui                        : hypertension=C0020538; type 2 diabetes mellitus=C0011860; type 2 diabetes mellitus=C0011860; diabetes=C0011849; ventricu
+2026-03-11 18:19:56  INFO        disease_umls_canonical                  : hypertension=Hypertensive disorder; type 2 diabetes mellitus=Type 2 diabetes mellitus; type 2 diabetes mellitus=Type 2 d
+2026-03-11 18:19:56  INFO        disease_negated                         : nan
+2026-03-11 18:19:56  INFO        disease_vote_distribution               : 1/4=14; 2/4=1; 3/4=7; 4/4=2
+2026-03-11 18:19:56  INFO        disease_total_extracted                 : 24
+2026-03-11 18:19:56  INFO        disease_total_accepted                  : 10
+2026-03-11 18:19:56  INFO        offset_failures                         : Five hundred patients ( 229 men and 271 women ) with(m2) | related complications. Overall 42 % ( 210 / 500 ) of the pati
+2026-03-11 18:19:56  INFO        processing_notes                        : nan
+2026-03-11 18:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:19:56  INFO        PMID    : 39978275
+2026-03-11 18:19:56  INFO        Year    : 2025
+2026-03-11 18:19:56  INFO        Journal : Phytomedicine : international journal of phytotherapy and ph
+2026-03-11 18:19:56  INFO        Title   : Effect of Qishen Yiqi dripping pills on the classification of ejection fraction in patients with isc
+2026-03-11 18:19:56  INFO        disease_m1_raw                          : heart(0.99); failure(0.99); hf(0.99); hf(0.97); ischaemic(0.91); hf(0.96); ihf(0.93); ihf(0.98); ihf(0.94); hfref(0.61);
+2026-03-11 18:19:56  INFO        disease_m2_raw                          : heart failure(0.97); hf(0.96); hf(0.96); ischaemic hf(0.89); ihf(0.97); ihf(0.97); ihf(0.97); hfref(0.49); hfref(0.59); 
+2026-03-11 18:19:56  INFO        disease_m3_raw                          : In patients with(1.00); heart failure(1.00); ((1.00); HF(1.00); ), improved left ventricular ejection fraction ( LVEF ) 
+2026-03-11 18:19:56  INFO        disease_gliner_raw                      : heart failure(0.56); HF(0.62); HF(0.68); HF(0.71); HF(0.63); HF(0.68); malignant arrhythmias(0.63)
+2026-03-11 18:19:56  INFO        disease_accepted_raw                    : heart failure; HF; IHF; HFrEF; HFpEF; unstable angina; stroke; malignant arrhythmias; HFmEF; HFmrEF
+2026-03-11 18:19:56  INFO        disease_accepted_normalized             : heart failure; HF; IHF; HFrEF; HFpEF; unstable angina; stroke; malignant arrhythmias; HFmEF; HFmrEF
+2026-03-11 18:19:56  INFO        disease_confidence_scores               : heart failure:1.000; HF:1.000; IHF:0.750; HFrEF:0.750; HFpEF:0.500; unstable angina:0.750; stroke:0.750; malignant arrhy
+2026-03-11 18:19:56  INFO        disease_umls_cui                        : heart failure=C0018801; unstable angina=C0002965; stroke=C0038454
+2026-03-11 18:19:56  INFO        disease_umls_canonical                  : heart failure=Heart failure; unstable angina=Impending infarction; stroke=Cerebrovascular accident
+2026-03-11 18:19:56  INFO        disease_negated                         : nan
+2026-03-11 18:19:56  INFO        disease_vote_distribution               : 1/4=24; 2/4=2; 3/4=5; 4/4=3
+2026-03-11 18:19:56  INFO        disease_total_extracted                 : 34
+2026-03-11 18:19:56  INFO        disease_total_accepted                  : 10
+2026-03-11 18:19:56  INFO        offset_failures                         : hf(m0) | hf(m0) | hf(m0) | ihf(m0) | ihf(m0) | ihf(m0) | hfref(m0) | hfpef(m0) | hfpef(m0) | hf(m0) | heart(m0) | failur
+2026-03-11 18:19:56  INFO        processing_notes                        : nan
+2026-03-11 18:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:19:56  INFO        PMID    : 19626486
+2026-03-11 18:19:56  INFO        Year    : 2009
+2026-03-11 18:19:56  INFO        Journal : Annals of medicine
+2026-03-11 18:19:56  INFO        Title   : Detection of non-ST-elevation myocardial infarction using magnetocardiogram: new information from sp
+2026-03-11 18:19:56  INFO        disease_m1_raw                          : non(0.75); - st - segment elevation myocardial infarction(0.76); nstemi(0.90); nstemi(0.87); nstemi(0.85); nstemi(0.78);
+2026-03-11 18:19:56  INFO        disease_m2_raw                          : myocardial infarction(0.96); nstemi(0.87); nstemi(0.87); nstemi(0.88); nstemi(0.86); myocardial infarction(0.96); ischem
+2026-03-11 18:19:56  INFO        disease_m3_raw                          : Non - ST - segment elevation(1.00); myocardial infarction(1.00); ((1.00); NSTEMI(1.00); ) cannot be easily detected in t
+2026-03-11 18:19:56  INFO        disease_gliner_raw                      : nan
+2026-03-11 18:19:56  INFO        disease_accepted_raw                    : Non-ST-segment elevation; myocardial infarction; NSTEMI; myocardial infarction; ischemic
+2026-03-11 18:19:56  INFO        disease_accepted_normalized             : Non-ST-segment elevation; myocardial infarction; NSTEMI; myocardial infarction; ischemic
+2026-03-11 18:19:56  INFO        disease_confidence_scores               : Non-ST-segment elevation:0.500; myocardial infarction:0.750; NSTEMI:0.750; myocardial infarction:0.750; ischemic:0.750
+2026-03-11 18:19:56  INFO        disease_umls_cui                        : myocardial infarction=C0027051; NSTEMI=C4255010; myocardial infarction=C0027051
+2026-03-11 18:19:56  INFO        disease_umls_canonical                  : myocardial infarction=Myocardial infarction; NSTEMI=non-st elevated myocardial infarction; myocardial infarction=Myocard
+2026-03-11 18:19:56  INFO        disease_negated                         : nan
+2026-03-11 18:19:56  INFO        disease_vote_distribution               : 1/4=7; 2/4=1; 3/4=4
+2026-03-11 18:19:56  INFO        disease_total_extracted                 : 12
+2026-03-11 18:19:56  INFO        disease_total_accepted                  : 5
+2026-03-11 18:19:56  INFO        offset_failures                         : non(m0) | st - segment elevation myocardial infarction(m0) | nstemi(m0) | nstemi(m0) | nstemi(m0) | nstemi(m0) | nstemi(
+2026-03-11 18:19:56  INFO        processing_notes                        : nan
+2026-03-11 18:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:19:56  INFO        PMID    : 27768204
+2026-03-11 18:19:56  INFO        Year    : 2016
+2026-03-11 18:19:56  INFO        Journal : The International journal of artificial organs
+2026-03-11 18:19:56  INFO        Title   : In vitro performance investigation of SynCardia™ Freedom® driver via patient simulator mock loop.
+2026-03-11 18:19:56  INFO        disease_m1_raw                          : heart(0.89); failure(0.98); dyspnea(0.85); pulmonary(0.87); edema(0.88)
+2026-03-11 18:19:56  INFO        disease_m2_raw                          : heart failure(0.96); dyspnea(0.95); pulmonary edema(0.96)
+2026-03-11 18:19:56  INFO        disease_m3_raw                          : The gold standard therapy for patients with advanced(1.00); heart failure(1.00); is heart transplant. The gap between do
+2026-03-11 18:19:56  INFO        disease_gliner_raw                      : nan
+2026-03-11 18:19:56  INFO        disease_accepted_raw                    : heart failure; dyspnea; pulmonary edema
+2026-03-11 18:19:56  INFO        disease_accepted_normalized             : heart failure; dyspnea; pulmonary edema
+2026-03-11 18:19:56  INFO        disease_confidence_scores               : heart failure:0.750; dyspnea:0.750; pulmonary edema:0.750
+2026-03-11 18:19:56  INFO        disease_umls_cui                        : heart failure=C0018801; dyspnea=C0013404; pulmonary edema=C0034063
+2026-03-11 18:19:56  INFO        disease_umls_canonical                  : heart failure=Heart failure; dyspnea=Dyspnea; pulmonary edema=Pulmonary edema
+2026-03-11 18:19:56  INFO        disease_negated                         : nan
+2026-03-11 18:19:56  INFO        disease_vote_distribution               : 1/4=6; 3/4=3
+2026-03-11 18:19:56  INFO        disease_total_extracted                 : 9
+2026-03-11 18:19:56  INFO        disease_total_accepted                  : 3
+2026-03-11 18:19:56  INFO        offset_failures                         : is heart transplant. The gap between donors and patients in waiting lists promoted the development of circulatory suppor
+2026-03-11 18:19:56  INFO        processing_notes                        : nan
+2026-03-11 18:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:19:56  INFO        PMID    : 38823669
+2026-03-11 18:19:56  INFO        Year    : 2024
+2026-03-11 18:19:56  INFO        Journal : Heart rhythm
+2026-03-11 18:19:56  INFO        Title   : Prevalence and predictors of mitral annular disjunction and ventricular ectopy in mitral valve prola
+2026-03-11 18:19:56  INFO        disease_m1_raw                          : mitral(0.90); annular disjunction(0.93); mad(0.80); ventricular(0.91); arrhythmia(0.93); mitral(0.99); valve prolapse(0.
+2026-03-11 18:19:56  INFO        disease_m2_raw                          : mitral annular disjunction(0.95); mad(0.89); ventricular arrhythmia(0.97); mitral valve prolapse(0.96); mvp(0.77); mad(0
+2026-03-11 18:19:56  INFO        disease_m3_raw                          : Mitral annular disjunction(0.99); ((1.00); MAD(1.00); ) is associated with(1.00); ventricular arrhythmia(1.00); in(1.00)
+2026-03-11 18:19:56  INFO        disease_gliner_raw                      : heart failure(0.76)
+2026-03-11 18:19:56  INFO        disease_accepted_raw                    : Mitral annular disjunction; MAD; ventricular arrhythmia; mitral valve prolapse; MVP; bileaflet prolapse; myxomatous valv
+2026-03-11 18:19:56  INFO        disease_accepted_normalized             : Mitral annular disjunction; MAD; ventricular arrhythmia; mitral valve prolapse; MVP; bileaflet prolapse; myxomatous valv
+2026-03-11 18:19:56  INFO        disease_confidence_scores               : Mitral annular disjunction:0.750; MAD:0.750; ventricular arrhythmia:0.750; mitral valve prolapse:0.750; MVP:0.750; bilea
+2026-03-11 18:19:56  INFO        disease_umls_cui                        : ventricular arrhythmia=C0085612; mitral valve prolapse=C0026267; MVP=C0026267; heart failure=C0018801; coronary artery d
+2026-03-11 18:19:56  INFO        disease_umls_canonical                  : ventricular arrhythmia=Ventricular arrhythmia; mitral valve prolapse=Mitral valve prolapse syndrome; MVP=Mitral valve pr
+2026-03-11 18:19:56  INFO        disease_negated                         : hypertension|890:902; hypertension|890:902; hypertension|890:902; 2. 00 [ 1. 21 - 3. 32 ] ; P =. 007 ), electrocardiogra
+2026-03-11 18:19:56  INFO        disease_vote_distribution               : 1/4=24; 2/4=1; 3/4=9; 4/4=1
+2026-03-11 18:19:56  INFO        disease_total_extracted                 : 35
+2026-03-11 18:19:56  INFO        disease_total_accepted                  : 11
+2026-03-11 18:19:56  INFO        offset_failures                         : mitral(m0) | mad(m0) | mvp(m0) | mad(m0) | mvp(m0) | mvp(m0) | mvp(m0) | mad(m0) | mvp(m0) | mad(m0) | mad(m0) | cfve(m0
+2026-03-11 18:19:56  INFO        processing_notes                        : nan
+2026-03-11 18:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:19:56  INFO        PMID    : 12933343
+2026-03-11 18:19:56  INFO        Year    : 2003
+2026-03-11 18:19:56  INFO        Journal : American journal of physiology. Heart and circulatory physio
+2026-03-11 18:19:56  INFO        Title   : Disruption of cardiac Ena-VASP protein localization in intercalated disks causes dilated cardiomyopa
+2026-03-11 18:19:56  INFO        disease_m1_raw                          : dilated(0.96); cardiomyopathy(0.98); hypertrophy(0.49); bradycardia(0.93)
+2026-03-11 18:19:56  INFO        disease_m2_raw                          : dilated cardiomyopathy(0.96); myocyte hypertrophy(0.74); bradycardia(0.95)
+2026-03-11 18:19:56  INFO        disease_m3_raw                          : Vasodilator - stimulated phosphoprotein ( VASP ) and mammalian enabled ( Mena ) are actin cytoskeleton and signaling mod
+2026-03-11 18:19:56  INFO        disease_gliner_raw                      : dilated cardiomyopathy(0.82)
+2026-03-11 18:19:56  INFO        disease_accepted_raw                    : dilated cardiomyopathy; hypertrophy; bradycardia
+2026-03-11 18:19:56  INFO        disease_accepted_normalized             : dilated cardiomyopathy; hypertrophy; bradycardia
+2026-03-11 18:19:56  INFO        disease_confidence_scores               : dilated cardiomyopathy:1.000; hypertrophy:0.750; bradycardia:0.750
+2026-03-11 18:19:56  INFO        disease_umls_cui                        : dilated cardiomyopathy=C0007193; hypertrophy=C0020564; bradycardia=C3812171
+2026-03-11 18:19:56  INFO        disease_umls_canonical                  : dilated cardiomyopathy=Dilated cardiomyopathy; hypertrophy=Hypertrophy; bradycardia=Bradycardia by ECG Finding
+2026-03-11 18:19:56  INFO        disease_negated                         : nan
+2026-03-11 18:19:56  INFO        disease_vote_distribution               : 1/4=5; 3/4=2; 4/4=1
+2026-03-11 18:19:56  INFO        disease_total_extracted                 : 8
+2026-03-11 18:19:56  INFO        disease_total_accepted                  : 3
+2026-03-11 18:19:56  INFO        offset_failures                         : Vasodilator - stimulated phosphoprotein ( VASP ) and mammalian enabled ( Mena ) are actin cytoskeleton and signaling mod
+2026-03-11 18:19:56  INFO        processing_notes                        : nan
+2026-03-11 18:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:19:56  INFO        PMID    : 10577995
+2026-03-11 18:19:56  INFO        Year    : 1999
+2026-03-11 18:19:56  INFO        Journal : Circulation
+2026-03-11 18:19:56  INFO        Title   : Improvement in exercise tolerance and symptoms of congestive heart failure during treatment with can
+2026-03-11 18:19:56  INFO        disease_m1_raw                          : congestive(0.98); heart failure(0.98); chf(0.99); chf(0.98); chf(0.99); dyspnea(0.76); dyspnea(0.83); fatigue(0.52); chf
+2026-03-11 18:19:56  INFO        disease_m2_raw                          : congestive heart failure(0.96); chf(0.96); chf(0.96); chf(0.96); dyspnea(0.95); fatigue(0.87); dyspnea(0.96); fatigue(0.
+2026-03-11 18:19:56  INFO        disease_m3_raw                          : The renin - angiotensin system plays an important part in the pathogenesis of(1.00); congestive heart failure(1.00); ((1
+2026-03-11 18:19:56  INFO        disease_gliner_raw                      : congestive heart failure(0.70); CHF(0.62); CHF(0.65); CHF(0.65); CHF(0.56)
+2026-03-11 18:19:56  INFO        disease_accepted_raw                    : congestive heart failure; CHF; Dyspnea; Fatigue
+2026-03-11 18:19:56  INFO        disease_accepted_normalized             : congestive heart failure; CHF; Dyspnea; Fatigue
+2026-03-11 18:19:56  INFO        disease_confidence_scores               : congestive heart failure:1.000; CHF:1.000; Dyspnea:0.750; Fatigue:0.500
+2026-03-11 18:19:56  INFO        disease_umls_cui                        : congestive heart failure=C0018802; CHF=C0018802; Dyspnea=C0013404; Fatigue=C0015672
+2026-03-11 18:19:56  INFO        disease_umls_canonical                  : congestive heart failure=Congestive heart failure; CHF=Congestive heart failure; Dyspnea=Dyspnea; Fatigue=Fatigue
+2026-03-11 18:19:56  INFO        disease_negated                         : nan
+2026-03-11 18:19:56  INFO        disease_vote_distribution               : 1/4=8; 2/4=1; 3/4=1; 4/4=2
+2026-03-11 18:19:56  INFO        disease_total_extracted                 : 12
+2026-03-11 18:19:56  INFO        disease_total_accepted                  : 4
+2026-03-11 18:19:56  INFO        offset_failures                         : chf(m0) | chf(m0) | chf(m0) | dyspnea(m0) | dyspnea(m0) | fatigue(m0) | chf(m0) | chf(m1) | chf(m1) | chf(m1) | dyspnea(
+2026-03-11 18:19:56  INFO        processing_notes                        : nan
+2026-03-11 18:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:19:56  INFO        PMID    : 26385102
+2026-03-11 18:19:56  INFO        Year    : 2015
+2026-03-11 18:19:56  INFO        Journal : BMC cardiovascular disorders
+2026-03-11 18:19:56  INFO        Title   : Recurrent acute coronary syndrome and restenosis after percutaneous coronary intervention in a patie
+2026-03-11 18:19:56  INFO        disease_m1_raw                          : acute(0.98); coronary syndrome(0.97); acs(0.97); idiopathic(0.99); thrombocytopenic purpura(0.99); itp(1.00); bleeding(0
+2026-03-11 18:19:56  INFO        disease_m2_raw                          : acute coronary syndrome(0.96); acs(0.96); idiopathic thrombocytopenic purpura(0.96); itp(0.96); bleeding disorder(0.95);
+2026-03-11 18:19:56  INFO        disease_m3_raw                          : Platelets play a pivotal role in the pathogenesis of(1.00); acute coronary syndrome(0.99); ((1.00); ACS(1.00); ) and acu
+2026-03-11 18:19:56  INFO        disease_gliner_raw                      : acute coronary syndrome(0.63); Idiopathic thrombocytopenic purpura(0.57)
+2026-03-11 18:19:56  INFO        disease_accepted_raw                    : acute coronary syndrome; ACS; Idiopathic thrombocytopenic purpura; ITP; bleeding disorder; acute myocardial infarction; 
+2026-03-11 18:19:56  INFO        disease_accepted_normalized             : acute coronary syndrome; ACS; Idiopathic thrombocytopenic purpura; ITP; bleeding disorder; acute myocardial infarction; 
+2026-03-11 18:19:56  INFO        disease_confidence_scores               : acute coronary syndrome:1.000; ACS:0.750; Idiopathic thrombocytopenic purpura:1.000; ITP:0.750; bleeding disorder:0.750;
+2026-03-11 18:19:56  INFO        disease_umls_cui                        : acute coronary syndrome=C0948089; Idiopathic thrombocytopenic purpura=C0398650; ITP=C0398650; bleeding disorder=C1458140
+2026-03-11 18:19:56  INFO        disease_umls_canonical                  : acute coronary syndrome=Acute coronary syndrome; Idiopathic thrombocytopenic purpura=Primary Immune Thrombocytopenia; IT
+2026-03-11 18:19:56  INFO        disease_negated                         : restenosis|1555:1565; restenosis|1555:1565; restenosis|1555:1565; after the third PCI. We reviewed all the cases in the 
+2026-03-11 18:19:56  INFO        disease_vote_distribution               : 1/4=16; 3/4=5; 4/4=2
+2026-03-11 18:19:56  INFO        disease_total_extracted                 : 23
+2026-03-11 18:19:56  INFO        disease_total_accepted                  : 7
+2026-03-11 18:19:56  INFO        offset_failures                         : acs(m0) | idiopathic(m0) | itp(m0) | acs(m0) | itp(m0) | acs(m0) | itp(m0) | itp(m0) | acs(m0) | acs(m0) | itp(m0) | acs
+2026-03-11 18:19:56  INFO        processing_notes                        : nan
+2026-03-11 18:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:19:56  INFO      ================================================================================
+2026-03-11 18:19:56  INFO      disease_ner.py COMPLETE
+2026-03-11 18:31:28  INFO      ======================================================================
+2026-03-11 18:31:28  INFO      DISEASE NER  v4  —  3 BERT + GLiNER, vote 2/4, streaming output
+2026-03-11 18:31:28  INFO        M1 : pruas/BENT-PubMedBERT-NER-Disease
+2026-03-11 18:31:28  INFO        M2 : OpenMed/OpenMed-NER-DiseaseDetect-BioMed-335M
+2026-03-11 18:31:28  INFO        M3 : alvaroalon2/biobert_diseases_ner  (replaces d4data)
+2026-03-11 18:31:28  INFO        M4 : urchade/gliner_mediumv2.1
+2026-03-11 18:31:28  INFO        Output CSV (live): /home/satyartha.p/Manan/CVD_BERT_phase1/results/disease/disease_NER_BERT3+GLiNER4_threshold2of4_results.csv
+2026-03-11 18:31:28  INFO      ======================================================================
+2026-03-11 18:31:28  INFO      ============================================================
+2026-03-11 18:31:28  INFO      PyTorch version : 2.6.0+cu118
+2026-03-11 18:31:28  INFO      CUDA available  : True
+2026-03-11 18:31:28  INFO      CUDA version    : 11.8
+2026-03-11 18:31:28  INFO        GPU 0: Tesla V100-SXM2-32GB  (34.1 GB)
+2026-03-11 18:31:28  INFO      ============================================================
+2026-03-11 18:31:28  INFO      Loading corpus: /home/satyartha.p/Manan/CVD_BERT_phase1/cvd_preprocessed.csv
+2026-03-11 18:31:39  INFO      Raw corpus shape: (584342, 10)
+2026-03-11 18:31:40  INFO      Corpus after dropna: 584,342 rows
+2026-03-11 18:31:41  INFO      UMLS lookup loaded: 363,485 entries from /home/satyartha.p/Manan/CVD_BERT_phase1/umls_lookups/disease_lookup.json
+2026-03-11 18:31:41  INFO      Loading models …
+2026-03-11 18:31:47  INFO        Loading: pruas/BENT-PubMedBERT-NER-Disease
+2026-03-11 18:31:50  INFO        OK: pruas/BENT-PubMedBERT-NER-Disease
+2026-03-11 18:31:50  INFO        Loading: OpenMed/OpenMed-NER-DiseaseDetect-BioMed-335M
+2026-03-11 18:31:53  INFO        OK: OpenMed/OpenMed-NER-DiseaseDetect-BioMed-335M
+2026-03-11 18:31:53  INFO        Loading: alvaroalon2/biobert_diseases_ner
+2026-03-11 18:31:56  INFO        OK: alvaroalon2/biobert_diseases_ner
+2026-03-11 18:31:56  INFO        Loading GLiNER: urchade/gliner_mediumv2.1
+2026-03-11 18:32:03  INFO        GLiNER OK
+2026-03-11 18:32:03  INFO      All models loaded.
+2026-03-11 18:32:03  INFO      Streaming CSV open (new): /home/satyartha.p/Manan/CVD_BERT_phase1/results/disease/disease_NER_BERT3+GLiNER4_threshold2of4_results.csv
+2026-03-11 18:47:50  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00002000.jsonl  (2000 rows)
+2026-03-11 19:03:33  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00004000.jsonl  (2000 rows)
+2026-03-11 19:19:08  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00006000.jsonl  (2000 rows)
+2026-03-11 19:35:16  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00008000.jsonl  (2000 rows)
+2026-03-11 19:51:05  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00010000.jsonl  (2000 rows)
+2026-03-11 19:51:05  INFO        Stats — 10,000 abstracts:
+2026-03-11 19:51:05  INFO          abstracts_no_entities                        :         45
+2026-03-11 19:51:05  INFO          abstracts_processed                          :     10,000
+2026-03-11 19:51:05  INFO          abstracts_with_entities                      :      9,955
+2026-03-11 19:51:05  INFO          entities_accepted                            :     53,747
+2026-03-11 19:51:05  INFO          l1_drop_blocklist                            :      3,658
+2026-03-11 19:51:05  INFO          l1_drop_empty_after_boundary                 :      8,284
+2026-03-11 19:51:05  INFO          l1_drop_pure_numeric                         :        247
+2026-03-11 19:51:05  INFO          l1_drop_too_short                            :        593
+2026-03-11 19:51:05  INFO          negated_entities                             :     34,298
+2026-03-11 19:51:05  INFO          offset_failures                              :     76,141
+2026-03-11 19:51:05  INFO          umls_resolved                                :     29,416
+2026-03-11 19:51:05  INFO          umls_unresolved                              :     24,331
+2026-03-11 20:06:59  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00012000.jsonl  (2000 rows)
+2026-03-11 20:23:17  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00014000.jsonl  (2000 rows)
+2026-03-11 20:39:36  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00016000.jsonl  (2000 rows)
+2026-03-11 20:55:51  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00018000.jsonl  (2000 rows)
+2026-03-11 21:12:05  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00020000.jsonl  (2000 rows)
+2026-03-11 21:12:05  INFO        Stats — 20,000 abstracts:
+2026-03-11 21:12:05  INFO          abstracts_no_entities                        :        107
+2026-03-11 21:12:05  INFO          abstracts_processed                          :     20,000
+2026-03-11 21:12:05  INFO          abstracts_with_entities                      :     19,893
+2026-03-11 21:12:05  INFO          entities_accepted                            :    108,205
+2026-03-11 21:12:05  INFO          l1_drop_blocklist                            :      7,482
+2026-03-11 21:12:05  INFO          l1_drop_empty_after_boundary                 :     17,102
+2026-03-11 21:12:05  INFO          l1_drop_pure_numeric                         :        508
+2026-03-11 21:12:05  INFO          l1_drop_too_short                            :      1,156
+2026-03-11 21:12:05  INFO          negated_entities                             :     68,085
+2026-03-11 21:12:05  INFO          offset_failures                              :    152,616
+2026-03-11 21:12:05  INFO          umls_resolved                                :     58,691
+2026-03-11 21:12:05  INFO          umls_unresolved                              :     49,514
+2026-03-11 21:28:54  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00022000.jsonl  (2000 rows)
+2026-03-11 21:45:15  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00024000.jsonl  (2000 rows)
+2026-03-11 22:01:29  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00026000.jsonl  (2000 rows)
+2026-03-11 22:18:07  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00028000.jsonl  (2000 rows)
+2026-03-11 22:34:40  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00030000.jsonl  (2000 rows)
+2026-03-11 22:34:40  INFO        Stats — 30,000 abstracts:
+2026-03-11 22:34:40  INFO          abstracts_no_entities                        :        179
+2026-03-11 22:34:40  INFO          abstracts_processed                          :     30,000
+2026-03-11 22:34:40  INFO          abstracts_with_entities                      :     29,821
+2026-03-11 22:34:40  INFO          entities_accepted                            :    162,813
+2026-03-11 22:34:40  INFO          l1_drop_blocklist                            :     11,328
+2026-03-11 22:34:40  INFO          l1_drop_empty_after_boundary                 :     26,274
+2026-03-11 22:34:40  INFO          l1_drop_pure_numeric                         :        778
+2026-03-11 22:34:40  INFO          l1_drop_too_short                            :      1,741
+2026-03-11 22:34:40  INFO          negated_entities                             :    101,084
+2026-03-11 22:34:40  INFO          offset_failures                              :    232,083
+2026-03-11 22:34:40  INFO          umls_resolved                                :     88,270
+2026-03-11 22:34:40  INFO          umls_unresolved                              :     74,543
+2026-03-11 22:51:06  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00032000.jsonl  (2000 rows)
+2026-03-11 23:07:47  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00034000.jsonl  (2000 rows)
+2026-03-11 23:24:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00036000.jsonl  (2000 rows)
+2026-03-11 23:41:38  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00038000.jsonl  (2000 rows)
+2026-03-11 23:57:28  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00040000.jsonl  (2000 rows)
+2026-03-11 23:57:28  INFO        Stats — 40,000 abstracts:
+2026-03-11 23:57:28  INFO          abstracts_no_entities                        :        242
+2026-03-11 23:57:28  INFO          abstracts_processed                          :     40,000
+2026-03-11 23:57:28  INFO          abstracts_with_entities                      :     39,758
+2026-03-11 23:57:28  INFO          entities_accepted                            :    218,142
+2026-03-11 23:57:28  INFO          l1_drop_blocklist                            :     15,382
+2026-03-11 23:57:28  INFO          l1_drop_empty_after_boundary                 :     35,493
+2026-03-11 23:57:28  INFO          l1_drop_pure_numeric                         :        962
+2026-03-11 23:57:28  INFO          l1_drop_too_short                            :      2,397
+2026-03-11 23:57:28  INFO          negated_entities                             :    135,065
+2026-03-11 23:57:28  INFO          offset_failures                              :    314,362
+2026-03-11 23:57:28  INFO          umls_resolved                                :    118,229
+2026-03-11 23:57:28  INFO          umls_unresolved                              :     99,913
+2026-03-12 00:14:28  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00042000.jsonl  (2000 rows)
+2026-03-12 00:30:24  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00044000.jsonl  (2000 rows)
+2026-03-12 00:46:38  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00046000.jsonl  (2000 rows)
+2026-03-12 01:03:07  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00048000.jsonl  (2000 rows)
+2026-03-12 01:19:28  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00050000.jsonl  (2000 rows)
+2026-03-12 01:19:28  INFO        Stats — 50,000 abstracts:
+2026-03-12 01:19:28  INFO          abstracts_no_entities                        :        307
+2026-03-12 01:19:28  INFO          abstracts_processed                          :     50,000
+2026-03-12 01:19:28  INFO          abstracts_with_entities                      :     49,693
+2026-03-12 01:19:28  INFO          entities_accepted                            :    273,131
+2026-03-12 01:19:28  INFO          l1_drop_blocklist                            :     19,504
+2026-03-12 01:19:28  INFO          l1_drop_empty_after_boundary                 :     45,156
+2026-03-12 01:19:28  INFO          l1_drop_pure_numeric                         :      1,165
+2026-03-12 01:19:28  INFO          l1_drop_too_short                            :      3,043
+2026-03-12 01:19:28  INFO          negated_entities                             :    170,424
+2026-03-12 01:19:28  INFO          offset_failures                              :    400,184
+2026-03-12 01:19:28  INFO          umls_resolved                                :    147,750
+2026-03-12 01:19:28  INFO          umls_unresolved                              :    125,381
+2026-03-12 01:36:03  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00052000.jsonl  (2000 rows)
+2026-03-12 01:52:22  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00054000.jsonl  (2000 rows)
+2026-03-12 02:08:59  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00056000.jsonl  (2000 rows)
+2026-03-12 02:26:13  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00058000.jsonl  (2000 rows)
+2026-03-12 02:42:39  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00060000.jsonl  (2000 rows)
+2026-03-12 02:42:39  INFO        Stats — 60,000 abstracts:
+2026-03-12 02:42:39  INFO          abstracts_no_entities                        :        364
+2026-03-12 02:42:39  INFO          abstracts_processed                          :     60,000
+2026-03-12 02:42:39  INFO          abstracts_with_entities                      :     59,636
+2026-03-12 02:42:39  INFO          entities_accepted                            :    329,043
+2026-03-12 02:42:39  INFO          l1_drop_blocklist                            :     23,776
+2026-03-12 02:42:39  INFO          l1_drop_empty_after_boundary                 :     55,180
+2026-03-12 02:42:39  INFO          l1_drop_pure_numeric                         :      1,394
+2026-03-12 02:42:39  INFO          l1_drop_too_short                            :      3,669
+2026-03-12 02:42:39  INFO          negated_entities                             :    203,970
+2026-03-12 02:42:39  INFO          offset_failures                              :    487,413
+2026-03-12 02:42:39  INFO          umls_resolved                                :    177,969
+2026-03-12 02:42:39  INFO          umls_unresolved                              :    151,074
+2026-03-12 02:58:31  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00062000.jsonl  (2000 rows)
+2026-03-12 03:14:39  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00064000.jsonl  (2000 rows)
+2026-03-12 03:30:53  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00066000.jsonl  (2000 rows)
+2026-03-12 03:47:45  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00068000.jsonl  (2000 rows)
+2026-03-12 04:04:16  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00070000.jsonl  (2000 rows)
+2026-03-12 04:04:16  INFO        Stats — 70,000 abstracts:
+2026-03-12 04:04:16  INFO          abstracts_no_entities                        :        418
+2026-03-12 04:04:16  INFO          abstracts_processed                          :     70,000
+2026-03-12 04:04:16  INFO          abstracts_with_entities                      :     69,582
+2026-03-12 04:04:16  INFO          entities_accepted                            :    385,516
+2026-03-12 04:04:16  INFO          l1_drop_blocklist                            :     28,107
+2026-03-12 04:04:16  INFO          l1_drop_empty_after_boundary                 :     65,441
+2026-03-12 04:04:16  INFO          l1_drop_pure_numeric                         :      1,622
+2026-03-12 04:04:16  INFO          l1_drop_too_short                            :      4,393
+2026-03-12 04:04:16  INFO          negated_entities                             :    237,236
+2026-03-12 04:04:16  INFO          offset_failures                              :    576,762
+2026-03-12 04:04:16  INFO          umls_resolved                                :    208,866
+2026-03-12 04:04:16  INFO          umls_unresolved                              :    176,650
+2026-03-12 04:20:51  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00072000.jsonl  (2000 rows)
+2026-03-12 04:37:08  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00074000.jsonl  (2000 rows)
+2026-03-12 04:53:53  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00076000.jsonl  (2000 rows)
+2026-03-12 05:11:11  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00078000.jsonl  (2000 rows)
+2026-03-12 05:27:42  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00080000.jsonl  (2000 rows)
+2026-03-12 05:27:42  INFO        Stats — 80,000 abstracts:
+2026-03-12 05:27:42  INFO          abstracts_no_entities                        :        478
+2026-03-12 05:27:42  INFO          abstracts_processed                          :     80,000
+2026-03-12 05:27:42  INFO          abstracts_with_entities                      :     79,522
+2026-03-12 05:27:42  INFO          entities_accepted                            :    440,659
+2026-03-12 05:27:42  INFO          l1_drop_blocklist                            :     32,427
+2026-03-12 05:27:42  INFO          l1_drop_empty_after_boundary                 :     75,792
+2026-03-12 05:27:42  INFO          l1_drop_pure_numeric                         :      1,780
+2026-03-12 05:27:42  INFO          l1_drop_too_short                            :      5,017
+2026-03-12 05:27:42  INFO          negated_entities                             :    269,279
+2026-03-12 05:27:42  INFO          offset_failures                              :    665,888
+2026-03-12 05:27:42  INFO          umls_resolved                                :    238,519
+2026-03-12 05:27:42  INFO          umls_unresolved                              :    202,140
+2026-03-12 05:45:52  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00082000.jsonl  (2000 rows)
+2026-03-12 06:03:43  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00084000.jsonl  (2000 rows)
+2026-03-12 06:21:30  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00086000.jsonl  (2000 rows)
+2026-03-12 06:38:35  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00088000.jsonl  (2000 rows)
+2026-03-12 06:54:41  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00090000.jsonl  (2000 rows)
+2026-03-12 06:54:41  INFO        Stats — 90,000 abstracts:
+2026-03-12 06:54:41  INFO          abstracts_no_entities                        :        518
+2026-03-12 06:54:41  INFO          abstracts_processed                          :     90,000
+2026-03-12 06:54:41  INFO          abstracts_with_entities                      :     89,482
+2026-03-12 06:54:41  INFO          entities_accepted                            :    497,387
+2026-03-12 06:54:41  INFO          l1_drop_blocklist                            :     37,038
+2026-03-12 06:54:41  INFO          l1_drop_empty_after_boundary                 :     86,702
+2026-03-12 06:54:41  INFO          l1_drop_pure_numeric                         :      1,969
+2026-03-12 06:54:41  INFO          l1_drop_too_short                            :      5,658
+2026-03-12 06:54:41  INFO          negated_entities                             :    300,241
+2026-03-12 06:54:41  INFO          offset_failures                              :    758,852
+2026-03-12 06:54:41  INFO          umls_resolved                                :    269,321
+2026-03-12 06:54:41  INFO          umls_unresolved                              :    228,066
+2026-03-12 07:11:57  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00092000.jsonl  (2000 rows)
+2026-03-12 07:28:27  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00094000.jsonl  (2000 rows)
+2026-03-12 07:45:07  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00096000.jsonl  (2000 rows)
+2026-03-12 08:01:48  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00098000.jsonl  (2000 rows)
+2026-03-12 08:18:34  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00100000.jsonl  (2000 rows)
+2026-03-12 08:18:34  INFO        Stats — 100,000 abstracts:
+2026-03-12 08:18:34  INFO          abstracts_no_entities                        :        561
+2026-03-12 08:18:34  INFO          abstracts_processed                          :    100,000
+2026-03-12 08:18:34  INFO          abstracts_with_entities                      :     99,439
+2026-03-12 08:18:34  INFO          entities_accepted                            :    553,842
+2026-03-12 08:18:34  INFO          l1_drop_blocklist                            :     41,604
+2026-03-12 08:18:34  INFO          l1_drop_empty_after_boundary                 :     97,915
+2026-03-12 08:18:34  INFO          l1_drop_pure_numeric                         :      2,157
+2026-03-12 08:18:34  INFO          l1_drop_too_short                            :      6,347
+2026-03-12 08:18:34  INFO          negated_entities                             :    333,003
+2026-03-12 08:18:34  INFO          offset_failures                              :    854,447
+2026-03-12 08:18:34  INFO          umls_resolved                                :    300,094
+2026-03-12 08:18:34  INFO          umls_unresolved                              :    253,748
+2026-03-12 08:36:20  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00102000.jsonl  (2000 rows)
+2026-03-12 08:52:39  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00104000.jsonl  (2000 rows)
+2026-03-12 09:10:48  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00106000.jsonl  (2000 rows)
+2026-03-12 09:27:18  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00108000.jsonl  (2000 rows)
+2026-03-12 09:44:58  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00110000.jsonl  (2000 rows)
+2026-03-12 09:44:58  INFO        Stats — 110,000 abstracts:
+2026-03-12 09:44:58  INFO          abstracts_no_entities                        :        604
+2026-03-12 09:44:58  INFO          abstracts_processed                          :    110,000
+2026-03-12 09:44:58  INFO          abstracts_with_entities                      :    109,396
+2026-03-12 09:44:58  INFO          entities_accepted                            :    610,305
+2026-03-12 09:44:58  INFO          l1_drop_blocklist                            :     45,994
+2026-03-12 09:44:58  INFO          l1_drop_empty_after_boundary                 :    109,366
+2026-03-12 09:44:58  INFO          l1_drop_pure_numeric                         :      2,314
+2026-03-12 09:44:58  INFO          l1_drop_too_short                            :      7,025
+2026-03-12 09:44:58  INFO          negated_entities                             :    366,571
+2026-03-12 09:44:58  INFO          offset_failures                              :    952,830
+2026-03-12 09:44:58  INFO          umls_resolved                                :    330,526
+2026-03-12 09:44:58  INFO          umls_unresolved                              :    279,779
+2026-03-12 10:01:22  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00112000.jsonl  (2000 rows)
+2026-03-12 10:18:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00114000.jsonl  (2000 rows)
+2026-03-12 10:34:43  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00116000.jsonl  (2000 rows)
+2026-03-12 10:51:18  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00118000.jsonl  (2000 rows)
+2026-03-12 11:07:41  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00120000.jsonl  (2000 rows)
+2026-03-12 11:07:41  INFO        Stats — 120,000 abstracts:
+2026-03-12 11:07:41  INFO          abstracts_no_entities                        :        656
+2026-03-12 11:07:41  INFO          abstracts_processed                          :    120,000
+2026-03-12 11:07:41  INFO          abstracts_with_entities                      :    119,344
+2026-03-12 11:07:41  INFO          entities_accepted                            :    667,225
+2026-03-12 11:07:41  INFO          l1_drop_blocklist                            :     50,789
+2026-03-12 11:07:41  INFO          l1_drop_empty_after_boundary                 :    120,850
+2026-03-12 11:07:41  INFO          l1_drop_pure_numeric                         :      2,459
+2026-03-12 11:07:41  INFO          l1_drop_too_short                            :      7,589
+2026-03-12 11:07:41  INFO          negated_entities                             :    398,968
+2026-03-12 11:07:41  INFO          offset_failures                              :  1,049,535
+2026-03-12 11:07:41  INFO          umls_resolved                                :    361,784
+2026-03-12 11:07:41  INFO          umls_unresolved                              :    305,441
+2026-03-12 11:23:51  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00122000.jsonl  (2000 rows)
+2026-03-12 11:40:40  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00124000.jsonl  (2000 rows)
+2026-03-12 11:59:53  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00126000.jsonl  (2000 rows)
+2026-03-12 12:20:18  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00128000.jsonl  (2000 rows)
+2026-03-12 12:40:51  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00130000.jsonl  (2000 rows)
+2026-03-12 12:40:51  INFO        Stats — 130,000 abstracts:
+2026-03-12 12:40:51  INFO          abstracts_no_entities                        :        694
+2026-03-12 12:40:51  INFO          abstracts_processed                          :    130,000
+2026-03-12 12:40:51  INFO          abstracts_with_entities                      :    129,306
+2026-03-12 12:40:51  INFO          entities_accepted                            :    724,629
+2026-03-12 12:40:51  INFO          l1_drop_blocklist                            :     55,496
+2026-03-12 12:40:51  INFO          l1_drop_empty_after_boundary                 :    132,736
+2026-03-12 12:40:51  INFO          l1_drop_pure_numeric                         :      2,600
+2026-03-12 12:40:51  INFO          l1_drop_too_short                            :      8,182
+2026-03-12 12:40:51  INFO          negated_entities                             :    430,522
+2026-03-12 12:40:51  INFO          offset_failures                              :  1,151,210
+2026-03-12 12:40:51  INFO          umls_resolved                                :    393,220
+2026-03-12 12:40:51  INFO          umls_unresolved                              :    331,409
+2026-03-12 13:01:27  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00132000.jsonl  (2000 rows)
+2026-03-12 13:21:16  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00134000.jsonl  (2000 rows)
+2026-03-12 13:41:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00136000.jsonl  (2000 rows)
+2026-03-12 14:01:25  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00138000.jsonl  (2000 rows)
+2026-03-12 14:19:33  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00140000.jsonl  (2000 rows)
+2026-03-12 14:19:33  INFO        Stats — 140,000 abstracts:
+2026-03-12 14:19:33  INFO          abstracts_no_entities                        :        730
+2026-03-12 14:19:33  INFO          abstracts_processed                          :    140,000
+2026-03-12 14:19:33  INFO          abstracts_with_entities                      :    139,270
+2026-03-12 14:19:33  INFO          entities_accepted                            :    782,561
+2026-03-12 14:19:33  INFO          l1_drop_blocklist                            :     60,316
+2026-03-12 14:19:33  INFO          l1_drop_empty_after_boundary                 :    145,134
+2026-03-12 14:19:33  INFO          l1_drop_pure_numeric                         :      2,770
+2026-03-12 14:19:33  INFO          l1_drop_too_short                            :      8,803
+2026-03-12 14:19:33  INFO          negated_entities                             :    463,423
+2026-03-12 14:19:33  INFO          offset_failures                              :  1,255,083
+2026-03-12 14:19:33  INFO          umls_resolved                                :    424,826
+2026-03-12 14:19:33  INFO          umls_unresolved                              :    357,735
+2026-03-12 14:37:30  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00142000.jsonl  (2000 rows)
+2026-03-12 14:55:52  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00144000.jsonl  (2000 rows)
+2026-03-12 15:15:18  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00146000.jsonl  (2000 rows)
+2026-03-12 15:34:13  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00148000.jsonl  (2000 rows)
+2026-03-12 15:53:43  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00150000.jsonl  (2000 rows)
+2026-03-12 15:53:43  INFO        Stats — 150,000 abstracts:
+2026-03-12 15:53:43  INFO          abstracts_no_entities                        :        783
+2026-03-12 15:53:43  INFO          abstracts_processed                          :    150,000
+2026-03-12 15:53:43  INFO          abstracts_with_entities                      :    149,217
+2026-03-12 15:53:43  INFO          entities_accepted                            :    840,251
+2026-03-12 15:53:43  INFO          l1_drop_blocklist                            :     65,305
+2026-03-12 15:53:43  INFO          l1_drop_empty_after_boundary                 :    157,578
+2026-03-12 15:53:43  INFO          l1_drop_pure_numeric                         :      2,922
+2026-03-12 15:53:43  INFO          l1_drop_too_short                            :      9,376
+2026-03-12 15:53:43  INFO          negated_entities                             :    494,649
+2026-03-12 15:53:43  INFO          offset_failures                              :  1,360,099
+2026-03-12 15:53:43  INFO          umls_resolved                                :    456,042
+2026-03-12 15:53:43  INFO          umls_unresolved                              :    384,209
+2026-03-12 16:13:04  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00152000.jsonl  (2000 rows)
+2026-03-12 16:33:24  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00154000.jsonl  (2000 rows)
+2026-03-12 16:53:14  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00156000.jsonl  (2000 rows)
+2026-03-12 17:13:16  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00158000.jsonl  (2000 rows)
+2026-03-12 17:31:54  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00160000.jsonl  (2000 rows)
+2026-03-12 17:31:54  INFO        Stats — 160,000 abstracts:
+2026-03-12 17:31:54  INFO          abstracts_no_entities                        :        823
+2026-03-12 17:31:54  INFO          abstracts_processed                          :    160,000
+2026-03-12 17:31:54  INFO          abstracts_with_entities                      :    159,177
+2026-03-12 17:31:54  INFO          entities_accepted                            :    897,725
+2026-03-12 17:31:54  INFO          l1_drop_blocklist                            :     70,123
+2026-03-12 17:31:54  INFO          l1_drop_empty_after_boundary                 :    170,129
+2026-03-12 17:31:54  INFO          l1_drop_pure_numeric                         :      3,044
+2026-03-12 17:31:54  INFO          l1_drop_too_short                            :     10,002
+2026-03-12 17:31:54  INFO          negated_entities                             :    526,488
+2026-03-12 17:31:54  INFO          offset_failures                              :  1,468,593
+2026-03-12 17:31:54  INFO          umls_resolved                                :    487,257
+2026-03-12 17:31:54  INFO          umls_unresolved                              :    410,468
+2026-03-12 17:51:57  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00162000.jsonl  (2000 rows)
+2026-03-12 18:10:34  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00164000.jsonl  (2000 rows)
+2026-03-12 18:29:18  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00166000.jsonl  (2000 rows)
+2026-03-12 18:48:47  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00168000.jsonl  (2000 rows)
+2026-03-12 19:08:50  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00170000.jsonl  (2000 rows)
+2026-03-12 19:08:50  INFO        Stats — 170,000 abstracts:
+2026-03-12 19:08:50  INFO          abstracts_no_entities                        :        872
+2026-03-12 19:08:50  INFO          abstracts_processed                          :    170,000
+2026-03-12 19:08:50  INFO          abstracts_with_entities                      :    169,128
+2026-03-12 19:08:50  INFO          entities_accepted                            :    954,962
+2026-03-12 19:08:50  INFO          l1_drop_blocklist                            :     75,029
+2026-03-12 19:08:50  INFO          l1_drop_empty_after_boundary                 :    182,665
+2026-03-12 19:08:50  INFO          l1_drop_pure_numeric                         :      3,201
+2026-03-12 19:08:50  INFO          l1_drop_too_short                            :     10,581
+2026-03-12 19:08:50  INFO          negated_entities                             :    558,781
+2026-03-12 19:08:50  INFO          offset_failures                              :  1,576,314
+2026-03-12 19:08:50  INFO          umls_resolved                                :    518,438
+2026-03-12 19:08:50  INFO          umls_unresolved                              :    436,524
+2026-03-12 19:28:53  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00172000.jsonl  (2000 rows)
+2026-03-12 19:47:46  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00174000.jsonl  (2000 rows)
+2026-03-12 20:04:23  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00176000.jsonl  (2000 rows)
+2026-03-12 20:20:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00178000.jsonl  (2000 rows)
+2026-03-12 20:37:15  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00180000.jsonl  (2000 rows)
+2026-03-12 20:37:15  INFO        Stats — 180,000 abstracts:
+2026-03-12 20:37:15  INFO          abstracts_no_entities                        :        912
+2026-03-12 20:37:15  INFO          abstracts_processed                          :    180,000
+2026-03-12 20:37:15  INFO          abstracts_with_entities                      :    179,088
+2026-03-12 20:37:15  INFO          entities_accepted                            :  1,013,295
+2026-03-12 20:37:15  INFO          l1_drop_blocklist                            :     79,850
+2026-03-12 20:37:15  INFO          l1_drop_empty_after_boundary                 :    195,690
+2026-03-12 20:37:15  INFO          l1_drop_pure_numeric                         :      3,383
+2026-03-12 20:37:15  INFO          l1_drop_too_short                            :     11,269
+2026-03-12 20:37:15  INFO          negated_entities                             :    590,172
+2026-03-12 20:37:15  INFO          offset_failures                              :  1,686,161
+2026-03-12 20:37:15  INFO          umls_resolved                                :    549,962
+2026-03-12 20:37:15  INFO          umls_unresolved                              :    463,333
+2026-03-12 20:53:47  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00182000.jsonl  (2000 rows)
+2026-03-12 21:10:03  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00184000.jsonl  (2000 rows)
+2026-03-12 21:26:23  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00186000.jsonl  (2000 rows)
+2026-03-12 21:42:44  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00188000.jsonl  (2000 rows)
+2026-03-12 21:59:41  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00190000.jsonl  (2000 rows)
+2026-03-12 21:59:41  INFO        Stats — 190,000 abstracts:
+2026-03-12 21:59:41  INFO          abstracts_no_entities                        :        946
+2026-03-12 21:59:41  INFO          abstracts_processed                          :    190,000
+2026-03-12 21:59:41  INFO          abstracts_with_entities                      :    189,054
+2026-03-12 21:59:41  INFO          entities_accepted                            :  1,071,445
+2026-03-12 21:59:41  INFO          l1_drop_blocklist                            :     84,713
+2026-03-12 21:59:41  INFO          l1_drop_empty_after_boundary                 :    208,469
+2026-03-12 21:59:41  INFO          l1_drop_pure_numeric                         :      3,586
+2026-03-12 21:59:41  INFO          l1_drop_too_short                            :     11,800
+2026-03-12 21:59:41  INFO          negated_entities                             :    621,078
+2026-03-12 21:59:41  INFO          offset_failures                              :  1,798,400
+2026-03-12 21:59:41  INFO          umls_resolved                                :    581,543
+2026-03-12 21:59:41  INFO          umls_unresolved                              :    489,902
+2026-03-12 22:17:46  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00192000.jsonl  (2000 rows)
+2026-03-12 22:35:47  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00194000.jsonl  (2000 rows)
+2026-03-12 22:52:22  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00196000.jsonl  (2000 rows)
+2026-03-12 23:09:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00198000.jsonl  (2000 rows)
+2026-03-12 23:27:13  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00200000.jsonl  (2000 rows)
+2026-03-12 23:27:13  INFO        Stats — 200,000 abstracts:
+2026-03-12 23:27:13  INFO          abstracts_no_entities                        :        979
+2026-03-12 23:27:13  INFO          abstracts_processed                          :    200,000
+2026-03-12 23:27:13  INFO          abstracts_with_entities                      :    199,021
+2026-03-12 23:27:13  INFO          entities_accepted                            :  1,130,142
+2026-03-12 23:27:13  INFO          l1_drop_blocklist                            :     89,947
+2026-03-12 23:27:13  INFO          l1_drop_empty_after_boundary                 :    221,649
+2026-03-12 23:27:13  INFO          l1_drop_pure_numeric                         :      3,746
+2026-03-12 23:27:13  INFO          l1_drop_too_short                            :     12,403
+2026-03-12 23:27:13  INFO          negated_entities                             :    653,377
+2026-03-12 23:27:13  INFO          offset_failures                              :  1,912,190
+2026-03-12 23:27:13  INFO          umls_resolved                                :    613,243
+2026-03-12 23:27:13  INFO          umls_unresolved                              :    516,899
+2026-03-12 23:44:39  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00202000.jsonl  (2000 rows)
+2026-03-13 00:01:23  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00204000.jsonl  (2000 rows)
+2026-03-13 00:17:59  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00206000.jsonl  (2000 rows)
+2026-03-13 00:34:44  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00208000.jsonl  (2000 rows)
+2026-03-13 00:51:22  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00210000.jsonl  (2000 rows)
+2026-03-13 00:51:22  INFO        Stats — 210,000 abstracts:
+2026-03-13 00:51:22  INFO          abstracts_no_entities                        :      1,007
+2026-03-13 00:51:22  INFO          abstracts_processed                          :    210,000
+2026-03-13 00:51:22  INFO          abstracts_with_entities                      :    208,993
+2026-03-13 00:51:22  INFO          entities_accepted                            :  1,188,393
+2026-03-13 00:51:22  INFO          l1_drop_blocklist                            :     94,954
+2026-03-13 00:51:22  INFO          l1_drop_empty_after_boundary                 :    235,002
+2026-03-13 00:51:22  INFO          l1_drop_pure_numeric                         :      3,919
+2026-03-13 00:51:22  INFO          l1_drop_too_short                            :     12,992
+2026-03-13 00:51:22  INFO          negated_entities                             :    684,848
+2026-03-13 00:51:22  INFO          offset_failures                              :  2,028,253
+2026-03-13 00:51:22  INFO          umls_resolved                                :    644,906
+2026-03-13 00:51:22  INFO          umls_unresolved                              :    543,487
+2026-03-13 01:09:31  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00212000.jsonl  (2000 rows)
+2026-03-13 01:28:00  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00214000.jsonl  (2000 rows)
+2026-03-13 01:45:43  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00216000.jsonl  (2000 rows)
+2026-03-13 02:02:08  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00218000.jsonl  (2000 rows)
+2026-03-13 02:18:43  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00220000.jsonl  (2000 rows)
+2026-03-13 02:18:43  INFO        Stats — 220,000 abstracts:
+2026-03-13 02:18:43  INFO          abstracts_no_entities                        :      1,034
+2026-03-13 02:18:43  INFO          abstracts_processed                          :    220,000
+2026-03-13 02:18:43  INFO          abstracts_with_entities                      :    218,966
+2026-03-13 02:18:43  INFO          entities_accepted                            :  1,246,108
+2026-03-13 02:18:43  INFO          l1_drop_blocklist                            :    100,130
+2026-03-13 02:18:43  INFO          l1_drop_empty_after_boundary                 :    248,304
+2026-03-13 02:18:43  INFO          l1_drop_pure_numeric                         :      4,059
+2026-03-13 02:18:43  INFO          l1_drop_too_short                            :     13,715
+2026-03-13 02:18:43  INFO          negated_entities                             :    715,143
+2026-03-13 02:18:43  INFO          offset_failures                              :  2,144,148
+2026-03-13 02:18:43  INFO          umls_resolved                                :    675,872
+2026-03-13 02:18:43  INFO          umls_unresolved                              :    570,236
+2026-03-13 02:35:31  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00222000.jsonl  (2000 rows)
+2026-03-13 02:52:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00224000.jsonl  (2000 rows)
+2026-03-13 03:10:16  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00226000.jsonl  (2000 rows)
+2026-03-13 03:28:52  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00228000.jsonl  (2000 rows)
+2026-03-13 03:46:34  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00230000.jsonl  (2000 rows)
+2026-03-13 03:46:34  INFO        Stats — 230,000 abstracts:
+2026-03-13 03:46:34  INFO          abstracts_no_entities                        :      1,076
+2026-03-13 03:46:34  INFO          abstracts_processed                          :    230,000
+2026-03-13 03:46:34  INFO          abstracts_with_entities                      :    228,924
+2026-03-13 03:46:34  INFO          entities_accepted                            :  1,305,254
+2026-03-13 03:46:34  INFO          l1_drop_blocklist                            :    104,833
+2026-03-13 03:46:34  INFO          l1_drop_empty_after_boundary                 :    262,067
+2026-03-13 03:46:34  INFO          l1_drop_pure_numeric                         :      4,215
+2026-03-13 03:46:34  INFO          l1_drop_too_short                            :     14,328
+2026-03-13 03:46:34  INFO          negated_entities                             :    747,605
+2026-03-13 03:46:34  INFO          offset_failures                              :  2,265,244
+2026-03-13 03:46:34  INFO          umls_resolved                                :    707,736
+2026-03-13 03:46:34  INFO          umls_unresolved                              :    597,518
+2026-03-13 04:03:19  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00232000.jsonl  (2000 rows)
+2026-03-13 04:20:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00234000.jsonl  (2000 rows)
+2026-03-13 04:37:07  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00236000.jsonl  (2000 rows)
+2026-03-13 04:54:05  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00238000.jsonl  (2000 rows)
+2026-03-13 05:11:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00240000.jsonl  (2000 rows)
+2026-03-13 05:11:10  INFO        Stats — 240,000 abstracts:
+2026-03-13 05:11:10  INFO          abstracts_no_entities                        :      1,110
+2026-03-13 05:11:10  INFO          abstracts_processed                          :    240,000
+2026-03-13 05:11:10  INFO          abstracts_with_entities                      :    238,890
+2026-03-13 05:11:10  INFO          entities_accepted                            :  1,364,350
+2026-03-13 05:11:10  INFO          l1_drop_blocklist                            :    109,932
+2026-03-13 05:11:10  INFO          l1_drop_empty_after_boundary                 :    275,892
+2026-03-13 05:11:10  INFO          l1_drop_pure_numeric                         :      4,408
+2026-03-13 05:11:10  INFO          l1_drop_too_short                            :     15,017
+2026-03-13 05:11:10  INFO          negated_entities                             :    780,059
+2026-03-13 05:11:10  INFO          offset_failures                              :  2,389,196
+2026-03-13 05:11:10  INFO          umls_resolved                                :    739,435
+2026-03-13 05:11:10  INFO          umls_unresolved                              :    624,915
+2026-03-13 05:27:48  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00242000.jsonl  (2000 rows)
+2026-03-13 05:44:35  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00244000.jsonl  (2000 rows)
+2026-03-13 06:01:09  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00246000.jsonl  (2000 rows)
+2026-03-13 06:18:51  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00248000.jsonl  (2000 rows)
+2026-03-13 06:36:29  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00250000.jsonl  (2000 rows)
+2026-03-13 06:36:29  INFO        Stats — 250,000 abstracts:
+2026-03-13 06:36:29  INFO          abstracts_no_entities                        :      1,148
+2026-03-13 06:36:29  INFO          abstracts_processed                          :    250,000
+2026-03-13 06:36:29  INFO          abstracts_with_entities                      :    248,852
+2026-03-13 06:36:29  INFO          entities_accepted                            :  1,422,995
+2026-03-13 06:36:29  INFO          l1_drop_blocklist                            :    114,807
+2026-03-13 06:36:29  INFO          l1_drop_empty_after_boundary                 :    289,791
+2026-03-13 06:36:29  INFO          l1_drop_pure_numeric                         :      4,646
+2026-03-13 06:36:29  INFO          l1_drop_too_short                            :     15,732
+2026-03-13 06:36:29  INFO          negated_entities                             :    811,264
+2026-03-13 06:36:29  INFO          offset_failures                              :  2,511,503
+2026-03-13 06:36:29  INFO          umls_resolved                                :    770,788
+2026-03-13 06:36:29  INFO          umls_unresolved                              :    652,207
+2026-03-13 06:53:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00252000.jsonl  (2000 rows)
+2026-03-13 07:10:02  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00254000.jsonl  (2000 rows)
+2026-03-13 07:26:49  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00256000.jsonl  (2000 rows)
+2026-03-13 07:44:02  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00258000.jsonl  (2000 rows)
+2026-03-13 08:01:55  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00260000.jsonl  (2000 rows)
+2026-03-13 08:01:55  INFO        Stats — 260,000 abstracts:
+2026-03-13 08:01:55  INFO          abstracts_no_entities                        :      1,193
+2026-03-13 08:01:55  INFO          abstracts_processed                          :    260,000
+2026-03-13 08:01:55  INFO          abstracts_with_entities                      :    258,807
+2026-03-13 08:01:55  INFO          entities_accepted                            :  1,482,993
+2026-03-13 08:01:55  INFO          l1_drop_blocklist                            :    119,684
+2026-03-13 08:01:55  INFO          l1_drop_empty_after_boundary                 :    303,987
+2026-03-13 08:01:55  INFO          l1_drop_pure_numeric                         :      4,845
+2026-03-13 08:01:55  INFO          l1_drop_too_short                            :     16,339
+2026-03-13 08:01:55  INFO          negated_entities                             :    843,179
+2026-03-13 08:01:55  INFO          offset_failures                              :  2,636,023
+2026-03-13 08:01:55  INFO          umls_resolved                                :    802,973
+2026-03-13 08:01:55  INFO          umls_unresolved                              :    680,020
+2026-03-13 08:18:53  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00262000.jsonl  (2000 rows)
+2026-03-13 08:35:58  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00264000.jsonl  (2000 rows)
+2026-03-13 08:55:06  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00266000.jsonl  (2000 rows)
+2026-03-13 09:14:00  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00268000.jsonl  (2000 rows)
+2026-03-13 09:31:13  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00270000.jsonl  (2000 rows)
+2026-03-13 09:31:13  INFO        Stats — 270,000 abstracts:
+2026-03-13 09:31:13  INFO          abstracts_no_entities                        :      1,228
+2026-03-13 09:31:13  INFO          abstracts_processed                          :    270,000
+2026-03-13 09:31:13  INFO          abstracts_with_entities                      :    268,772
+2026-03-13 09:31:13  INFO          entities_accepted                            :  1,542,446
+2026-03-13 09:31:13  INFO          l1_drop_blocklist                            :    124,716
+2026-03-13 09:31:13  INFO          l1_drop_empty_after_boundary                 :    318,479
+2026-03-13 09:31:13  INFO          l1_drop_pure_numeric                         :      5,030
+2026-03-13 09:31:13  INFO          l1_drop_too_short                            :     17,025
+2026-03-13 09:31:13  INFO          negated_entities                             :    876,442
+2026-03-13 09:31:13  INFO          offset_failures                              :  2,762,226
+2026-03-13 09:31:13  INFO          umls_resolved                                :    834,944
+2026-03-13 09:31:13  INFO          umls_unresolved                              :    707,502
+2026-03-13 09:48:04  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00272000.jsonl  (2000 rows)
+2026-03-13 10:05:23  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00274000.jsonl  (2000 rows)
+2026-03-13 10:22:25  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00276000.jsonl  (2000 rows)
+2026-03-13 10:39:44  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00278000.jsonl  (2000 rows)
+2026-03-13 10:57:03  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00280000.jsonl  (2000 rows)
+2026-03-13 10:57:03  INFO        Stats — 280,000 abstracts:
+2026-03-13 10:57:03  INFO          abstracts_no_entities                        :      1,259
+2026-03-13 10:57:03  INFO          abstracts_processed                          :    280,000
+2026-03-13 10:57:03  INFO          abstracts_with_entities                      :    278,741
+2026-03-13 10:57:03  INFO          entities_accepted                            :  1,602,806
+2026-03-13 10:57:03  INFO          l1_drop_blocklist                            :    129,893
+2026-03-13 10:57:03  INFO          l1_drop_empty_after_boundary                 :    333,390
+2026-03-13 10:57:03  INFO          l1_drop_pure_numeric                         :      5,190
+2026-03-13 10:57:03  INFO          l1_drop_too_short                            :     17,675
+2026-03-13 10:57:03  INFO          negated_entities                             :    909,090
+2026-03-13 10:57:03  INFO          offset_failures                              :  2,891,546
+2026-03-13 10:57:03  INFO          umls_resolved                                :    867,419
+2026-03-13 10:57:03  INFO          umls_unresolved                              :    735,387
+2026-03-13 11:15:01  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00282000.jsonl  (2000 rows)
+2026-03-13 11:32:19  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00284000.jsonl  (2000 rows)
+2026-03-13 11:49:39  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00286000.jsonl  (2000 rows)
+2026-03-13 12:06:57  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00288000.jsonl  (2000 rows)
+2026-03-13 12:24:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00290000.jsonl  (2000 rows)
+2026-03-13 12:24:12  INFO        Stats — 290,000 abstracts:
+2026-03-13 12:24:12  INFO          abstracts_no_entities                        :      1,294
+2026-03-13 12:24:12  INFO          abstracts_processed                          :    290,000
+2026-03-13 12:24:12  INFO          abstracts_with_entities                      :    288,706
+2026-03-13 12:24:12  INFO          entities_accepted                            :  1,661,525
+2026-03-13 12:24:12  INFO          l1_drop_blocklist                            :    134,914
+2026-03-13 12:24:12  INFO          l1_drop_empty_after_boundary                 :    347,882
+2026-03-13 12:24:12  INFO          l1_drop_pure_numeric                         :      5,418
+2026-03-13 12:24:12  INFO          l1_drop_too_short                            :     18,350
+2026-03-13 12:24:12  INFO          negated_entities                             :    941,803
+2026-03-13 12:24:12  INFO          offset_failures                              :  3,020,260
+2026-03-13 12:24:12  INFO          umls_resolved                                :    898,881
+2026-03-13 12:24:12  INFO          umls_unresolved                              :    762,644
+2026-03-13 12:41:16  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00292000.jsonl  (2000 rows)
+2026-03-13 12:58:44  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00294000.jsonl  (2000 rows)
+2026-03-13 13:16:05  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00296000.jsonl  (2000 rows)
+2026-03-13 13:33:26  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00298000.jsonl  (2000 rows)
+2026-03-13 13:50:36  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00300000.jsonl  (2000 rows)
+2026-03-13 13:50:36  INFO        Stats — 300,000 abstracts:
+2026-03-13 13:50:36  INFO          abstracts_no_entities                        :      1,338
+2026-03-13 13:50:36  INFO          abstracts_processed                          :    300,000
+2026-03-13 13:50:36  INFO          abstracts_with_entities                      :    298,662
+2026-03-13 13:50:36  INFO          entities_accepted                            :  1,720,768
+2026-03-13 13:50:36  INFO          l1_drop_blocklist                            :    139,859
+2026-03-13 13:50:36  INFO          l1_drop_empty_after_boundary                 :    362,501
+2026-03-13 13:50:36  INFO          l1_drop_pure_numeric                         :      5,575
+2026-03-13 13:50:36  INFO          l1_drop_too_short                            :     19,095
+2026-03-13 13:50:36  INFO          negated_entities                             :    975,142
+2026-03-13 13:50:36  INFO          offset_failures                              :  3,153,305
+2026-03-13 13:50:36  INFO          umls_resolved                                :    930,506
+2026-03-13 13:50:36  INFO          umls_unresolved                              :    790,262
+2026-03-13 14:08:01  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00302000.jsonl  (2000 rows)
+2026-03-13 14:25:19  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00304000.jsonl  (2000 rows)
+2026-03-13 14:42:36  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00306000.jsonl  (2000 rows)
+2026-03-13 15:01:20  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00308000.jsonl  (2000 rows)
+2026-03-13 15:20:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00310000.jsonl  (2000 rows)
+2026-03-13 15:20:56  INFO        Stats — 310,000 abstracts:
+2026-03-13 15:20:56  INFO          abstracts_no_entities                        :      1,372
+2026-03-13 15:20:56  INFO          abstracts_processed                          :    310,000
+2026-03-13 15:20:56  INFO          abstracts_with_entities                      :    308,628
+2026-03-13 15:20:56  INFO          entities_accepted                            :  1,780,397
+2026-03-13 15:20:56  INFO          l1_drop_blocklist                            :    144,902
+2026-03-13 15:20:56  INFO          l1_drop_empty_after_boundary                 :    377,440
+2026-03-13 15:20:56  INFO          l1_drop_pure_numeric                         :      5,782
+2026-03-13 15:20:56  INFO          l1_drop_too_short                            :     19,747
+2026-03-13 15:20:56  INFO          negated_entities                             :  1,008,128
+2026-03-13 15:20:56  INFO          offset_failures                              :  3,287,452
+2026-03-13 15:20:56  INFO          umls_resolved                                :    962,427
+2026-03-13 15:20:56  INFO          umls_unresolved                              :    817,970
+2026-03-13 15:39:51  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00312000.jsonl  (2000 rows)
+2026-03-13 15:57:05  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00314000.jsonl  (2000 rows)
+2026-03-13 16:14:23  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00316000.jsonl  (2000 rows)
+2026-03-13 16:32:08  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00318000.jsonl  (2000 rows)
+2026-03-13 16:49:49  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00320000.jsonl  (2000 rows)
+2026-03-13 16:49:49  INFO        Stats — 320,000 abstracts:
+2026-03-13 16:49:49  INFO          abstracts_no_entities                        :      1,412
+2026-03-13 16:49:49  INFO          abstracts_processed                          :    320,000
+2026-03-13 16:49:49  INFO          abstracts_with_entities                      :    318,588
+2026-03-13 16:49:49  INFO          entities_accepted                            :  1,840,051
+2026-03-13 16:49:49  INFO          l1_drop_blocklist                            :    149,829
+2026-03-13 16:49:49  INFO          l1_drop_empty_after_boundary                 :    392,536
+2026-03-13 16:49:49  INFO          l1_drop_pure_numeric                         :      6,020
+2026-03-13 16:49:49  INFO          l1_drop_too_short                            :     20,316
+2026-03-13 16:49:49  INFO          negated_entities                             :  1,041,487
+2026-03-13 16:49:49  INFO          offset_failures                              :  3,423,421
+2026-03-13 16:49:49  INFO          umls_resolved                                :    994,277
+2026-03-13 16:49:49  INFO          umls_unresolved                              :    845,774
+2026-03-13 17:09:08  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00322000.jsonl  (2000 rows)
+2026-03-13 17:26:34  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00324000.jsonl  (2000 rows)
+2026-03-13 17:44:01  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00326000.jsonl  (2000 rows)
+2026-03-13 18:01:29  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00328000.jsonl  (2000 rows)
+2026-03-13 18:19:19  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00330000.jsonl  (2000 rows)
+2026-03-13 18:19:19  INFO        Stats — 330,000 abstracts:
+2026-03-13 18:19:19  INFO          abstracts_no_entities                        :      1,440
+2026-03-13 18:19:19  INFO          abstracts_processed                          :    330,000
+2026-03-13 18:19:19  INFO          abstracts_with_entities                      :    328,560
+2026-03-13 18:19:19  INFO          entities_accepted                            :  1,899,389
+2026-03-13 18:19:19  INFO          l1_drop_blocklist                            :    154,949
+2026-03-13 18:19:19  INFO          l1_drop_empty_after_boundary                 :    407,541
+2026-03-13 18:19:19  INFO          l1_drop_pure_numeric                         :      6,147
+2026-03-13 18:19:19  INFO          l1_drop_too_short                            :     21,066
+2026-03-13 18:19:19  INFO          negated_entities                             :  1,073,948
+2026-03-13 18:19:19  INFO          offset_failures                              :  3,558,551
+2026-03-13 18:19:19  INFO          umls_resolved                                :  1,026,159
+2026-03-13 18:19:19  INFO          umls_unresolved                              :    873,230
+2026-03-13 18:36:30  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00332000.jsonl  (2000 rows)
+2026-03-13 18:53:22  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00334000.jsonl  (2000 rows)
+2026-03-13 19:09:59  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00336000.jsonl  (2000 rows)
+2026-03-13 19:27:00  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00338000.jsonl  (2000 rows)
+2026-03-13 19:44:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00340000.jsonl  (2000 rows)
+2026-03-13 19:44:12  INFO        Stats — 340,000 abstracts:
+2026-03-13 19:44:12  INFO          abstracts_no_entities                        :      1,495
+2026-03-13 19:44:12  INFO          abstracts_processed                          :    340,000
+2026-03-13 19:44:12  INFO          abstracts_with_entities                      :    338,505
+2026-03-13 19:44:12  INFO          entities_accepted                            :  1,957,821
+2026-03-13 19:44:12  INFO          l1_drop_blocklist                            :    159,792
+2026-03-13 19:44:12  INFO          l1_drop_empty_after_boundary                 :    422,578
+2026-03-13 19:44:12  INFO          l1_drop_pure_numeric                         :      6,321
+2026-03-13 19:44:12  INFO          l1_drop_too_short                            :     21,792
+2026-03-13 19:44:12  INFO          negated_entities                             :  1,106,247
+2026-03-13 19:44:12  INFO          offset_failures                              :  3,696,493
+2026-03-13 19:44:12  INFO          umls_resolved                                :  1,057,089
+2026-03-13 19:44:12  INFO          umls_unresolved                              :    900,732
+2026-03-13 20:00:58  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00342000.jsonl  (2000 rows)
+2026-03-13 20:18:04  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00344000.jsonl  (2000 rows)
+2026-03-13 20:35:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00346000.jsonl  (2000 rows)
+2026-03-13 20:53:35  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00348000.jsonl  (2000 rows)
+2026-03-13 21:11:05  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00350000.jsonl  (2000 rows)
+2026-03-13 21:11:05  INFO        Stats — 350,000 abstracts:
+2026-03-13 21:11:05  INFO          abstracts_no_entities                        :      1,545
+2026-03-13 21:11:05  INFO          abstracts_processed                          :    350,000
+2026-03-13 21:11:05  INFO          abstracts_with_entities                      :    348,455
+2026-03-13 21:11:05  INFO          entities_accepted                            :  2,016,822
+2026-03-13 21:11:05  INFO          l1_drop_blocklist                            :    164,679
+2026-03-13 21:11:05  INFO          l1_drop_empty_after_boundary                 :    437,445
+2026-03-13 21:11:05  INFO          l1_drop_pure_numeric                         :      6,494
+2026-03-13 21:11:05  INFO          l1_drop_too_short                            :     22,487
+2026-03-13 21:11:05  INFO          negated_entities                             :  1,137,319
+2026-03-13 21:11:05  INFO          offset_failures                              :  3,833,095
+2026-03-13 21:11:05  INFO          umls_resolved                                :  1,088,282
+2026-03-13 21:11:05  INFO          umls_unresolved                              :    928,540
+2026-03-13 21:28:06  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00352000.jsonl  (2000 rows)
+2026-03-13 21:45:14  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00354000.jsonl  (2000 rows)
+2026-03-13 22:02:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00356000.jsonl  (2000 rows)
+2026-03-13 22:19:35  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00358000.jsonl  (2000 rows)
+2026-03-13 22:38:26  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00360000.jsonl  (2000 rows)
+2026-03-13 22:38:26  INFO        Stats — 360,000 abstracts:
+2026-03-13 22:38:26  INFO          abstracts_no_entities                        :      1,602
+2026-03-13 22:38:26  INFO          abstracts_processed                          :    360,000
+2026-03-13 22:38:26  INFO          abstracts_with_entities                      :    358,398
+2026-03-13 22:38:26  INFO          entities_accepted                            :  2,076,338
+2026-03-13 22:38:26  INFO          l1_drop_blocklist                            :    169,586
+2026-03-13 22:38:26  INFO          l1_drop_empty_after_boundary                 :    453,040
+2026-03-13 22:38:26  INFO          l1_drop_pure_numeric                         :      6,614
+2026-03-13 22:38:26  INFO          l1_drop_too_short                            :     23,198
+2026-03-13 22:38:26  INFO          negated_entities                             :  1,170,268
+2026-03-13 22:38:26  INFO          offset_failures                              :  3,972,422
+2026-03-13 22:38:26  INFO          umls_resolved                                :  1,119,939
+2026-03-13 22:38:26  INFO          umls_unresolved                              :    956,399
+2026-03-13 22:55:59  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00362000.jsonl  (2000 rows)
+2026-03-13 23:13:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00364000.jsonl  (2000 rows)
+2026-03-13 23:30:45  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00366000.jsonl  (2000 rows)
+2026-03-13 23:48:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00368000.jsonl  (2000 rows)
+2026-03-14 00:05:55  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00370000.jsonl  (2000 rows)
+2026-03-14 00:05:55  INFO        Stats — 370,000 abstracts:
+2026-03-14 00:05:55  INFO          abstracts_no_entities                        :      1,649
+2026-03-14 00:05:55  INFO          abstracts_processed                          :    370,000
+2026-03-14 00:05:55  INFO          abstracts_with_entities                      :    368,351
+2026-03-14 00:05:55  INFO          entities_accepted                            :  2,136,249
+2026-03-14 00:05:55  INFO          l1_drop_blocklist                            :    174,452
+2026-03-14 00:05:55  INFO          l1_drop_empty_after_boundary                 :    468,718
+2026-03-14 00:05:55  INFO          l1_drop_pure_numeric                         :      6,804
+2026-03-14 00:05:55  INFO          l1_drop_too_short                            :     23,885
+2026-03-14 00:05:55  INFO          negated_entities                             :  1,202,154
+2026-03-14 00:05:55  INFO          offset_failures                              :  4,114,675
+2026-03-14 00:05:55  INFO          umls_resolved                                :  1,151,726
+2026-03-14 00:05:55  INFO          umls_unresolved                              :    984,523
+2026-03-14 00:23:03  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00372000.jsonl  (2000 rows)
+2026-03-14 00:40:16  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00374000.jsonl  (2000 rows)
+2026-03-14 00:57:54  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00376000.jsonl  (2000 rows)
+2026-03-14 01:15:07  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00378000.jsonl  (2000 rows)
+2026-03-14 01:32:19  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00380000.jsonl  (2000 rows)
+2026-03-14 01:32:19  INFO        Stats — 380,000 abstracts:
+2026-03-14 01:32:19  INFO          abstracts_no_entities                        :      1,704
+2026-03-14 01:32:19  INFO          abstracts_processed                          :    380,000
+2026-03-14 01:32:19  INFO          abstracts_with_entities                      :    378,296
+2026-03-14 01:32:19  INFO          entities_accepted                            :  2,196,117
+2026-03-14 01:32:19  INFO          l1_drop_blocklist                            :    179,393
+2026-03-14 01:32:19  INFO          l1_drop_empty_after_boundary                 :    484,133
+2026-03-14 01:32:19  INFO          l1_drop_pure_numeric                         :      6,953
+2026-03-14 01:32:19  INFO          l1_drop_too_short                            :     24,662
+2026-03-14 01:32:19  INFO          negated_entities                             :  1,234,069
+2026-03-14 01:32:19  INFO          offset_failures                              :  4,255,507
+2026-03-14 01:32:19  INFO          umls_resolved                                :  1,183,870
+2026-03-14 01:32:19  INFO          umls_unresolved                              :  1,012,247
+2026-03-14 01:49:28  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00382000.jsonl  (2000 rows)
+2026-03-14 02:06:37  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00384000.jsonl  (2000 rows)
+2026-03-14 02:25:31  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00386000.jsonl  (2000 rows)
+2026-03-14 02:43:27  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00388000.jsonl  (2000 rows)
+2026-03-14 03:00:46  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00390000.jsonl  (2000 rows)
+2026-03-14 03:00:46  INFO        Stats — 390,000 abstracts:
+2026-03-14 03:00:46  INFO          abstracts_no_entities                        :      1,745
+2026-03-14 03:00:46  INFO          abstracts_processed                          :    390,000
+2026-03-14 03:00:46  INFO          abstracts_with_entities                      :    388,255
+2026-03-14 03:00:46  INFO          entities_accepted                            :  2,256,297
+2026-03-14 03:00:46  INFO          l1_drop_blocklist                            :    184,489
+2026-03-14 03:00:46  INFO          l1_drop_empty_after_boundary                 :    499,861
+2026-03-14 03:00:46  INFO          l1_drop_pure_numeric                         :      7,096
+2026-03-14 03:00:46  INFO          l1_drop_too_short                            :     25,438
+2026-03-14 03:00:46  INFO          negated_entities                             :  1,265,953
+2026-03-14 03:00:46  INFO          offset_failures                              :  4,398,868
+2026-03-14 03:00:46  INFO          umls_resolved                                :  1,215,908
+2026-03-14 03:00:46  INFO          umls_unresolved                              :  1,040,389
+2026-03-14 03:18:04  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00392000.jsonl  (2000 rows)
+2026-03-14 03:35:27  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00394000.jsonl  (2000 rows)
+2026-03-14 03:52:53  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00396000.jsonl  (2000 rows)
+2026-03-14 04:10:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00398000.jsonl  (2000 rows)
+2026-03-14 04:27:20  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00400000.jsonl  (2000 rows)
+2026-03-14 04:27:20  INFO        Stats — 400,000 abstracts:
+2026-03-14 04:27:20  INFO          abstracts_no_entities                        :      1,781
+2026-03-14 04:27:20  INFO          abstracts_processed                          :    400,000
+2026-03-14 04:27:20  INFO          abstracts_with_entities                      :    398,219
+2026-03-14 04:27:20  INFO          entities_accepted                            :  2,315,933
+2026-03-14 04:27:20  INFO          l1_drop_blocklist                            :    189,449
+2026-03-14 04:27:20  INFO          l1_drop_empty_after_boundary                 :    515,488
+2026-03-14 04:27:20  INFO          l1_drop_pure_numeric                         :      7,257
+2026-03-14 04:27:20  INFO          l1_drop_too_short                            :     26,183
+2026-03-14 04:27:20  INFO          negated_entities                             :  1,298,108
+2026-03-14 04:27:20  INFO          offset_failures                              :  4,541,551
+2026-03-14 04:27:20  INFO          umls_resolved                                :  1,247,744
+2026-03-14 04:27:20  INFO          umls_unresolved                              :  1,068,189
+2026-03-14 04:44:46  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00402000.jsonl  (2000 rows)
+2026-03-14 05:02:07  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00404000.jsonl  (2000 rows)
+2026-03-14 05:19:18  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00406000.jsonl  (2000 rows)
+2026-03-14 05:36:50  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00408000.jsonl  (2000 rows)
+2026-03-14 05:55:02  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00410000.jsonl  (2000 rows)
+2026-03-14 05:55:02  INFO        Stats — 410,000 abstracts:
+2026-03-14 05:55:02  INFO          abstracts_no_entities                        :      1,823
+2026-03-14 05:55:02  INFO          abstracts_processed                          :    410,000
+2026-03-14 05:55:02  INFO          abstracts_with_entities                      :    408,177
+2026-03-14 05:55:02  INFO          entities_accepted                            :  2,376,134
+2026-03-14 05:55:02  INFO          l1_drop_blocklist                            :    194,402
+2026-03-14 05:55:02  INFO          l1_drop_empty_after_boundary                 :    531,292
+2026-03-14 05:55:02  INFO          l1_drop_pure_numeric                         :      7,635
+2026-03-14 05:55:02  INFO          l1_drop_too_short                            :     26,706
+2026-03-14 05:55:02  INFO          negated_entities                             :  1,329,707
+2026-03-14 05:55:02  INFO          offset_failures                              :  4,685,696
+2026-03-14 05:55:02  INFO          umls_resolved                                :  1,279,828
+2026-03-14 05:55:02  INFO          umls_unresolved                              :  1,096,306
+2026-03-14 06:12:55  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00412000.jsonl  (2000 rows)
+2026-03-14 06:30:33  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00414000.jsonl  (2000 rows)
+2026-03-14 06:48:16  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00416000.jsonl  (2000 rows)
+2026-03-14 07:05:28  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00418000.jsonl  (2000 rows)
+2026-03-14 07:22:45  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00420000.jsonl  (2000 rows)
+2026-03-14 07:22:45  INFO        Stats — 420,000 abstracts:
+2026-03-14 07:22:45  INFO          abstracts_no_entities                        :      1,866
+2026-03-14 07:22:45  INFO          abstracts_processed                          :    420,000
+2026-03-14 07:22:45  INFO          abstracts_with_entities                      :    418,134
+2026-03-14 07:22:45  INFO          entities_accepted                            :  2,437,943
+2026-03-14 07:22:45  INFO          l1_drop_blocklist                            :    199,701
+2026-03-14 07:22:45  INFO          l1_drop_empty_after_boundary                 :    547,536
+2026-03-14 07:22:45  INFO          l1_drop_pure_numeric                         :      8,637
+2026-03-14 07:22:45  INFO          l1_drop_too_short                            :     27,420
+2026-03-14 07:22:45  INFO          negated_entities                             :  1,360,712
+2026-03-14 07:22:45  INFO          offset_failures                              :  4,830,643
+2026-03-14 07:22:45  INFO          umls_resolved                                :  1,312,158
+2026-03-14 07:22:45  INFO          umls_unresolved                              :  1,125,785
+2026-03-14 07:40:04  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00422000.jsonl  (2000 rows)
+2026-03-14 07:57:25  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00424000.jsonl  (2000 rows)
+2026-03-14 08:14:20  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00426000.jsonl  (2000 rows)
+2026-03-14 08:31:54  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00428000.jsonl  (2000 rows)
+2026-03-14 08:49:13  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00430000.jsonl  (2000 rows)
+2026-03-14 08:49:13  INFO        Stats — 430,000 abstracts:
+2026-03-14 08:49:13  INFO          abstracts_no_entities                        :      1,916
+2026-03-14 08:49:13  INFO          abstracts_processed                          :    430,000
+2026-03-14 08:49:13  INFO          abstracts_with_entities                      :    428,084
+2026-03-14 08:49:13  INFO          entities_accepted                            :  2,500,328
+2026-03-14 08:49:13  INFO          l1_drop_blocklist                            :    205,112
+2026-03-14 08:49:13  INFO          l1_drop_empty_after_boundary                 :    564,143
+2026-03-14 08:49:13  INFO          l1_drop_pure_numeric                         :      9,781
+2026-03-14 08:49:13  INFO          l1_drop_too_short                            :     28,061
+2026-03-14 08:49:13  INFO          negated_entities                             :  1,392,202
+2026-03-14 08:49:13  INFO          offset_failures                              :  4,976,697
+2026-03-14 08:49:13  INFO          umls_resolved                                :  1,344,649
+2026-03-14 08:49:13  INFO          umls_unresolved                              :  1,155,679
+2026-03-14 09:06:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00432000.jsonl  (2000 rows)
+2026-03-14 09:23:31  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00434000.jsonl  (2000 rows)
+2026-03-14 09:41:29  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00436000.jsonl  (2000 rows)
+2026-03-14 09:59:22  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00438000.jsonl  (2000 rows)
+2026-03-14 10:17:29  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00440000.jsonl  (2000 rows)
+2026-03-14 10:17:29  INFO        Stats — 440,000 abstracts:
+2026-03-14 10:17:29  INFO          abstracts_no_entities                        :      1,957
+2026-03-14 10:17:29  INFO          abstracts_processed                          :    440,000
+2026-03-14 10:17:29  INFO          abstracts_with_entities                      :    438,043
+2026-03-14 10:17:29  INFO          entities_accepted                            :  2,563,132
+2026-03-14 10:17:29  INFO          l1_drop_blocklist                            :    210,570
+2026-03-14 10:17:29  INFO          l1_drop_empty_after_boundary                 :    580,927
+2026-03-14 10:17:29  INFO          l1_drop_pure_numeric                         :     10,772
+2026-03-14 10:17:29  INFO          l1_drop_too_short                            :     28,802
+2026-03-14 10:17:29  INFO          negated_entities                             :  1,422,934
+2026-03-14 10:17:29  INFO          offset_failures                              :  5,125,073
+2026-03-14 10:17:29  INFO          umls_resolved                                :  1,377,392
+2026-03-14 10:17:29  INFO          umls_unresolved                              :  1,185,740
+2026-03-14 10:36:38  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00442000.jsonl  (2000 rows)
+2026-03-14 10:54:19  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00444000.jsonl  (2000 rows)
+2026-03-14 11:11:45  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00446000.jsonl  (2000 rows)
+2026-03-14 11:29:39  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00448000.jsonl  (2000 rows)
+2026-03-14 11:47:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00450000.jsonl  (2000 rows)
+2026-03-14 11:47:21  INFO        Stats — 450,000 abstracts:
+2026-03-14 11:47:21  INFO          abstracts_no_entities                        :      1,999
+2026-03-14 11:47:21  INFO          abstracts_processed                          :    450,000
+2026-03-14 11:47:21  INFO          abstracts_with_entities                      :    448,001
+2026-03-14 11:47:21  INFO          entities_accepted                            :  2,624,815
+2026-03-14 11:47:21  INFO          l1_drop_blocklist                            :    215,960
+2026-03-14 11:47:21  INFO          l1_drop_empty_after_boundary                 :    597,061
+2026-03-14 11:47:21  INFO          l1_drop_pure_numeric                         :     11,647
+2026-03-14 11:47:21  INFO          l1_drop_too_short                            :     29,497
+2026-03-14 11:47:21  INFO          negated_entities                             :  1,454,717
+2026-03-14 11:47:21  INFO          offset_failures                              :  5,272,965
+2026-03-14 11:47:21  INFO          umls_resolved                                :  1,409,684
+2026-03-14 11:47:21  INFO          umls_unresolved                              :  1,215,131
+2026-03-14 12:04:45  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00452000.jsonl  (2000 rows)
+2026-03-14 12:22:13  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00454000.jsonl  (2000 rows)
+2026-03-14 12:39:40  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00456000.jsonl  (2000 rows)
+2026-03-14 12:57:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00458000.jsonl  (2000 rows)
+2026-03-14 13:15:00  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00460000.jsonl  (2000 rows)
+2026-03-14 13:15:00  INFO        Stats — 460,000 abstracts:
+2026-03-14 13:15:00  INFO          abstracts_no_entities                        :      2,041
+2026-03-14 13:15:00  INFO          abstracts_processed                          :    460,000
+2026-03-14 13:15:00  INFO          abstracts_with_entities                      :    457,959
+2026-03-14 13:15:00  INFO          entities_accepted                            :  2,687,370
+2026-03-14 13:15:00  INFO          l1_drop_blocklist                            :    221,294
+2026-03-14 13:15:00  INFO          l1_drop_empty_after_boundary                 :    613,730
+2026-03-14 13:15:00  INFO          l1_drop_pure_numeric                         :     12,420
+2026-03-14 13:15:00  INFO          l1_drop_too_short                            :     30,324
+2026-03-14 13:15:00  INFO          negated_entities                             :  1,486,107
+2026-03-14 13:15:00  INFO          offset_failures                              :  5,422,577
+2026-03-14 13:15:00  INFO          umls_resolved                                :  1,442,508
+2026-03-14 13:15:00  INFO          umls_unresolved                              :  1,244,862
+2026-03-14 13:32:35  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00462000.jsonl  (2000 rows)
+2026-03-14 13:50:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00464000.jsonl  (2000 rows)
+2026-03-14 14:07:31  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00466000.jsonl  (2000 rows)
+2026-03-14 14:26:55  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00468000.jsonl  (2000 rows)
+2026-03-14 14:45:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00470000.jsonl  (2000 rows)
+2026-03-14 14:45:12  INFO        Stats — 470,000 abstracts:
+2026-03-14 14:45:12  INFO          abstracts_no_entities                        :      2,089
+2026-03-14 14:45:12  INFO          abstracts_processed                          :    470,000
+2026-03-14 14:45:12  INFO          abstracts_with_entities                      :    467,911
+2026-03-14 14:45:12  INFO          entities_accepted                            :  2,748,924
+2026-03-14 14:45:12  INFO          l1_drop_blocklist                            :    226,556
+2026-03-14 14:45:12  INFO          l1_drop_empty_after_boundary                 :    630,353
+2026-03-14 14:45:12  INFO          l1_drop_pure_numeric                         :     13,131
+2026-03-14 14:45:12  INFO          l1_drop_too_short                            :     31,271
+2026-03-14 14:45:12  INFO          negated_entities                             :  1,517,874
+2026-03-14 14:45:12  INFO          offset_failures                              :  5,572,132
+2026-03-14 14:45:12  INFO          umls_resolved                                :  1,474,712
+2026-03-14 14:45:12  INFO          umls_unresolved                              :  1,274,212
+2026-03-14 15:02:55  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00472000.jsonl  (2000 rows)
+2026-03-14 15:20:17  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00474000.jsonl  (2000 rows)
+2026-03-14 15:37:49  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00476000.jsonl  (2000 rows)
+2026-03-14 15:55:24  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00478000.jsonl  (2000 rows)
+2026-03-14 16:12:58  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00480000.jsonl  (2000 rows)
+2026-03-14 16:12:58  INFO        Stats — 480,000 abstracts:
+2026-03-14 16:12:58  INFO          abstracts_no_entities                        :      2,131
+2026-03-14 16:12:58  INFO          abstracts_processed                          :    480,000
+2026-03-14 16:12:58  INFO          abstracts_with_entities                      :    477,869
+2026-03-14 16:12:58  INFO          entities_accepted                            :  2,811,291
+2026-03-14 16:12:58  INFO          l1_drop_blocklist                            :    231,830
+2026-03-14 16:12:58  INFO          l1_drop_empty_after_boundary                 :    646,983
+2026-03-14 16:12:58  INFO          l1_drop_pure_numeric                         :     13,818
+2026-03-14 16:12:58  INFO          l1_drop_too_short                            :     32,048
+2026-03-14 16:12:58  INFO          negated_entities                             :  1,548,072
+2026-03-14 16:12:58  INFO          offset_failures                              :  5,724,383
+2026-03-14 16:12:58  INFO          umls_resolved                                :  1,507,451
+2026-03-14 16:12:58  INFO          umls_unresolved                              :  1,303,840
+2026-03-14 16:30:33  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00482000.jsonl  (2000 rows)
+2026-03-14 16:48:11  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00484000.jsonl  (2000 rows)
+2026-03-14 17:05:59  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00486000.jsonl  (2000 rows)
+2026-03-14 17:23:40  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00488000.jsonl  (2000 rows)
+2026-03-14 17:41:34  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00490000.jsonl  (2000 rows)
+2026-03-14 17:41:34  INFO        Stats — 490,000 abstracts:
+2026-03-14 17:41:34  INFO          abstracts_no_entities                        :      2,174
+2026-03-14 17:41:34  INFO          abstracts_processed                          :    490,000
+2026-03-14 17:41:34  INFO          abstracts_with_entities                      :    487,826
+2026-03-14 17:41:34  INFO          entities_accepted                            :  2,873,896
+2026-03-14 17:41:34  INFO          l1_drop_blocklist                            :    237,330
+2026-03-14 17:41:34  INFO          l1_drop_empty_after_boundary                 :    663,877
+2026-03-14 17:41:34  INFO          l1_drop_pure_numeric                         :     14,336
+2026-03-14 17:41:34  INFO          l1_drop_too_short                            :     32,849
+2026-03-14 17:41:34  INFO          negated_entities                             :  1,578,807
+2026-03-14 17:41:34  INFO          offset_failures                              :  5,876,765
+2026-03-14 17:41:34  INFO          umls_resolved                                :  1,540,293
+2026-03-14 17:41:34  INFO          umls_unresolved                              :  1,333,603
+2026-03-14 18:00:58  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00492000.jsonl  (2000 rows)
+2026-03-14 18:19:00  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00494000.jsonl  (2000 rows)
+2026-03-14 18:36:55  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00496000.jsonl  (2000 rows)
+2026-03-14 18:55:11  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00498000.jsonl  (2000 rows)
+2026-03-14 19:12:58  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00500000.jsonl  (2000 rows)
+2026-03-14 19:12:58  INFO        Stats — 500,000 abstracts:
+2026-03-14 19:12:58  INFO          abstracts_no_entities                        :      2,214
+2026-03-14 19:12:58  INFO          abstracts_processed                          :    500,000
+2026-03-14 19:12:58  INFO          abstracts_with_entities                      :    497,786
+2026-03-14 19:12:58  INFO          entities_accepted                            :  2,936,440
+2026-03-14 19:12:58  INFO          l1_drop_blocklist                            :    242,716
+2026-03-14 19:12:58  INFO          l1_drop_empty_after_boundary                 :    680,778
+2026-03-14 19:12:58  INFO          l1_drop_pure_numeric                         :     14,783
+2026-03-14 19:12:58  INFO          l1_drop_too_short                            :     33,769
+2026-03-14 19:12:58  INFO          negated_entities                             :  1,609,769
+2026-03-14 19:12:58  INFO          offset_failures                              :  6,030,892
+2026-03-14 19:12:58  INFO          umls_resolved                                :  1,572,787
+2026-03-14 19:12:58  INFO          umls_unresolved                              :  1,363,653
+2026-03-14 19:30:47  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00502000.jsonl  (2000 rows)
+2026-03-14 19:48:37  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00504000.jsonl  (2000 rows)
+2026-03-14 20:06:34  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00506000.jsonl  (2000 rows)
+2026-03-14 20:24:52  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00508000.jsonl  (2000 rows)
+2026-03-14 20:42:49  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00510000.jsonl  (2000 rows)
+2026-03-14 20:42:49  INFO        Stats — 510,000 abstracts:
+2026-03-14 20:42:49  INFO          abstracts_no_entities                        :      2,260
+2026-03-14 20:42:49  INFO          abstracts_processed                          :    510,000
+2026-03-14 20:42:49  INFO          abstracts_with_entities                      :    507,740
+2026-03-14 20:42:49  INFO          entities_accepted                            :  2,998,989
+2026-03-14 20:42:49  INFO          l1_drop_blocklist                            :    248,281
+2026-03-14 20:42:49  INFO          l1_drop_empty_after_boundary                 :    698,186
+2026-03-14 20:42:49  INFO          l1_drop_pure_numeric                         :     15,279
+2026-03-14 20:42:49  INFO          l1_drop_too_short                            :     34,479
+2026-03-14 20:42:49  INFO          negated_entities                             :  1,640,425
+2026-03-14 20:42:49  INFO          offset_failures                              :  6,185,892
+2026-03-14 20:42:49  INFO          umls_resolved                                :  1,605,681
+2026-03-14 20:42:49  INFO          umls_unresolved                              :  1,393,308
+2026-03-14 21:00:44  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00512000.jsonl  (2000 rows)
+2026-03-14 21:18:32  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00514000.jsonl  (2000 rows)
+2026-03-14 21:36:20  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00516000.jsonl  (2000 rows)
+2026-03-14 21:54:25  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00518000.jsonl  (2000 rows)
+2026-03-14 22:12:28  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00520000.jsonl  (2000 rows)
+2026-03-14 22:12:28  INFO        Stats — 520,000 abstracts:
+2026-03-14 22:12:28  INFO          abstracts_no_entities                        :      2,307
+2026-03-14 22:12:28  INFO          abstracts_processed                          :    520,000
+2026-03-14 22:12:28  INFO          abstracts_with_entities                      :    517,693
+2026-03-14 22:12:28  INFO          entities_accepted                            :  3,060,749
+2026-03-14 22:12:28  INFO          l1_drop_blocklist                            :    253,441
+2026-03-14 22:12:28  INFO          l1_drop_empty_after_boundary                 :    715,167
+2026-03-14 22:12:28  INFO          l1_drop_pure_numeric                         :     15,666
+2026-03-14 22:12:28  INFO          l1_drop_too_short                            :     35,167
+2026-03-14 22:12:28  INFO          negated_entities                             :  1,671,348
+2026-03-14 22:12:28  INFO          offset_failures                              :  6,342,395
+2026-03-14 22:12:28  INFO          umls_resolved                                :  1,638,008
+2026-03-14 22:12:28  INFO          umls_unresolved                              :  1,422,741
+2026-03-14 22:30:51  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00522000.jsonl  (2000 rows)
+2026-03-14 22:49:13  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00524000.jsonl  (2000 rows)
+2026-03-14 23:07:32  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00526000.jsonl  (2000 rows)
+2026-03-14 23:25:20  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00528000.jsonl  (2000 rows)
+2026-03-14 23:43:24  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00530000.jsonl  (2000 rows)
+2026-03-14 23:43:24  INFO        Stats — 530,000 abstracts:
+2026-03-14 23:43:24  INFO          abstracts_no_entities                        :      2,338
+2026-03-14 23:43:24  INFO          abstracts_processed                          :    530,000
+2026-03-14 23:43:24  INFO          abstracts_with_entities                      :    527,662
+2026-03-14 23:43:24  INFO          entities_accepted                            :  3,123,142
+2026-03-14 23:43:24  INFO          l1_drop_blocklist                            :    259,007
+2026-03-14 23:43:24  INFO          l1_drop_empty_after_boundary                 :    732,524
+2026-03-14 23:43:24  INFO          l1_drop_pure_numeric                         :     15,998
+2026-03-14 23:43:24  INFO          l1_drop_too_short                            :     35,938
+2026-03-14 23:43:24  INFO          negated_entities                             :  1,700,979
+2026-03-14 23:43:24  INFO          offset_failures                              :  6,501,079
+2026-03-14 23:43:24  INFO          umls_resolved                                :  1,670,925
+2026-03-14 23:43:24  INFO          umls_unresolved                              :  1,452,217
+2026-03-15 00:01:36  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00532000.jsonl  (2000 rows)
+2026-03-15 00:19:44  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00534000.jsonl  (2000 rows)
+2026-03-15 00:37:51  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00536000.jsonl  (2000 rows)
+2026-03-15 00:56:00  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00538000.jsonl  (2000 rows)
+2026-03-15 01:13:34  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00540000.jsonl  (2000 rows)
+2026-03-15 01:13:34  INFO        Stats — 540,000 abstracts:
+2026-03-15 01:13:34  INFO          abstracts_no_entities                        :      2,378
+2026-03-15 01:13:34  INFO          abstracts_processed                          :    540,000
+2026-03-15 01:13:34  INFO          abstracts_with_entities                      :    537,622
+2026-03-15 01:13:34  INFO          entities_accepted                            :  3,186,351
+2026-03-15 01:13:34  INFO          l1_drop_blocklist                            :    264,642
+2026-03-15 01:13:34  INFO          l1_drop_empty_after_boundary                 :    749,757
+2026-03-15 01:13:34  INFO          l1_drop_pure_numeric                         :     16,245
+2026-03-15 01:13:34  INFO          l1_drop_too_short                            :     36,630
+2026-03-15 01:13:34  INFO          negated_entities                             :  1,728,564
+2026-03-15 01:13:34  INFO          offset_failures                              :  6,657,578
+2026-03-15 01:13:34  INFO          umls_resolved                                :  1,704,681
+2026-03-15 01:13:34  INFO          umls_unresolved                              :  1,481,670
+2026-03-15 01:32:03  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00542000.jsonl  (2000 rows)
+2026-03-15 01:50:24  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00544000.jsonl  (2000 rows)
+2026-03-15 02:08:52  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00546000.jsonl  (2000 rows)
+2026-03-15 02:27:19  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00548000.jsonl  (2000 rows)
+2026-03-15 02:46:04  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00550000.jsonl  (2000 rows)
+2026-03-15 02:46:04  INFO        Stats — 550,000 abstracts:
+2026-03-15 02:46:04  INFO          abstracts_no_entities                        :      2,410
+2026-03-15 02:46:04  INFO          abstracts_processed                          :    550,000
+2026-03-15 02:46:04  INFO          abstracts_with_entities                      :    547,590
+2026-03-15 02:46:04  INFO          entities_accepted                            :  3,249,576
+2026-03-15 02:46:04  INFO          l1_drop_blocklist                            :    270,140
+2026-03-15 02:46:04  INFO          l1_drop_empty_after_boundary                 :    767,395
+2026-03-15 02:46:04  INFO          l1_drop_pure_numeric                         :     16,513
+2026-03-15 02:46:04  INFO          l1_drop_too_short                            :     37,392
+2026-03-15 02:46:04  INFO          negated_entities                             :  1,757,170
+2026-03-15 02:46:04  INFO          offset_failures                              :  6,818,869
+2026-03-15 02:46:04  INFO          umls_resolved                                :  1,738,387
+2026-03-15 02:46:04  INFO          umls_unresolved                              :  1,511,189
+2026-03-15 03:05:32  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00552000.jsonl  (2000 rows)
+2026-03-15 03:24:59  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00554000.jsonl  (2000 rows)
+2026-03-15 03:44:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00556000.jsonl  (2000 rows)
+2026-03-15 04:04:36  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00558000.jsonl  (2000 rows)
+2026-03-15 04:24:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00560000.jsonl  (2000 rows)
+2026-03-15 04:24:12  INFO        Stats — 560,000 abstracts:
+2026-03-15 04:24:12  INFO          abstracts_no_entities                        :      2,451
+2026-03-15 04:24:12  INFO          abstracts_processed                          :    560,000
+2026-03-15 04:24:12  INFO          abstracts_with_entities                      :    557,549
+2026-03-15 04:24:12  INFO          entities_accepted                            :  3,310,567
+2026-03-15 04:24:12  INFO          l1_drop_blocklist                            :    275,810
+2026-03-15 04:24:12  INFO          l1_drop_empty_after_boundary                 :    783,745
+2026-03-15 04:24:12  INFO          l1_drop_pure_numeric                         :     16,696
+2026-03-15 04:24:12  INFO          l1_drop_too_short                            :     37,960
+2026-03-15 04:24:12  INFO          negated_entities                             :  1,787,260
+2026-03-15 04:24:12  INFO          offset_failures                              :  6,967,759
+2026-03-15 04:24:12  INFO          umls_resolved                                :  1,771,298
+2026-03-15 04:24:12  INFO          umls_unresolved                              :  1,539,269
+2026-03-15 04:43:49  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00562000.jsonl  (2000 rows)
+2026-03-15 05:02:38  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00564000.jsonl  (2000 rows)
+2026-03-15 05:20:59  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00566000.jsonl  (2000 rows)
+2026-03-15 05:39:25  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00568000.jsonl  (2000 rows)
+2026-03-15 05:58:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00570000.jsonl  (2000 rows)
+2026-03-15 05:58:10  INFO        Stats — 570,000 abstracts:
+2026-03-15 05:58:10  INFO          abstracts_no_entities                        :      2,493
+2026-03-15 05:58:10  INFO          abstracts_processed                          :    570,000
+2026-03-15 05:58:10  INFO          abstracts_with_entities                      :    567,507
+2026-03-15 05:58:10  INFO          entities_accepted                            :  3,371,832
+2026-03-15 05:58:10  INFO          l1_drop_blocklist                            :    281,671
+2026-03-15 05:58:10  INFO          l1_drop_empty_after_boundary                 :    800,470
+2026-03-15 05:58:10  INFO          l1_drop_pure_numeric                         :     16,937
+2026-03-15 05:58:10  INFO          l1_drop_too_short                            :     38,577
+2026-03-15 05:58:10  INFO          negated_entities                             :  1,818,791
+2026-03-15 05:58:10  INFO          offset_failures                              :  7,119,972
+2026-03-15 05:58:10  INFO          umls_resolved                                :  1,804,137
+2026-03-15 05:58:10  INFO          umls_unresolved                              :  1,567,695
+2026-03-15 06:16:40  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00572000.jsonl  (2000 rows)
+2026-03-15 06:34:22  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00574000.jsonl  (2000 rows)
+2026-03-15 06:50:58  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00576000.jsonl  (2000 rows)
+2026-03-15 07:07:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00578000.jsonl  (2000 rows)
+2026-03-15 07:23:45  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00580000.jsonl  (2000 rows)
+2026-03-15 07:23:45  INFO        Stats — 580,000 abstracts:
+2026-03-15 07:23:45  INFO          abstracts_no_entities                        :      2,529
+2026-03-15 07:23:45  INFO          abstracts_processed                          :    580,000
+2026-03-15 07:23:45  INFO          abstracts_with_entities                      :    577,471
+2026-03-15 07:23:45  INFO          entities_accepted                            :  3,435,240
+2026-03-15 07:23:45  INFO          l1_drop_blocklist                            :    287,143
+2026-03-15 07:23:45  INFO          l1_drop_empty_after_boundary                 :    818,169
+2026-03-15 07:23:45  INFO          l1_drop_pure_numeric                         :     17,143
+2026-03-15 07:23:45  INFO          l1_drop_too_short                            :     39,240
+2026-03-15 07:23:45  INFO          negated_entities                             :  1,848,472
+2026-03-15 07:23:45  INFO          offset_failures                              :  7,276,595
+2026-03-15 07:23:45  INFO          umls_resolved                                :  1,837,973
+2026-03-15 07:23:45  INFO          umls_unresolved                              :  1,597,267
+2026-03-15 07:39:47  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00582000.jsonl  (2000 rows)
+2026-03-15 07:56:11  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00584000.jsonl  (2000 rows)
+2026-03-15 07:59:02  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/disease_ner/ckpt_00584342.jsonl  (342 rows)
+2026-03-15 07:59:02  INFO      Streaming CSV closed: /home/satyartha.p/Manan/CVD_BERT_phase1/results/disease/disease_NER_BERT3+GLiNER4_threshold2of4_results.csv  (584,342 rows written)
+2026-03-15 07:59:02  INFO        Stats — FINAL:
+2026-03-15 07:59:02  INFO          abstracts_no_entities                        :      2,540
+2026-03-15 07:59:02  INFO          abstracts_processed                          :    584,342
+2026-03-15 07:59:02  INFO          abstracts_with_entities                      :    581,802
+2026-03-15 07:59:02  INFO          entities_accepted                            :  3,463,588
+2026-03-15 07:59:02  INFO          l1_drop_blocklist                            :    289,534
+2026-03-15 07:59:02  INFO          l1_drop_empty_after_boundary                 :    825,946
+2026-03-15 07:59:02  INFO          l1_drop_pure_numeric                         :     17,217
+2026-03-15 07:59:02  INFO          l1_drop_too_short                            :     39,528
+2026-03-15 07:59:02  INFO          negated_entities                             :  1,859,692
+2026-03-15 07:59:02  INFO          offset_failures                              :  7,345,610
+2026-03-15 07:59:02  INFO          umls_resolved                                :  1,852,977
+2026-03-15 07:59:02  INFO          umls_unresolved                              :  1,610,611
+2026-03-15 07:59:38  INFO      ================================================================================
+2026-03-15 07:59:38  INFO      RANDOM SAMPLE — DISEASE  (10 of 584,342 rows)
+2026-03-15 07:59:38  INFO      ================================================================================
+2026-03-15 07:59:38  INFO        PMID    : 19034177
+2026-03-15 07:59:38  INFO        Year    : 2008
+2026-03-15 07:59:38  INFO        Journal : Journal of pediatric orthopedics
+2026-03-15 07:59:38  INFO        Title   : Mortality and life-threatening events after vertical expandable prosthetic titanium rib surgery in c
+2026-03-15 07:59:38  INFO        disease_m1_raw                          : hypoplastic(0.83); chest wall(0.86); spine deformity(0.72); thoracic(0.98); insufficiency syndrome(0.97); thoracic(0.81)
+2026-03-15 07:59:38  INFO        disease_m2_raw                          : hypoplastic chest wall and spine deformity(0.96); thoracic insufficiency syndrome(0.96); death(0.57); thoracic insuffici
+2026-03-15 07:59:38  INFO        disease_m3_raw                          : Severe complex(1.00); hypoplastic chest wall(1.00); and(0.73); spine deformity(0.99); with(1.00); thoracic insufficiency
+2026-03-15 07:59:38  INFO        disease_gliner_raw                      : Jeune syndrome(0.89); Jarcho-Levin syndrome(0.93); Jeune syndrome(0.89); Jarcho-Levin syndrome(0.92); Jeune syndrome(0.9
+2026-03-15 07:59:38  INFO        disease_accepted_raw                    : hypoplastic chest wall; hypoplastic chest wall; spine deformity; thoracic insufficiency; Jeune syndrome; Jarcho-Levin sy
+2026-03-15 07:59:38  INFO        disease_accepted_normalized             : hypoplastic chest wall; hypoplastic chest wall; spine deformity; thoracic insufficiency; Jeune syndrome; Jarcho-Levin sy
+2026-03-15 07:59:38  INFO        disease_confidence_scores               : hypoplastic chest wall:0.750; hypoplastic chest wall:0.750; spine deformity:0.500; thoracic insufficiency:0.750; Jeune s
+2026-03-15 07:59:38  INFO        disease_umls_cui                        : Jeune syndrome=C0265275; renal failure=C0035078; liver failure=C0085605; necrotizing enterocolitis=C4082937; acute respi
+2026-03-15 07:59:38  INFO        disease_umls_canonical                  : Jeune syndrome=Jeune thoracic dystrophy; renal failure=Renal failure syndrome; liver failure=Hepatic failure; necrotizin
+2026-03-15 07:59:38  INFO        disease_negated                         : nan
+2026-03-15 07:59:38  INFO        disease_vote_distribution               : 1/4=27; 2/4=4; 3/4=6; 4/4=6
+2026-03-15 07:59:38  INFO        disease_total_extracted                 : 43
+2026-03-15 07:59:38  INFO        disease_total_accepted                  : 16
+2026-03-15 07:59:38  INFO        offset_failures                         : jeune(m0) | jarcho(m0) | levin syndrome(m0) | jeune(m0) | jarcho(m0) | levin syndrome(m0) | jeune(m0) | jarcho(m0) | lev
+2026-03-15 07:59:38  INFO        processing_notes                        : nan
+2026-03-15 07:59:38  INFO      --------------------------------------------------------------------------------
+2026-03-15 07:59:38  INFO        PMID    : 33818935
+2026-03-15 07:59:38  INFO        Year    : 2021
+2026-03-15 07:59:38  INFO        Journal : Urologiia (Moscow, Russia : 1999)
+2026-03-15 07:59:38  INFO        Title   : [Effect of Tadalafil SZ on endothelial function in patients with erectile dysfunction].
+2026-03-15 07:59:38  INFO        disease_m1_raw                          : erectile(0.97); dysfunction(0.97); erd(0.91); erd(0.96); benign(0.98); prostatic hyperplasia(0.99); erectile(0.98); dysf
+2026-03-15 07:59:38  INFO        disease_m2_raw                          : erectile dysfunction(0.97); erd(0.97); erd(0.96); benign prostatic hyperplasia(0.96); erectile dysfunction(0.97); cardio
+2026-03-15 07:59:38  INFO        disease_m3_raw                          : The aim of the study was to assess the efficacy and safety of taking tadalafil at a dose of 5 mg per day or 20 mg " on d
+2026-03-15 07:59:38  INFO        disease_gliner_raw                      : cardiovascular pathology(0.57); ischemic heart disease(0.79)
+2026-03-15 07:59:38  INFO        disease_accepted_raw                    : erectile dysfunction; endothelial dysfunction; ERD; benign prostatic hyperplasia; benign prostatic hyperplasia; cardiova
+2026-03-15 07:59:38  INFO        disease_accepted_normalized             : erectile dysfunction; endothelial dysfunction; ERD; benign prostatic hyperplasia; benign prostatic hyperplasia; cardiova
+2026-03-15 07:59:38  INFO        disease_confidence_scores               : erectile dysfunction:0.750; endothelial dysfunction:0.500; ERD:0.750; benign prostatic hyperplasia:0.750; benign prostat
+2026-03-15 07:59:38  INFO        disease_umls_cui                        : erectile dysfunction=C0242350; endothelial dysfunction=C0856169; benign prostatic hyperplasia=C1704272; benign prostatic
+2026-03-15 07:59:38  INFO        disease_umls_canonical                  : erectile dysfunction=Erectile dysfunction; endothelial dysfunction=endothelial dysfunction; benign prostatic hyperplasia
+2026-03-15 07:59:38  INFO        disease_negated                         : nan
+2026-03-15 07:59:38  INFO        disease_vote_distribution               : 1/4=13; 2/4=1; 3/4=5; 4/4=2
+2026-03-15 07:59:38  INFO        disease_total_extracted                 : 21
+2026-03-15 07:59:38  INFO        disease_total_accepted                  : 8
+2026-03-15 07:59:38  INFO        offset_failures                         : erd(m0) | erd(m0) | erd(m0) | erd(m1) | erd(m1) | erd(m1) | The aim of the study was to assess the efficacy and safety o
+2026-03-15 07:59:38  INFO        processing_notes                        : nan
+2026-03-15 07:59:38  INFO      --------------------------------------------------------------------------------
+2026-03-15 07:59:38  INFO        PMID    : 40466843
+2026-03-15 07:59:38  INFO        Year    : 2025
+2026-03-15 07:59:38  INFO        Journal : Heart rhythm
+2026-03-15 07:59:38  INFO        Title   : Stroke risks in women vs men in Asian patients with atrial fibrillation: A temporal trend analysis a
+2026-03-15 07:59:38  INFO        disease_m1_raw                          : atrial(0.99); fibrillation(0.99); af(0.99); stroke(0.83); af(0.99); af(0.99); ischemic(0.89); stroke(0.91); cha(0.89); a
+2026-03-15 07:59:38  INFO        disease_m2_raw                          : atrial fibrillation(0.96); af(0.96); stroke(0.96); af(0.96); af(0.96); ischemic stroke(0.83); af(0.96); stroke(0.96)
+2026-03-15 07:59:38  INFO        disease_m3_raw                          : The 2024 European guidelines for(1.00); atrial fibrillation(1.00); ((1.00); AF(1.00); ) recommended the use of the sex -
+2026-03-15 07:59:38  INFO        disease_gliner_raw                      : atrial fibrillation(0.53)
+2026-03-15 07:59:38  INFO        disease_accepted_raw                    : atrial fibrillation; AF; ischemic stroke; CHA
+2026-03-15 07:59:38  INFO        disease_accepted_normalized             : atrial fibrillation; AF; ischemic stroke; CHA
+2026-03-15 07:59:38  INFO        disease_confidence_scores               : atrial fibrillation:1.000; AF:0.750; ischemic stroke:0.750; CHA:0.500
+2026-03-15 07:59:38  INFO        disease_umls_cui                        : atrial fibrillation=C0004238; ischemic stroke=C0948008
+2026-03-15 07:59:38  INFO        disease_umls_canonical                  : atrial fibrillation=Atrial fibrillation; ischemic stroke=Ischemic stroke
+2026-03-15 07:59:38  INFO        disease_negated                         : nan
+2026-03-15 07:59:38  INFO        disease_vote_distribution               : 1/4=11; 2/4=1; 3/4=2; 4/4=1
+2026-03-15 07:59:38  INFO        disease_total_extracted                 : 15
+2026-03-15 07:59:38  INFO        disease_total_accepted                  : 4
+2026-03-15 07:59:38  INFO        offset_failures                         : af(m0) | af(m0) | af(m0) | cha(m0) | af(m0) | af(m1) | af(m1) | af(m1) | af(m1) | recommended the use of the sex - less 
+2026-03-15 07:59:38  INFO        processing_notes                        : nan
+2026-03-15 07:59:38  INFO      --------------------------------------------------------------------------------
+2026-03-15 07:59:38  INFO        PMID    : 7656543
+2026-03-15 07:59:38  INFO        Year    : 1995
+2026-03-15 07:59:38  INFO        Journal : Clinics in chest medicine
+2026-03-15 07:59:38  INFO        Title   : Thrombolytic therapy for venous thromboembolism. Complications and contraindications.
+2026-03-15 07:59:38  INFO        disease_m1_raw                          : acute(0.52); deep vein thrombosis(0.84); acute(0.67); pulmonary embolism(0.84); acute(0.54); myocardial(0.53); acute(0.7
+2026-03-15 07:59:38  INFO        disease_m2_raw                          : deep vein thrombosis(0.96); acute pulmonary embolism(0.85); myocardial(0.61); acute myocardial infarction(0.80); bleedin
+2026-03-15 07:59:38  INFO        disease_m3_raw                          : There is renewed interest in the treatment of acute(1.00); deep vein thrombosis(1.00); and acute(0.79); pulmonary emboli
+2026-03-15 07:59:38  INFO        disease_gliner_raw                      : acute deep vein thrombosis(0.51)
+2026-03-15 07:59:38  INFO        disease_accepted_raw                    : There is renewed interest in the treatment of acute; deep vein thrombosis; pulmonary embolism; acute myocardial of; Blee
+2026-03-15 07:59:38  INFO        disease_accepted_normalized             : There is renewed interest in the treatment of acute; deep vein thrombosis; pulmonary embolism; acute myocardial of; Blee
+2026-03-15 07:59:38  INFO        disease_confidence_scores               : There is renewed interest in the treatment of acute:0.500; deep vein thrombosis:1.000; pulmonary embolism:0.750; acute m
+2026-03-15 07:59:38  INFO        disease_umls_cui                        : deep vein thrombosis=C0149871; pulmonary embolism=C0034065; Bleeding=C0019080; acute myocardial infarction=C0155626
+2026-03-15 07:59:38  INFO        disease_umls_canonical                  : deep vein thrombosis=Deep venous thrombosis; pulmonary embolism=Pulmonary embolism; Bleeding=Hemorrhage; acute myocardia
+2026-03-15 07:59:38  INFO        disease_negated                         : nan
+2026-03-15 07:59:38  INFO        disease_vote_distribution               : 1/4=4; 2/4=2; 3/4=3; 4/4=1
+2026-03-15 07:59:38  INFO        disease_total_extracted                 : 10
+2026-03-15 07:59:38  INFO        disease_total_accepted                  : 6
+2026-03-15 07:59:38  INFO        offset_failures                         : bleeding(m0) | bleeding(m1) | and because of the development of newer, fibrin - specific drugs(m2)
+2026-03-15 07:59:38  INFO        processing_notes                        : nan
+2026-03-15 07:59:38  INFO      --------------------------------------------------------------------------------
+2026-03-15 07:59:38  INFO        PMID    : 7554188
+2026-03-15 07:59:38  INFO        Year    : 1995
+2026-03-15 07:59:38  INFO        Journal : Circulation
+2026-03-15 07:59:38  INFO        Title   : Mental stress-induced ischemia in the laboratory and ambulatory ischemia during daily life. Associat
+2026-03-15 07:59:38  INFO        disease_m1_raw                          : ischemia(0.68); ischemia(0.76); myocardial(0.95); ischemia(0.95); ischemia(0.56); ischemia(0.70); coronary(0.99); diseas
+2026-03-15 07:59:38  INFO        disease_m2_raw                          : ischemia(0.96); ischemia(0.96); ischemia(0.96); myocardial ischemia(0.96); ischemia(0.96); ischemic(0.93); ischemia(0.96
+2026-03-15 07:59:38  INFO        disease_m3_raw                          : The purpose of this study was to determine the correspondence of mental stress - induced(1.00); ischemia(1.00); in the l
+2026-03-15 07:59:38  INFO        disease_gliner_raw                      : ischemia(0.72); ischemia(0.73); ischemia(0.59); ischemia(0.77); ischemia(0.62); ischemia(0.72); coronary disease(0.57); 
+2026-03-15 07:59:38  INFO        disease_accepted_raw                    : ischemia; coronary disease; ischemic
+2026-03-15 07:59:38  INFO        disease_accepted_normalized             : ischemia; coronary disease; ischemic
+2026-03-15 07:59:38  INFO        disease_confidence_scores               : ischemia:1.000; coronary disease:1.000; ischemic:0.500
+2026-03-15 07:59:38  INFO        disease_umls_cui                        : ischemia=C0022116; coronary disease=C1956346
+2026-03-15 07:59:38  INFO        disease_umls_canonical                  : ischemia=Ischemia; coronary disease=Disorder of coronary artery
+2026-03-15 07:59:38  INFO        disease_negated                         : nan
+2026-03-15 07:59:38  INFO        disease_vote_distribution               : 1/4=17; 2/4=1; 4/4=2
+2026-03-15 07:59:38  INFO        disease_total_extracted                 : 20
+2026-03-15 07:59:38  INFO        disease_total_accepted                  : 3
+2026-03-15 07:59:38  INFO        offset_failures                         : The purpose of this study was to determine the correspondence of mental stress - induced(m2) | out of hospital. One hund
+2026-03-15 07:59:38  INFO        processing_notes                        : nan
+2026-03-15 07:59:38  INFO      --------------------------------------------------------------------------------
+2026-03-15 07:59:38  INFO        PMID    : 25153633
+2026-03-15 07:59:38  INFO        Year    : 2014
+2026-03-15 07:59:38  INFO        Journal : International journal of molecular sciences
+2026-03-15 07:59:38  INFO        Title   : Simvastatin attenuates the oxidative stress, endothelial thrombogenicity and the inducibility of atr
+2026-03-15 07:59:38  INFO        disease_m1_raw                          : atrial(0.98); fibrillation(0.98); af(0.99); af(0.94); myocardial(0.98); infarction(0.97); mi(0.87); heart(0.96); failure
+2026-03-15 07:59:38  INFO        disease_m2_raw                          : atrial fibrillation(0.96); af(0.96); af(0.97); myocardial infarction(0.96); mi(0.95); heart failure(0.96); hf(0.96); mi(
+2026-03-15 07:59:38  INFO        disease_m3_raw                          : Increased atrial oxidative stress has an important role in inducing and maintaining(1.00); atrial fibrillation(1.00); ((
+2026-03-15 07:59:38  INFO        disease_gliner_raw                      : nan
+2026-03-15 07:59:38  INFO        disease_accepted_raw                    : atrial fibrillation; AF; myocardial infarction; MI; heart failure; HF; fibrosis; group were significantly improved by si
+2026-03-15 07:59:38  INFO        disease_accepted_normalized             : atrial fibrillation; AF; myocardial infarction; MI; heart failure; HF; fibrosis; group were significantly improved by si
+2026-03-15 07:59:38  INFO        disease_confidence_scores               : atrial fibrillation:0.750; AF:0.750; myocardial infarction:0.750; MI:0.750; heart failure:0.750; HF:0.750; fibrosis:0.75
+2026-03-15 07:59:38  INFO        disease_umls_cui                        : atrial fibrillation=C0004238; myocardial infarction=C0027051; heart failure=C0018801; fibrosis=C0016059
+2026-03-15 07:59:38  INFO        disease_umls_canonical                  : atrial fibrillation=Atrial fibrillation; myocardial infarction=Myocardial infarction; heart failure=Heart failure; fibro
+2026-03-15 07:59:38  INFO        disease_negated                         : nan
+2026-03-15 07:59:38  INFO        disease_vote_distribution               : 1/4=19; 2/4=1; 3/4=8
+2026-03-15 07:59:38  INFO        disease_total_extracted                 : 28
+2026-03-15 07:59:38  INFO        disease_total_accepted                  : 9
+2026-03-15 07:59:38  INFO        offset_failures                         : af(m0) | af(m0) | mi(m0) | hf(m0) | mi(m0) | af(m0) | af(m0) | af(m0) | mi(m0) | mi(m0) | mi(m0) | af(m0) | hf(m0) | af(
+2026-03-15 07:59:38  INFO        processing_notes                        : nan
+2026-03-15 07:59:38  INFO      --------------------------------------------------------------------------------
+2026-03-15 07:59:38  INFO        PMID    : 30570234
+2026-03-15 07:59:38  INFO        Year    : 2018
+2026-03-15 07:59:38  INFO        Journal : Revue medicale de Liege
+2026-03-15 07:59:38  INFO        Title   : [Management of hyperglycaemia of type 2 diabetes. Paradigm change according to the ADA-EASD consensu
+2026-03-15 07:59:38  INFO        disease_m1_raw                          : hyperglycaemia(0.85); type(0.98); 2 diabetes(0.98); diabetes(0.66); cardiovascular(0.94); disease(0.99); atherosclerotic
+2026-03-15 07:59:38  INFO        disease_m2_raw                          : hyperglycaemia(0.96); type 2 diabetes(0.96); diabetes(0.61); cardiovascular disease(0.96); atherosclerotic(0.94); cardio
+2026-03-15 07:59:38  INFO        disease_m3_raw                          : The strategy for the management of(1.00); hyperglycaemia(1.00); in(1.00); type 2 diabetes(1.00); was updated in October 
+2026-03-15 07:59:38  INFO        disease_gliner_raw                      : atherosclerotic cardiovascular disease(0.61); heart failure(0.80); renal disease(0.56)
+2026-03-15 07:59:38  INFO        disease_accepted_raw                    : hyperglycaemia; type 2 diabetes; Diabetes; cardiovascular disease; atherosclerotic cardiovascular disease; heart failure
+2026-03-15 07:59:38  INFO        disease_accepted_normalized             : hyperglycaemia; type 2 diabetes; Diabetes; cardiovascular disease; atherosclerotic cardiovascular disease; heart failure
+2026-03-15 07:59:38  INFO        disease_confidence_scores               : hyperglycaemia:0.750; type 2 diabetes:0.750; Diabetes:0.750; cardiovascular disease:0.750; atherosclerotic cardiovascula
+2026-03-15 07:59:38  INFO        disease_umls_cui                        : type 2 diabetes=C0011860; Diabetes=C0011849; cardiovascular disease=C0007222; atherosclerotic cardiovascular disease=C00
+2026-03-15 07:59:38  INFO        disease_umls_canonical                  : type 2 diabetes=Type 2 diabetes mellitus; Diabetes=Diabetes mellitus; cardiovascular disease=Disorder of cardiovascular 
+2026-03-15 07:59:38  INFO        disease_negated                         : nan
+2026-03-15 07:59:38  INFO        disease_vote_distribution               : 1/4=12; 2/4=2; 3/4=5; 4/4=3
+2026-03-15 07:59:38  INFO        disease_total_extracted                 : 22
+2026-03-15 07:59:38  INFO        disease_total_accepted                  : 10
+2026-03-15 07:59:38  INFO        offset_failures                         : diabetes(m0) | diabetes(m0) | diabetes(m1) | hyperglycemie(m1) | diabetes(m1) | Association ( ADA ) and the European Ass
+2026-03-15 07:59:38  INFO        processing_notes                        : nan
+2026-03-15 07:59:38  INFO      --------------------------------------------------------------------------------
+2026-03-15 07:59:38  INFO        PMID    : 9146617
+2026-03-15 07:59:38  INFO        Year    : 1997
+2026-03-15 07:59:38  INFO        Journal : The Journal of urology
+2026-03-15 07:59:38  INFO        Title   : Transvesical prostatectomy in elderly patients.
+2026-03-15 07:59:38  INFO        disease_m1_raw                          : cystolithiasis(0.71); bladder(0.53); diverticulum(0.85); urinary(0.75); retention(0.70); urinary symptoms(0.59); cystoli
+2026-03-15 07:59:38  INFO        disease_m2_raw                          : cystolithiasis(0.96); bladder diverticulum(0.95); urinary retention(0.95); obstructive(0.94); urinary symptoms(0.85); cy
+2026-03-15 07:59:38  INFO        disease_m3_raw                          : We assessed the results of transvesical prostatectomy in patients older than 80 years. We studied 98 patients 80 to 90 y
+2026-03-15 07:59:38  INFO        disease_gliner_raw                      : large bladder diverticulum(0.51); prostatic bleeding(0.54); bladder diverticulum(0.57); ischemic heart disease(0.81); di
+2026-03-15 07:59:38  INFO        disease_accepted_raw                    : cystolithiasis; bladder diverticulum; urinary retention; prostatic bleeding; ischemic heart disease; diabetes mellitus; 
+2026-03-15 07:59:38  INFO        disease_accepted_normalized             : cystolithiasis; bladder diverticulum; urinary retention; prostatic bleeding; ischemic heart disease; diabetes mellitus; 
+2026-03-15 07:59:38  INFO        disease_confidence_scores               : cystolithiasis:0.750; bladder diverticulum:1.000; urinary retention:0.750; prostatic bleeding:1.000; ischemic heart dise
+2026-03-15 07:59:38  INFO        disease_umls_cui                        : ischemic heart disease=C0151744; diabetes mellitus=C0011849; urinary tract infection=C0042029; wound infection=C0043241;
+2026-03-15 07:59:38  INFO        disease_umls_canonical                  : ischemic heart disease=Myocardial ischemia; diabetes mellitus=Diabetes mellitus; urinary tract infection=Urinary tract i
+2026-03-15 07:59:38  INFO        disease_negated                         : deaths|1118:1124; or life threatening complications were noted. The immediate postoperative complications included|1125:
+2026-03-15 07:59:38  INFO        disease_vote_distribution               : 1/4=20; 2/4=3; 3/4=5; 4/4=6
+2026-03-15 07:59:38  INFO        disease_total_extracted                 : 34
+2026-03-15 07:59:38  INFO        disease_total_accepted                  : 14
+2026-03-15 07:59:38  INFO        offset_failures                         : bladder neck constriction(m1) | We assessed the results of transvesical prostatectomy in patients older than 80 years. W
+2026-03-15 07:59:38  INFO        processing_notes                        : nan
+2026-03-15 07:59:38  INFO      --------------------------------------------------------------------------------
+2026-03-15 07:59:38  INFO        PMID    : 17003811
+2026-03-15 07:59:38  INFO        Year    : 2007
+2026-03-15 07:59:38  INFO        Journal : Kidney international
+2026-03-15 07:59:38  INFO        Title   : Impact of obesity on arteriovenous fistula outcomes in dialysis patients.
+2026-03-15 07:59:38  INFO        disease_m1_raw                          : diabetes(0.88); coronary(0.97); artery disease(0.96); peripheral(0.89); vascular disease(0.92); obesity(0.62)
+2026-03-15 07:59:38  INFO        disease_m2_raw                          : diabetes(0.96); coronary artery disease(0.96); peripheral vascular disease(0.96); obesity(0.93); obesity(0.93)
+2026-03-15 07:59:38  INFO        disease_m3_raw                          : Fistula use for dialysis is less frequent among(1.00); obese(1.00); than non -(1.00); obese(1.00); patients. This discre
+2026-03-15 07:59:38  INFO        disease_gliner_raw                      : coronary artery disease(0.60); peripheral vascular disease(0.63)
+2026-03-15 07:59:38  INFO        disease_accepted_raw                    : diabetes; coronary artery disease; peripheral vascular disease; obesity
+2026-03-15 07:59:38  INFO        disease_accepted_normalized             : diabetes; coronary artery disease; peripheral vascular disease; obesity
+2026-03-15 07:59:38  INFO        disease_confidence_scores               : diabetes:0.750; coronary artery disease:1.000; peripheral vascular disease:1.000; obesity:0.750
+2026-03-15 07:59:38  INFO        disease_umls_cui                        : diabetes=C0011849; coronary artery disease=C1956346; peripheral vascular disease=C0085096; obesity=C0028754
+2026-03-15 07:59:38  INFO        disease_umls_canonical                  : diabetes=Diabetes mellitus; coronary artery disease=Disorder of coronary artery; peripheral vascular disease=Peripheral 
+2026-03-15 07:59:38  INFO        disease_negated                         : nan
+2026-03-15 07:59:38  INFO        disease_vote_distribution               : 1/4=18; 3/4=2; 4/4=2
+2026-03-15 07:59:38  INFO        disease_total_extracted                 : 22
+2026-03-15 07:59:38  INFO        disease_total_accepted                  : 4
+2026-03-15 07:59:38  INFO        offset_failures                         : than non(m2) | patients, a higher primary failure rate ( fistulas that are never usable for dialysis ), or a higher seco
+2026-03-15 07:59:38  INFO        processing_notes                        : nan
+2026-03-15 07:59:38  INFO      --------------------------------------------------------------------------------
+2026-03-15 07:59:38  INFO        PMID    : 23918401
+2026-03-15 07:59:38  INFO        Year    : 2013
+2026-03-15 07:59:38  INFO        Journal : Proceedings of the National Academy of Sciences of the Unite
+2026-03-15 07:59:38  INFO        Title   : On-chip phenotypic analysis of inflammatory monocytes in atherogenesis and myocardial infarction.
+2026-03-15 07:59:38  INFO        disease_m1_raw                          : atherosclerosis(0.95); myocardial(0.99); infarction(0.97); acute myocardial(0.54); infarction(0.99); myocardial(0.86); i
+2026-03-15 07:59:38  INFO        disease_m2_raw                          : atherosclerosis(0.96); atherogenesis(0.96); myocardial infarction(0.96); acute(0.63); myocardial infarction(0.90); myoca
+2026-03-15 07:59:38  INFO        disease_m3_raw                          : Monocyte recruitment to inflamed arterial endothelium initiates plaque formation and drives progression of(1.00); athero
+2026-03-15 07:59:38  INFO        disease_gliner_raw                      : myocardial infarction(0.51)
+2026-03-15 07:59:38  INFO        disease_accepted_raw                    : atherosclerosis; myocardial infarction; hypertriglyceridemia; atherogenesis; acute myocardial infarction
+2026-03-15 07:59:38  INFO        disease_accepted_normalized             : atherosclerosis; myocardial infarction; hypertriglyceridemia; atherogenesis; acute myocardial infarction
+2026-03-15 07:59:38  INFO        disease_confidence_scores               : atherosclerosis:0.750; myocardial infarction:1.000; hypertriglyceridemia:0.750; atherogenesis:0.500; acute myocardial in
+2026-03-15 07:59:38  INFO        disease_umls_cui                        : atherosclerosis=C0004153; myocardial infarction=C0027051; hypertriglyceridemia=C1522137; acute myocardial infarction=C01
+2026-03-15 07:59:38  INFO        disease_umls_canonical                  : atherosclerosis=Atherosclerosis; myocardial infarction=Myocardial infarction; hypertriglyceridemia=Hypertriglyceridemia;
+2026-03-15 07:59:38  INFO        disease_negated                         : nan
+2026-03-15 07:59:38  INFO        disease_vote_distribution               : 1/4=9; 2/4=2; 3/4=2; 4/4=1
+2026-03-15 07:59:38  INFO        disease_total_extracted                 : 14
+2026-03-15 07:59:38  INFO        disease_total_accepted                  : 5
+2026-03-15 07:59:38  INFO        offset_failures                         : Three distinct monocyte subsets are detected in circulation ( CD14 ( + + ) CD16 ( - ), CD14 ( + + ) CD16 ( + ), and CD14
+2026-03-15 07:59:38  INFO        processing_notes                        : nan
+2026-03-15 07:59:38  INFO      --------------------------------------------------------------------------------
+2026-03-15 07:59:38  INFO      ================================================================================
+2026-03-15 07:59:38  INFO      disease_ner.py COMPLETE

@@ -1,0 +1,1406 @@
+2026-03-11 18:33:08  INFO      ======================================================================
+2026-03-11 18:33:08  INFO      CHEMICAL NER  v4  —  3 BERT + GLiNER, vote 2/4, streaming output
+2026-03-11 18:33:08  INFO        M1 : alvaroalon2/biobert_chemical_ner
+2026-03-11 18:33:08  INFO        M2 : OpenMed/OpenMed-NER-PharmaDetect-BigMed-278M
+2026-03-11 18:33:08  INFO        M3 : pruas/BENT-PubMedBERT-NER-Chemical  (replaces d4data)
+2026-03-11 18:33:08  INFO        M4 : urchade/gliner_mediumv2.1
+2026-03-11 18:33:08  INFO        Dosage stripping: ON
+2026-03-11 18:33:08  INFO        Output CSV (live): /home/satyartha.p/Manan/CVD_BERT_phase1/results/chemical/chem_NER_BERT3+GLiNER4_threshold2of4_results.csv
+2026-03-11 18:33:08  INFO      ======================================================================
+2026-03-11 18:33:08  INFO      ============================================================
+2026-03-11 18:33:08  INFO      PyTorch version : 2.6.0+cu118
+2026-03-11 18:33:08  INFO      CUDA available  : True
+2026-03-11 18:33:08  INFO      CUDA version    : 11.8
+2026-03-11 18:33:08  INFO        GPU 0: Tesla V100-SXM2-32GB  (34.1 GB)
+2026-03-11 18:33:08  INFO      ============================================================
+2026-03-11 18:33:08  INFO      Loading corpus: /home/satyartha.p/Manan/CVD_BERT_phase1/cvd_testset_25py_preprocessed.csv
+2026-03-11 18:33:08  INFO      Raw corpus shape: (775, 10)
+2026-03-11 18:33:08  INFO      Corpus after dropna: 775 rows
+2026-03-11 18:33:09  INFO      UMLS lookup loaded: 314,178 entries from /home/satyartha.p/Manan/CVD_BERT_phase1/umls_lookups/chem_lookup.json
+2026-03-11 18:33:09  INFO      Loading models …
+2026-03-11 18:33:15  INFO        Loading: alvaroalon2/biobert_chemical_ner
+2026-03-11 18:33:19  INFO        OK: alvaroalon2/biobert_chemical_ner
+2026-03-11 18:33:19  INFO        Loading: OpenMed/OpenMed-NER-PharmaDetect-BigMed-278M
+2026-03-11 18:33:25  INFO        OK: OpenMed/OpenMed-NER-PharmaDetect-BigMed-278M
+2026-03-11 18:33:25  INFO        Loading: pruas/BENT-PubMedBERT-NER-Chemical
+2026-03-11 18:33:30  INFO        OK: pruas/BENT-PubMedBERT-NER-Chemical
+2026-03-11 18:33:30  INFO        Loading GLiNER: urchade/gliner_mediumv2.1
+2026-03-11 18:33:38  INFO        GLiNER OK
+2026-03-11 18:33:38  INFO      All models loaded.
+2026-03-11 18:33:38  INFO      Streaming CSV open (new): /home/satyartha.p/Manan/CVD_BERT_phase1/results/chemical/chem_NER_BERT3+GLiNER4_threshold2of4_results.csv
+2026-03-11 18:39:50  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00000775.jsonl  (775 rows)
+2026-03-11 18:39:50  INFO      Streaming CSV closed: /home/satyartha.p/Manan/CVD_BERT_phase1/results/chemical/chem_NER_BERT3+GLiNER4_threshold2of4_results.csv  (775 rows written)
+2026-03-11 18:39:50  INFO        Stats — FINAL:
+2026-03-11 18:39:50  INFO          abstracts_no_entities                        :        422
+2026-03-11 18:39:50  INFO          abstracts_processed                          :        775
+2026-03-11 18:39:50  INFO          abstracts_with_entities                      :        353
+2026-03-11 18:39:50  INFO          entities_accepted                            :        950
+2026-03-11 18:39:50  INFO          l1_dosage_stripped                           :          2
+2026-03-11 18:39:50  INFO          l1_drop_blocklist                            :         12
+2026-03-11 18:39:50  INFO          l1_drop_empty_after_boundary                 :         39
+2026-03-11 18:39:50  INFO          l1_drop_empty_word                           :        228
+2026-03-11 18:39:50  INFO          l1_drop_pure_numeric                         :         55
+2026-03-11 18:39:50  INFO          l1_drop_too_short                            :        147
+2026-03-11 18:39:50  INFO          negated_entities                             :        625
+2026-03-11 18:39:50  INFO          offset_failures                              :      1,377
+2026-03-11 18:39:50  INFO          umls_resolved                                :        671
+2026-03-11 18:39:50  INFO          umls_unresolved                              :        279
+2026-03-11 18:39:51  INFO      ================================================================================
+2026-03-11 18:39:51  INFO      RANDOM SAMPLE — CHEMICAL  (10 of 775 rows)
+2026-03-11 18:39:51  INFO      ================================================================================
+2026-03-11 18:39:51  INFO        PMID    : 22414884
+2026-03-11 18:39:51  INFO        Year    : 2012
+2026-03-11 18:39:51  INFO        Journal : Seminars in perinatology
+2026-03-11 18:39:51  INFO        Title   : Managing the patent ductus arteriosus in the premature neonate: a new look at what we thought we kne
+2026-03-11 18:39:51  INFO        offset_failures                         : nan
+2026-03-11 18:39:51  INFO        processing_notes                        : nan
+2026-03-11 18:39:51  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:39:51  INFO        PMID    : 36622338
+2026-03-11 18:39:51  INFO        Year    : 2023
+2026-03-11 18:39:51  INFO        Journal : Blood advances
+2026-03-11 18:39:51  INFO        Title   : Comorbidities in transplant recipients with acute myeloid leukemia receiving low-intensity condition
+2026-03-11 18:39:51  INFO        offset_failures                         : nan
+2026-03-11 18:39:51  INFO        processing_notes                        : nan
+2026-03-11 18:39:51  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:39:51  INFO        PMID    : 18705251
+2026-03-11 18:39:51  INFO        Year    : 2008
+2026-03-11 18:39:51  INFO        Journal : Journal of the Indian Medical Association
+2026-03-11 18:39:51  INFO        Title   : Prevalence of hypertension in patients with new onset type 2 diabetes mellitus.
+2026-03-11 18:39:51  INFO        offset_failures                         : nan
+2026-03-11 18:39:51  INFO        processing_notes                        : nan
+2026-03-11 18:39:51  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:39:51  INFO        PMID    : 39978275
+2026-03-11 18:39:51  INFO        Year    : 2025
+2026-03-11 18:39:51  INFO        Journal : Phytomedicine : international journal of phytotherapy and ph
+2026-03-11 18:39:51  INFO        Title   : Effect of Qishen Yiqi dripping pills on the classification of ejection fraction in patients with isc
+2026-03-11 18:39:51  INFO        offset_failures                         : QishenYiqidrippingpills(m1)
+2026-03-11 18:39:51  INFO        processing_notes                        : nan
+2026-03-11 18:39:51  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:39:51  INFO        PMID    : 19626486
+2026-03-11 18:39:51  INFO        Year    : 2009
+2026-03-11 18:39:51  INFO        Journal : Annals of medicine
+2026-03-11 18:39:51  INFO        Title   : Detection of non-ST-elevation myocardial infarction using magnetocardiogram: new information from sp
+2026-03-11 18:39:51  INFO        offset_failures                         : nan
+2026-03-11 18:39:51  INFO        processing_notes                        : nan
+2026-03-11 18:39:51  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:39:51  INFO        PMID    : 27768204
+2026-03-11 18:39:51  INFO        Year    : 2016
+2026-03-11 18:39:51  INFO        Journal : The International journal of artificial organs
+2026-03-11 18:39:51  INFO        Title   : In vitro performance investigation of SynCardia™ Freedom® driver via patient simulator mock loop.
+2026-03-11 18:39:51  INFO        offset_failures                         : nan
+2026-03-11 18:39:51  INFO        processing_notes                        : nan
+2026-03-11 18:39:51  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:39:51  INFO        PMID    : 38823669
+2026-03-11 18:39:51  INFO        Year    : 2024
+2026-03-11 18:39:51  INFO        Journal : Heart rhythm
+2026-03-11 18:39:51  INFO        Title   : Prevalence and predictors of mitral annular disjunction and ventricular ectopy in mitral valve prola
+2026-03-11 18:39:51  INFO        offset_failures                         : nan
+2026-03-11 18:39:51  INFO        processing_notes                        : nan
+2026-03-11 18:39:51  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:39:51  INFO        PMID    : 12933343
+2026-03-11 18:39:51  INFO        Year    : 2003
+2026-03-11 18:39:51  INFO        Journal : American journal of physiology. Heart and circulatory physio
+2026-03-11 18:39:51  INFO        Title   : Disruption of cardiac Ena-VASP protein localization in intercalated disks causes dilated cardiomyopa
+2026-03-11 18:39:51  INFO        offset_failures                         : nh2(m2)
+2026-03-11 18:39:51  INFO        processing_notes                        : nan
+2026-03-11 18:39:51  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:39:51  INFO        PMID    : 10577995
+2026-03-11 18:39:51  INFO        Year    : 1999
+2026-03-11 18:39:51  INFO        Journal : Circulation
+2026-03-11 18:39:51  INFO        Title   : Improvement in exercise tolerance and symptoms of congestive heart failure during treatment with can
+2026-03-11 18:39:51  INFO        offset_failures                         : angiotensinII(m1) | candesartancilexetil(m1) | Candesartancilexetil(m1) | candesartancilexetil(m1) | candesartancilexeti
+2026-03-11 18:39:51  INFO        processing_notes                        : nan
+2026-03-11 18:39:51  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:39:51  INFO        PMID    : 26385102
+2026-03-11 18:39:51  INFO        Year    : 2015
+2026-03-11 18:39:51  INFO        Journal : BMC cardiovascular disorders
+2026-03-11 18:39:51  INFO        Title   : Recurrent acute coronary syndrome and restenosis after percutaneous coronary intervention in a patie
+2026-03-11 18:39:51  INFO        offset_failures                         : acetylsalicylicacid(m1)
+2026-03-11 18:39:51  INFO        processing_notes                        : nan
+2026-03-11 18:39:51  INFO      --------------------------------------------------------------------------------
+2026-03-11 18:39:51  INFO      ================================================================================
+2026-03-11 18:39:51  INFO      chem_ner.py COMPLETE
+2026-03-11 18:41:38  INFO      ======================================================================
+2026-03-11 18:41:38  INFO      CHEMICAL NER  v4  —  3 BERT + GLiNER, vote 2/4, streaming output
+2026-03-11 18:41:38  INFO        M1 : alvaroalon2/biobert_chemical_ner
+2026-03-11 18:41:38  INFO        M2 : OpenMed/OpenMed-NER-PharmaDetect-BigMed-278M
+2026-03-11 18:41:38  INFO        M3 : pruas/BENT-PubMedBERT-NER-Chemical  (replaces d4data)
+2026-03-11 18:41:38  INFO        M4 : urchade/gliner_mediumv2.1
+2026-03-11 18:41:38  INFO        Dosage stripping: ON
+2026-03-11 18:41:38  INFO        Output CSV (live): /home/satyartha.p/Manan/CVD_BERT_phase1/results/chemical/chem_NER_BERT3+GLiNER4_threshold2of4_results.csv
+2026-03-11 18:41:38  INFO      ======================================================================
+2026-03-11 18:41:38  INFO      ============================================================
+2026-03-11 18:41:38  INFO      PyTorch version : 2.6.0+cu118
+2026-03-11 18:41:38  INFO      CUDA available  : True
+2026-03-11 18:41:38  INFO      CUDA version    : 11.8
+2026-03-11 18:41:38  INFO        GPU 0: Tesla V100-SXM2-32GB  (34.1 GB)
+2026-03-11 18:41:38  INFO      ============================================================
+2026-03-11 18:41:38  INFO      Loading corpus: /home/satyartha.p/Manan/CVD_BERT_phase1/cvd_preprocessed.csv
+2026-03-11 18:41:51  INFO      Raw corpus shape: (584342, 10)
+2026-03-11 18:41:53  INFO      Corpus after dropna: 584,342 rows
+2026-03-11 18:41:53  INFO      UMLS lookup loaded: 314,178 entries from /home/satyartha.p/Manan/CVD_BERT_phase1/umls_lookups/chem_lookup.json
+2026-03-11 18:41:53  INFO      Loading models …
+2026-03-11 18:42:00  INFO        Loading: alvaroalon2/biobert_chemical_ner
+2026-03-11 18:42:04  INFO        OK: alvaroalon2/biobert_chemical_ner
+2026-03-11 18:42:04  INFO        Loading: OpenMed/OpenMed-NER-PharmaDetect-BigMed-278M
+2026-03-11 18:42:09  INFO        OK: OpenMed/OpenMed-NER-PharmaDetect-BigMed-278M
+2026-03-11 18:42:09  INFO        Loading: pruas/BENT-PubMedBERT-NER-Chemical
+2026-03-11 18:42:15  INFO        OK: pruas/BENT-PubMedBERT-NER-Chemical
+2026-03-11 18:42:15  INFO        Loading GLiNER: urchade/gliner_mediumv2.1
+2026-03-11 18:42:23  INFO        GLiNER OK
+2026-03-11 18:42:23  INFO      All models loaded.
+2026-03-11 18:42:23  INFO      Streaming CSV open (new): /home/satyartha.p/Manan/CVD_BERT_phase1/results/chemical/chem_NER_BERT3+GLiNER4_threshold2of4_results.csv
+2026-03-11 19:02:08  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00002000.jsonl  (2000 rows)
+2026-03-11 19:23:32  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00004000.jsonl  (2000 rows)
+2026-03-11 19:44:50  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00006000.jsonl  (2000 rows)
+2026-03-11 20:07:40  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00008000.jsonl  (2000 rows)
+2026-03-11 20:29:32  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00010000.jsonl  (2000 rows)
+2026-03-11 20:29:32  INFO        Stats — 10,000 abstracts:
+2026-03-11 20:29:32  INFO          abstracts_no_entities                        :      4,741
+2026-03-11 20:29:32  INFO          abstracts_processed                          :     10,000
+2026-03-11 20:29:32  INFO          abstracts_with_entities                      :      5,259
+2026-03-11 20:29:32  INFO          entities_accepted                            :     15,127
+2026-03-11 20:29:32  INFO          l1_dosage_stripped                           :          1
+2026-03-11 20:29:32  INFO          l1_drop_blocklist                            :         55
+2026-03-11 20:29:32  INFO          l1_drop_empty_after_boundary                 :        249
+2026-03-11 20:29:32  INFO          l1_drop_empty_word                           :      2,342
+2026-03-11 20:29:32  INFO          l1_drop_pure_numeric                         :        830
+2026-03-11 20:29:32  INFO          l1_drop_too_short                            :      2,746
+2026-03-11 20:29:32  INFO          negated_entities                             :      9,348
+2026-03-11 20:29:32  INFO          offset_failures                              :     19,969
+2026-03-11 20:29:32  INFO          umls_resolved                                :     10,671
+2026-03-11 20:29:32  INFO          umls_unresolved                              :      4,456
+2026-03-11 20:51:19  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00012000.jsonl  (2000 rows)
+2026-03-11 21:13:08  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00014000.jsonl  (2000 rows)
+2026-03-11 21:35:42  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00016000.jsonl  (2000 rows)
+2026-03-11 21:57:46  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00018000.jsonl  (2000 rows)
+2026-03-11 22:18:52  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00020000.jsonl  (2000 rows)
+2026-03-11 22:18:52  INFO        Stats — 20,000 abstracts:
+2026-03-11 22:18:52  INFO          abstracts_no_entities                        :      9,369
+2026-03-11 22:18:52  INFO          abstracts_processed                          :     20,000
+2026-03-11 22:18:52  INFO          abstracts_with_entities                      :     10,631
+2026-03-11 22:18:52  INFO          entities_accepted                            :     30,978
+2026-03-11 22:18:52  INFO          l1_dosage_stripped                           :          6
+2026-03-11 22:18:52  INFO          l1_drop_blocklist                            :        139
+2026-03-11 22:18:52  INFO          l1_drop_empty_after_boundary                 :        565
+2026-03-11 22:18:52  INFO          l1_drop_empty_word                           :      4,908
+2026-03-11 22:18:52  INFO          l1_drop_pure_numeric                         :      1,617
+2026-03-11 22:18:52  INFO          l1_drop_too_short                            :      5,716
+2026-03-11 22:18:52  INFO          negated_entities                             :     19,748
+2026-03-11 22:18:52  INFO          offset_failures                              :     41,438
+2026-03-11 22:18:52  INFO          umls_resolved                                :     21,723
+2026-03-11 22:18:52  INFO          umls_unresolved                              :      9,255
+2026-03-11 22:41:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00022000.jsonl  (2000 rows)
+2026-03-11 23:03:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00024000.jsonl  (2000 rows)
+2026-03-11 23:25:20  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00026000.jsonl  (2000 rows)
+2026-03-11 23:48:01  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00028000.jsonl  (2000 rows)
+2026-03-12 00:10:23  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00030000.jsonl  (2000 rows)
+2026-03-12 00:10:23  INFO        Stats — 30,000 abstracts:
+2026-03-12 00:10:23  INFO          abstracts_no_entities                        :     13,984
+2026-03-12 00:10:23  INFO          abstracts_processed                          :     30,000
+2026-03-12 00:10:23  INFO          abstracts_with_entities                      :     16,016
+2026-03-12 00:10:23  INFO          entities_accepted                            :     46,925
+2026-03-12 00:10:23  INFO          l1_dosage_stripped                           :          6
+2026-03-12 00:10:23  INFO          l1_drop_blocklist                            :        198
+2026-03-12 00:10:23  INFO          l1_drop_empty_after_boundary                 :        897
+2026-03-12 00:10:23  INFO          l1_drop_empty_word                           :      7,401
+2026-03-12 00:10:23  INFO          l1_drop_pure_numeric                         :      2,391
+2026-03-12 00:10:23  INFO          l1_drop_too_short                            :      8,860
+2026-03-12 00:10:23  INFO          negated_entities                             :     30,305
+2026-03-12 00:10:23  INFO          offset_failures                              :     63,437
+2026-03-12 00:10:23  INFO          umls_resolved                                :     33,038
+2026-03-12 00:10:23  INFO          umls_unresolved                              :     13,887
+2026-03-12 00:33:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00032000.jsonl  (2000 rows)
+2026-03-12 00:55:01  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00034000.jsonl  (2000 rows)
+2026-03-12 01:17:13  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00036000.jsonl  (2000 rows)
+2026-03-12 01:39:34  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00038000.jsonl  (2000 rows)
+2026-03-12 02:01:25  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00040000.jsonl  (2000 rows)
+2026-03-12 02:01:25  INFO        Stats — 40,000 abstracts:
+2026-03-12 02:01:25  INFO          abstracts_no_entities                        :     18,763
+2026-03-12 02:01:25  INFO          abstracts_processed                          :     40,000
+2026-03-12 02:01:25  INFO          abstracts_with_entities                      :     21,237
+2026-03-12 02:01:25  INFO          entities_accepted                            :     62,326
+2026-03-12 02:01:25  INFO          l1_dosage_stripped                           :         13
+2026-03-12 02:01:25  INFO          l1_drop_blocklist                            :        260
+2026-03-12 02:01:25  INFO          l1_drop_empty_after_boundary                 :      1,132
+2026-03-12 02:01:25  INFO          l1_drop_empty_word                           :     10,004
+2026-03-12 02:01:25  INFO          l1_drop_pure_numeric                         :      2,981
+2026-03-12 02:01:25  INFO          l1_drop_too_short                            :     11,923
+2026-03-12 02:01:25  INFO          negated_entities                             :     39,910
+2026-03-12 02:01:25  INFO          offset_failures                              :     84,555
+2026-03-12 02:01:25  INFO          umls_resolved                                :     43,858
+2026-03-12 02:01:25  INFO          umls_unresolved                              :     18,468
+2026-03-12 02:24:08  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00042000.jsonl  (2000 rows)
+2026-03-12 02:45:46  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00044000.jsonl  (2000 rows)
+2026-03-12 03:07:09  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00046000.jsonl  (2000 rows)
+2026-03-12 03:28:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00048000.jsonl  (2000 rows)
+2026-03-12 03:49:06  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00050000.jsonl  (2000 rows)
+2026-03-12 03:49:06  INFO        Stats — 50,000 abstracts:
+2026-03-12 03:49:06  INFO          abstracts_no_entities                        :     23,472
+2026-03-12 03:49:06  INFO          abstracts_processed                          :     50,000
+2026-03-12 03:49:06  INFO          abstracts_with_entities                      :     26,528
+2026-03-12 03:49:06  INFO          entities_accepted                            :     77,703
+2026-03-12 03:49:06  INFO          l1_dosage_stripped                           :         21
+2026-03-12 03:49:06  INFO          l1_drop_blocklist                            :        332
+2026-03-12 03:49:06  INFO          l1_drop_empty_after_boundary                 :      1,370
+2026-03-12 03:49:06  INFO          l1_drop_empty_word                           :     12,691
+2026-03-12 03:49:06  INFO          l1_drop_pure_numeric                         :      3,759
+2026-03-12 03:49:06  INFO          l1_drop_too_short                            :     14,930
+2026-03-12 03:49:06  INFO          negated_entities                             :     49,862
+2026-03-12 03:49:06  INFO          offset_failures                              :    105,567
+2026-03-12 03:49:06  INFO          umls_resolved                                :     54,648
+2026-03-12 03:49:06  INFO          umls_unresolved                              :     23,055
+2026-03-12 04:09:27  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00052000.jsonl  (2000 rows)
+2026-03-12 04:25:16  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00054000.jsonl  (2000 rows)
+2026-03-12 04:40:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00056000.jsonl  (2000 rows)
+2026-03-12 04:56:35  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00058000.jsonl  (2000 rows)
+2026-03-12 05:12:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00060000.jsonl  (2000 rows)
+2026-03-12 05:12:21  INFO        Stats — 60,000 abstracts:
+2026-03-12 05:12:21  INFO          abstracts_no_entities                        :     28,183
+2026-03-12 05:12:21  INFO          abstracts_processed                          :     60,000
+2026-03-12 05:12:21  INFO          abstracts_with_entities                      :     31,817
+2026-03-12 05:12:21  INFO          entities_accepted                            :     93,416
+2026-03-12 05:12:21  INFO          l1_dosage_stripped                           :         30
+2026-03-12 05:12:21  INFO          l1_drop_blocklist                            :        392
+2026-03-12 05:12:21  INFO          l1_drop_empty_after_boundary                 :      1,748
+2026-03-12 05:12:21  INFO          l1_drop_empty_word                           :     15,666
+2026-03-12 05:12:21  INFO          l1_drop_pure_numeric                         :      4,321
+2026-03-12 05:12:21  INFO          l1_drop_too_short                            :     18,087
+2026-03-12 05:12:21  INFO          negated_entities                             :     60,006
+2026-03-12 05:12:21  INFO          offset_failures                              :    127,882
+2026-03-12 05:12:21  INFO          umls_resolved                                :     65,786
+2026-03-12 05:12:21  INFO          umls_unresolved                              :     27,630
+2026-03-12 05:27:51  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00062000.jsonl  (2000 rows)
+2026-03-12 05:43:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00064000.jsonl  (2000 rows)
+2026-03-12 05:58:59  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00066000.jsonl  (2000 rows)
+2026-03-12 06:14:08  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00068000.jsonl  (2000 rows)
+2026-03-12 06:29:48  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00070000.jsonl  (2000 rows)
+2026-03-12 06:29:48  INFO        Stats — 70,000 abstracts:
+2026-03-12 06:29:48  INFO          abstracts_no_entities                        :     32,911
+2026-03-12 06:29:48  INFO          abstracts_processed                          :     70,000
+2026-03-12 06:29:48  INFO          abstracts_with_entities                      :     37,089
+2026-03-12 06:29:48  INFO          entities_accepted                            :    108,307
+2026-03-12 06:29:48  INFO          l1_dosage_stripped                           :         32
+2026-03-12 06:29:48  INFO          l1_drop_blocklist                            :        439
+2026-03-12 06:29:48  INFO          l1_drop_empty_after_boundary                 :      2,098
+2026-03-12 06:29:48  INFO          l1_drop_empty_word                           :     18,402
+2026-03-12 06:29:48  INFO          l1_drop_pure_numeric                         :      4,892
+2026-03-12 06:29:48  INFO          l1_drop_too_short                            :     20,920
+2026-03-12 06:29:48  INFO          negated_entities                             :     69,174
+2026-03-12 06:29:48  INFO          offset_failures                              :    148,059
+2026-03-12 06:29:48  INFO          umls_resolved                                :     76,429
+2026-03-12 06:29:48  INFO          umls_unresolved                              :     31,878
+2026-03-12 06:46:49  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00072000.jsonl  (2000 rows)
+2026-03-12 07:02:50  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00074000.jsonl  (2000 rows)
+2026-03-12 07:18:02  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00076000.jsonl  (2000 rows)
+2026-03-12 07:33:38  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00078000.jsonl  (2000 rows)
+2026-03-12 07:49:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00080000.jsonl  (2000 rows)
+2026-03-12 07:49:12  INFO        Stats — 80,000 abstracts:
+2026-03-12 07:49:12  INFO          abstracts_no_entities                        :     37,569
+2026-03-12 07:49:12  INFO          abstracts_processed                          :     80,000
+2026-03-12 07:49:12  INFO          abstracts_with_entities                      :     42,431
+2026-03-12 07:49:12  INFO          entities_accepted                            :    124,184
+2026-03-12 07:49:12  INFO          l1_dosage_stripped                           :         38
+2026-03-12 07:49:12  INFO          l1_drop_blocklist                            :        511
+2026-03-12 07:49:12  INFO          l1_drop_empty_after_boundary                 :      2,434
+2026-03-12 07:49:12  INFO          l1_drop_empty_word                           :     21,327
+2026-03-12 07:49:12  INFO          l1_drop_pure_numeric                         :      5,527
+2026-03-12 07:49:12  INFO          l1_drop_too_short                            :     24,168
+2026-03-12 07:49:12  INFO          negated_entities                             :     79,260
+2026-03-12 07:49:12  INFO          offset_failures                              :    169,657
+2026-03-12 07:49:12  INFO          umls_resolved                                :     87,516
+2026-03-12 07:49:12  INFO          umls_unresolved                              :     36,668
+2026-03-12 08:06:14  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00082000.jsonl  (2000 rows)
+2026-03-12 08:21:27  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00084000.jsonl  (2000 rows)
+2026-03-12 08:36:35  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00086000.jsonl  (2000 rows)
+2026-03-12 08:52:09  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00088000.jsonl  (2000 rows)
+2026-03-12 09:07:19  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00090000.jsonl  (2000 rows)
+2026-03-12 09:07:19  INFO        Stats — 90,000 abstracts:
+2026-03-12 09:07:19  INFO          abstracts_no_entities                        :     42,370
+2026-03-12 09:07:19  INFO          abstracts_processed                          :     90,000
+2026-03-12 09:07:19  INFO          abstracts_with_entities                      :     47,630
+2026-03-12 09:07:19  INFO          entities_accepted                            :    139,494
+2026-03-12 09:07:19  INFO          l1_dosage_stripped                           :         45
+2026-03-12 09:07:19  INFO          l1_drop_blocklist                            :        581
+2026-03-12 09:07:19  INFO          l1_drop_empty_after_boundary                 :      2,804
+2026-03-12 09:07:19  INFO          l1_drop_empty_word                           :     24,106
+2026-03-12 09:07:19  INFO          l1_drop_pure_numeric                         :      6,019
+2026-03-12 09:07:19  INFO          l1_drop_too_short                            :     27,068
+2026-03-12 09:07:19  INFO          negated_entities                             :     88,370
+2026-03-12 09:07:19  INFO          offset_failures                              :    189,759
+2026-03-12 09:07:19  INFO          umls_resolved                                :     98,445
+2026-03-12 09:07:19  INFO          umls_unresolved                              :     41,049
+2026-03-12 09:23:46  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00092000.jsonl  (2000 rows)
+2026-03-12 09:38:59  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00094000.jsonl  (2000 rows)
+2026-03-12 09:53:57  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00096000.jsonl  (2000 rows)
+2026-03-12 10:09:25  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00098000.jsonl  (2000 rows)
+2026-03-12 10:25:00  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00100000.jsonl  (2000 rows)
+2026-03-12 10:25:00  INFO        Stats — 100,000 abstracts:
+2026-03-12 10:25:00  INFO          abstracts_no_entities                        :     47,190
+2026-03-12 10:25:00  INFO          abstracts_processed                          :    100,000
+2026-03-12 10:25:00  INFO          abstracts_with_entities                      :     52,810
+2026-03-12 10:25:00  INFO          entities_accepted                            :    154,320
+2026-03-12 10:25:00  INFO          l1_dosage_stripped                           :         54
+2026-03-12 10:25:00  INFO          l1_drop_blocklist                            :        647
+2026-03-12 10:25:00  INFO          l1_drop_empty_after_boundary                 :      3,205
+2026-03-12 10:25:00  INFO          l1_drop_empty_word                           :     26,879
+2026-03-12 10:25:00  INFO          l1_drop_pure_numeric                         :      6,478
+2026-03-12 10:25:00  INFO          l1_drop_too_short                            :     30,115
+2026-03-12 10:25:00  INFO          negated_entities                             :     97,520
+2026-03-12 10:25:00  INFO          offset_failures                              :    209,869
+2026-03-12 10:25:00  INFO          umls_resolved                                :    108,979
+2026-03-12 10:25:00  INFO          umls_unresolved                              :     45,341
+2026-03-12 10:40:31  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00102000.jsonl  (2000 rows)
+2026-03-12 10:57:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00104000.jsonl  (2000 rows)
+2026-03-12 11:12:48  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00106000.jsonl  (2000 rows)
+2026-03-12 11:28:06  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00108000.jsonl  (2000 rows)
+2026-03-12 11:43:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00110000.jsonl  (2000 rows)
+2026-03-12 11:43:56  INFO        Stats — 110,000 abstracts:
+2026-03-12 11:43:56  INFO          abstracts_no_entities                        :     52,059
+2026-03-12 11:43:56  INFO          abstracts_processed                          :    110,000
+2026-03-12 11:43:56  INFO          abstracts_with_entities                      :     57,941
+2026-03-12 11:43:56  INFO          entities_accepted                            :    169,249
+2026-03-12 11:43:56  INFO          l1_dosage_stripped                           :         89
+2026-03-12 11:43:56  INFO          l1_drop_blocklist                            :        713
+2026-03-12 11:43:56  INFO          l1_drop_empty_after_boundary                 :      3,528
+2026-03-12 11:43:56  INFO          l1_drop_empty_word                           :     29,739
+2026-03-12 11:43:56  INFO          l1_drop_pure_numeric                         :      6,976
+2026-03-12 11:43:56  INFO          l1_drop_too_short                            :     33,101
+2026-03-12 11:43:56  INFO          negated_entities                             :    106,371
+2026-03-12 11:43:56  INFO          offset_failures                              :    229,389
+2026-03-12 11:43:56  INFO          umls_resolved                                :    119,596
+2026-03-12 11:43:56  INFO          umls_unresolved                              :     49,653
+2026-03-12 12:02:04  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00112000.jsonl  (2000 rows)
+2026-03-12 12:19:45  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00114000.jsonl  (2000 rows)
+2026-03-12 12:38:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00116000.jsonl  (2000 rows)
+2026-03-12 12:57:59  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00118000.jsonl  (2000 rows)
+2026-03-12 13:15:32  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00120000.jsonl  (2000 rows)
+2026-03-12 13:15:32  INFO        Stats — 120,000 abstracts:
+2026-03-12 13:15:32  INFO          abstracts_no_entities                        :     56,893
+2026-03-12 13:15:32  INFO          abstracts_processed                          :    120,000
+2026-03-12 13:15:32  INFO          abstracts_with_entities                      :     63,107
+2026-03-12 13:15:32  INFO          entities_accepted                            :    183,990
+2026-03-12 13:15:32  INFO          l1_dosage_stripped                           :        103
+2026-03-12 13:15:32  INFO          l1_drop_blocklist                            :        760
+2026-03-12 13:15:32  INFO          l1_drop_empty_after_boundary                 :      3,864
+2026-03-12 13:15:32  INFO          l1_drop_empty_word                           :     32,381
+2026-03-12 13:15:32  INFO          l1_drop_pure_numeric                         :      7,396
+2026-03-12 13:15:32  INFO          l1_drop_too_short                            :     35,981
+2026-03-12 13:15:32  INFO          negated_entities                             :    115,154
+2026-03-12 13:15:32  INFO          offset_failures                              :    248,153
+2026-03-12 13:15:32  INFO          umls_resolved                                :    130,215
+2026-03-12 13:15:32  INFO          umls_unresolved                              :     53,775
+2026-03-12 13:33:41  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00122000.jsonl  (2000 rows)
+2026-03-12 13:52:17  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00124000.jsonl  (2000 rows)
+2026-03-12 14:08:53  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00126000.jsonl  (2000 rows)
+2026-03-12 14:26:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00128000.jsonl  (2000 rows)
+2026-03-12 14:42:23  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00130000.jsonl  (2000 rows)
+2026-03-12 14:42:23  INFO        Stats — 130,000 abstracts:
+2026-03-12 14:42:23  INFO          abstracts_no_entities                        :     61,727
+2026-03-12 14:42:23  INFO          abstracts_processed                          :    130,000
+2026-03-12 14:42:23  INFO          abstracts_with_entities                      :     68,273
+2026-03-12 14:42:23  INFO          entities_accepted                            :    198,506
+2026-03-12 14:42:23  INFO          l1_dosage_stripped                           :        109
+2026-03-12 14:42:23  INFO          l1_drop_blocklist                            :        811
+2026-03-12 14:42:23  INFO          l1_drop_empty_after_boundary                 :      4,150
+2026-03-12 14:42:23  INFO          l1_drop_empty_word                           :     35,401
+2026-03-12 14:42:23  INFO          l1_drop_pure_numeric                         :      7,754
+2026-03-12 14:42:23  INFO          l1_drop_too_short                            :     38,976
+2026-03-12 14:42:23  INFO          negated_entities                             :    123,975
+2026-03-12 14:42:23  INFO          offset_failures                              :    267,136
+2026-03-12 14:42:23  INFO          umls_resolved                                :    140,643
+2026-03-12 14:42:23  INFO          umls_unresolved                              :     57,863
+2026-03-12 14:59:36  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00132000.jsonl  (2000 rows)
+2026-03-12 15:18:23  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00134000.jsonl  (2000 rows)
+2026-03-12 15:34:55  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00136000.jsonl  (2000 rows)
+2026-03-12 15:51:43  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00138000.jsonl  (2000 rows)
+2026-03-12 16:09:22  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00140000.jsonl  (2000 rows)
+2026-03-12 16:09:22  INFO        Stats — 140,000 abstracts:
+2026-03-12 16:09:22  INFO          abstracts_no_entities                        :     66,729
+2026-03-12 16:09:22  INFO          abstracts_processed                          :    140,000
+2026-03-12 16:09:22  INFO          abstracts_with_entities                      :     73,271
+2026-03-12 16:09:22  INFO          entities_accepted                            :    212,537
+2026-03-12 16:09:22  INFO          l1_dosage_stripped                           :        145
+2026-03-12 16:09:22  INFO          l1_drop_blocklist                            :        860
+2026-03-12 16:09:22  INFO          l1_drop_empty_after_boundary                 :      4,415
+2026-03-12 16:09:22  INFO          l1_drop_empty_word                           :     38,440
+2026-03-12 16:09:22  INFO          l1_drop_pure_numeric                         :      8,182
+2026-03-12 16:09:22  INFO          l1_drop_too_short                            :     41,574
+2026-03-12 16:09:22  INFO          negated_entities                             :    132,244
+2026-03-12 16:09:22  INFO          offset_failures                              :    284,804
+2026-03-12 16:09:22  INFO          umls_resolved                                :    150,766
+2026-03-12 16:09:22  INFO          umls_unresolved                              :     61,771
+2026-03-12 16:26:52  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00142000.jsonl  (2000 rows)
+2026-03-12 16:44:17  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00144000.jsonl  (2000 rows)
+2026-03-12 17:03:31  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00146000.jsonl  (2000 rows)
+2026-03-12 17:21:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00148000.jsonl  (2000 rows)
+2026-03-12 17:39:04  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00150000.jsonl  (2000 rows)
+2026-03-12 17:39:04  INFO        Stats — 150,000 abstracts:
+2026-03-12 17:39:04  INFO          abstracts_no_entities                        :     71,756
+2026-03-12 17:39:04  INFO          abstracts_processed                          :    150,000
+2026-03-12 17:39:04  INFO          abstracts_with_entities                      :     78,244
+2026-03-12 17:39:04  INFO          entities_accepted                            :    226,112
+2026-03-12 17:39:04  INFO          l1_dosage_stripped                           :        165
+2026-03-12 17:39:04  INFO          l1_drop_blocklist                            :        911
+2026-03-12 17:39:04  INFO          l1_drop_empty_after_boundary                 :      4,668
+2026-03-12 17:39:04  INFO          l1_drop_empty_word                           :     41,482
+2026-03-12 17:39:04  INFO          l1_drop_pure_numeric                         :      8,498
+2026-03-12 17:39:04  INFO          l1_drop_too_short                            :     43,789
+2026-03-12 17:39:04  INFO          negated_entities                             :    140,263
+2026-03-12 17:39:04  INFO          offset_failures                              :    301,819
+2026-03-12 17:39:04  INFO          umls_resolved                                :    160,568
+2026-03-12 17:39:04  INFO          umls_unresolved                              :     65,544
+2026-03-12 17:57:34  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00152000.jsonl  (2000 rows)
+2026-03-12 18:15:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00154000.jsonl  (2000 rows)
+2026-03-12 18:33:13  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00156000.jsonl  (2000 rows)
+2026-03-12 18:51:18  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00158000.jsonl  (2000 rows)
+2026-03-12 19:08:46  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00160000.jsonl  (2000 rows)
+2026-03-12 19:08:46  INFO        Stats — 160,000 abstracts:
+2026-03-12 19:08:46  INFO          abstracts_no_entities                        :     76,820
+2026-03-12 19:08:46  INFO          abstracts_processed                          :    160,000
+2026-03-12 19:08:46  INFO          abstracts_with_entities                      :     83,180
+2026-03-12 19:08:46  INFO          entities_accepted                            :    239,949
+2026-03-12 19:08:46  INFO          l1_dosage_stripped                           :        173
+2026-03-12 19:08:46  INFO          l1_drop_blocklist                            :      1,001
+2026-03-12 19:08:46  INFO          l1_drop_empty_after_boundary                 :      4,923
+2026-03-12 19:08:46  INFO          l1_drop_empty_word                           :     44,474
+2026-03-12 19:08:46  INFO          l1_drop_pure_numeric                         :      8,827
+2026-03-12 19:08:46  INFO          l1_drop_too_short                            :     46,375
+2026-03-12 19:08:46  INFO          negated_entities                             :    148,250
+2026-03-12 19:08:46  INFO          offset_failures                              :    320,416
+2026-03-12 19:08:46  INFO          umls_resolved                                :    170,423
+2026-03-12 19:08:46  INFO          umls_unresolved                              :     69,526
+2026-03-12 19:26:43  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00162000.jsonl  (2000 rows)
+2026-03-12 19:44:33  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00164000.jsonl  (2000 rows)
+2026-03-12 19:59:54  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00166000.jsonl  (2000 rows)
+2026-03-12 20:15:17  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00168000.jsonl  (2000 rows)
+2026-03-12 20:30:54  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00170000.jsonl  (2000 rows)
+2026-03-12 20:30:54  INFO        Stats — 170,000 abstracts:
+2026-03-12 20:30:54  INFO          abstracts_no_entities                        :     82,016
+2026-03-12 20:30:54  INFO          abstracts_processed                          :    170,000
+2026-03-12 20:30:54  INFO          abstracts_with_entities                      :     87,984
+2026-03-12 20:30:54  INFO          entities_accepted                            :    252,898
+2026-03-12 20:30:54  INFO          l1_dosage_stripped                           :        182
+2026-03-12 20:30:54  INFO          l1_drop_blocklist                            :      1,057
+2026-03-12 20:30:54  INFO          l1_drop_empty_after_boundary                 :      5,247
+2026-03-12 20:30:54  INFO          l1_drop_empty_word                           :     47,333
+2026-03-12 20:30:54  INFO          l1_drop_pure_numeric                         :      9,210
+2026-03-12 20:30:54  INFO          l1_drop_too_short                            :     48,782
+2026-03-12 20:30:54  INFO          negated_entities                             :    155,994
+2026-03-12 20:30:54  INFO          offset_failures                              :    337,949
+2026-03-12 20:30:54  INFO          umls_resolved                                :    179,629
+2026-03-12 20:30:54  INFO          umls_unresolved                              :     73,269
+2026-03-12 20:46:20  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00172000.jsonl  (2000 rows)
+2026-03-12 21:03:06  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00174000.jsonl  (2000 rows)
+2026-03-12 21:20:22  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00176000.jsonl  (2000 rows)
+2026-03-12 21:36:39  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00178000.jsonl  (2000 rows)
+2026-03-12 21:51:51  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00180000.jsonl  (2000 rows)
+2026-03-12 21:51:51  INFO        Stats — 180,000 abstracts:
+2026-03-12 21:51:51  INFO          abstracts_no_entities                        :     87,198
+2026-03-12 21:51:51  INFO          abstracts_processed                          :    180,000
+2026-03-12 21:51:51  INFO          abstracts_with_entities                      :     92,802
+2026-03-12 21:51:51  INFO          entities_accepted                            :    265,742
+2026-03-12 21:51:51  INFO          l1_dosage_stripped                           :        184
+2026-03-12 21:51:51  INFO          l1_drop_blocklist                            :      1,109
+2026-03-12 21:51:51  INFO          l1_drop_empty_after_boundary                 :      5,570
+2026-03-12 21:51:51  INFO          l1_drop_empty_word                           :     50,308
+2026-03-12 21:51:51  INFO          l1_drop_pure_numeric                         :      9,502
+2026-03-12 21:51:51  INFO          l1_drop_too_short                            :     51,031
+2026-03-12 21:51:51  INFO          negated_entities                             :    163,506
+2026-03-12 21:51:51  INFO          offset_failures                              :    354,512
+2026-03-12 21:51:51  INFO          umls_resolved                                :    188,917
+2026-03-12 21:51:51  INFO          umls_unresolved                              :     76,825
+2026-03-12 22:07:23  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00182000.jsonl  (2000 rows)
+2026-03-12 22:22:39  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00184000.jsonl  (2000 rows)
+2026-03-12 22:38:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00186000.jsonl  (2000 rows)
+2026-03-12 22:54:06  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00188000.jsonl  (2000 rows)
+2026-03-12 23:10:37  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00190000.jsonl  (2000 rows)
+2026-03-12 23:10:37  INFO        Stats — 190,000 abstracts:
+2026-03-12 23:10:37  INFO          abstracts_no_entities                        :     92,281
+2026-03-12 23:10:37  INFO          abstracts_processed                          :    190,000
+2026-03-12 23:10:37  INFO          abstracts_with_entities                      :     97,719
+2026-03-12 23:10:37  INFO          entities_accepted                            :    279,242
+2026-03-12 23:10:37  INFO          l1_dosage_stripped                           :        190
+2026-03-12 23:10:37  INFO          l1_drop_blocklist                            :      1,155
+2026-03-12 23:10:37  INFO          l1_drop_empty_after_boundary                 :      5,899
+2026-03-12 23:10:37  INFO          l1_drop_empty_word                           :     53,279
+2026-03-12 23:10:37  INFO          l1_drop_pure_numeric                         :      9,938
+2026-03-12 23:10:37  INFO          l1_drop_too_short                            :     53,600
+2026-03-12 23:10:37  INFO          negated_entities                             :    170,952
+2026-03-12 23:10:37  INFO          offset_failures                              :    372,309
+2026-03-12 23:10:37  INFO          umls_resolved                                :    198,430
+2026-03-12 23:10:37  INFO          umls_unresolved                              :     80,812
+2026-03-12 23:26:17  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00192000.jsonl  (2000 rows)
+2026-03-12 23:41:52  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00194000.jsonl  (2000 rows)
+2026-03-12 23:57:17  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00196000.jsonl  (2000 rows)
+2026-03-13 00:12:46  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00198000.jsonl  (2000 rows)
+2026-03-13 00:28:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00200000.jsonl  (2000 rows)
+2026-03-13 00:28:21  INFO        Stats — 200,000 abstracts:
+2026-03-13 00:28:21  INFO          abstracts_no_entities                        :     97,497
+2026-03-13 00:28:21  INFO          abstracts_processed                          :    200,000
+2026-03-13 00:28:21  INFO          abstracts_with_entities                      :    102,503
+2026-03-13 00:28:21  INFO          entities_accepted                            :    292,025
+2026-03-13 00:28:21  INFO          l1_dosage_stripped                           :        213
+2026-03-13 00:28:21  INFO          l1_drop_blocklist                            :      1,205
+2026-03-13 00:28:21  INFO          l1_drop_empty_after_boundary                 :      6,119
+2026-03-13 00:28:21  INFO          l1_drop_empty_word                           :     56,416
+2026-03-13 00:28:21  INFO          l1_drop_pure_numeric                         :     10,249
+2026-03-13 00:28:21  INFO          l1_drop_too_short                            :     55,987
+2026-03-13 00:28:21  INFO          negated_entities                             :    177,838
+2026-03-13 00:28:21  INFO          offset_failures                              :    388,968
+2026-03-13 00:28:21  INFO          umls_resolved                                :    207,505
+2026-03-13 00:28:21  INFO          umls_unresolved                              :     84,520
+2026-03-13 00:44:11  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00202000.jsonl  (2000 rows)
+2026-03-13 01:01:14  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00204000.jsonl  (2000 rows)
+2026-03-13 01:16:49  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00206000.jsonl  (2000 rows)
+2026-03-13 01:32:30  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00208000.jsonl  (2000 rows)
+2026-03-13 01:48:04  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00210000.jsonl  (2000 rows)
+2026-03-13 01:48:04  INFO        Stats — 210,000 abstracts:
+2026-03-13 01:48:04  INFO          abstracts_no_entities                        :    102,741
+2026-03-13 01:48:04  INFO          abstracts_processed                          :    210,000
+2026-03-13 01:48:04  INFO          abstracts_with_entities                      :    107,259
+2026-03-13 01:48:04  INFO          entities_accepted                            :    304,702
+2026-03-13 01:48:04  INFO          l1_dosage_stripped                           :        223
+2026-03-13 01:48:04  INFO          l1_drop_blocklist                            :      1,260
+2026-03-13 01:48:04  INFO          l1_drop_empty_after_boundary                 :      6,435
+2026-03-13 01:48:04  INFO          l1_drop_empty_word                           :     59,574
+2026-03-13 01:48:04  INFO          l1_drop_pure_numeric                         :     10,555
+2026-03-13 01:48:04  INFO          l1_drop_too_short                            :     58,318
+2026-03-13 01:48:04  INFO          negated_entities                             :    185,435
+2026-03-13 01:48:04  INFO          offset_failures                              :    405,891
+2026-03-13 01:48:04  INFO          umls_resolved                                :    216,503
+2026-03-13 01:48:04  INFO          umls_unresolved                              :     88,199
+2026-03-13 02:05:19  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00212000.jsonl  (2000 rows)
+2026-03-13 02:21:07  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00214000.jsonl  (2000 rows)
+2026-03-13 02:36:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00216000.jsonl  (2000 rows)
+2026-03-13 02:52:26  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00218000.jsonl  (2000 rows)
+2026-03-13 03:07:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00220000.jsonl  (2000 rows)
+2026-03-13 03:07:56  INFO        Stats — 220,000 abstracts:
+2026-03-13 03:07:56  INFO          abstracts_no_entities                        :    107,991
+2026-03-13 03:07:56  INFO          abstracts_processed                          :    220,000
+2026-03-13 03:07:56  INFO          abstracts_with_entities                      :    112,009
+2026-03-13 03:07:56  INFO          entities_accepted                            :    317,234
+2026-03-13 03:07:56  INFO          l1_dosage_stripped                           :        245
+2026-03-13 03:07:56  INFO          l1_drop_blocklist                            :      1,311
+2026-03-13 03:07:56  INFO          l1_drop_empty_after_boundary                 :      6,789
+2026-03-13 03:07:56  INFO          l1_drop_empty_word                           :     62,774
+2026-03-13 03:07:56  INFO          l1_drop_pure_numeric                         :     10,883
+2026-03-13 03:07:56  INFO          l1_drop_too_short                            :     60,546
+2026-03-13 03:07:56  INFO          negated_entities                             :    192,720
+2026-03-13 03:07:56  INFO          offset_failures                              :    422,658
+2026-03-13 03:07:56  INFO          umls_resolved                                :    225,429
+2026-03-13 03:07:56  INFO          umls_unresolved                              :     91,805
+2026-03-13 03:23:38  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00222000.jsonl  (2000 rows)
+2026-03-13 03:39:23  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00224000.jsonl  (2000 rows)
+2026-03-13 03:56:11  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00226000.jsonl  (2000 rows)
+2026-03-13 04:11:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00228000.jsonl  (2000 rows)
+2026-03-13 04:27:54  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00230000.jsonl  (2000 rows)
+2026-03-13 04:27:54  INFO        Stats — 230,000 abstracts:
+2026-03-13 04:27:54  INFO          abstracts_no_entities                        :    113,240
+2026-03-13 04:27:54  INFO          abstracts_processed                          :    230,000
+2026-03-13 04:27:54  INFO          abstracts_with_entities                      :    116,760
+2026-03-13 04:27:54  INFO          entities_accepted                            :    329,951
+2026-03-13 04:27:54  INFO          l1_dosage_stripped                           :        252
+2026-03-13 04:27:54  INFO          l1_drop_blocklist                            :      1,377
+2026-03-13 04:27:54  INFO          l1_drop_empty_after_boundary                 :      6,995
+2026-03-13 04:27:54  INFO          l1_drop_empty_word                           :     65,974
+2026-03-13 04:27:54  INFO          l1_drop_pure_numeric                         :     11,192
+2026-03-13 04:27:54  INFO          l1_drop_too_short                            :     63,052
+2026-03-13 04:27:54  INFO          negated_entities                             :    200,054
+2026-03-13 04:27:54  INFO          offset_failures                              :    439,490
+2026-03-13 04:27:54  INFO          umls_resolved                                :    234,351
+2026-03-13 04:27:54  INFO          umls_unresolved                              :     95,600
+2026-03-13 04:43:44  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00232000.jsonl  (2000 rows)
+2026-03-13 04:59:38  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00234000.jsonl  (2000 rows)
+2026-03-13 05:17:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00236000.jsonl  (2000 rows)
+2026-03-13 05:33:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00238000.jsonl  (2000 rows)
+2026-03-13 05:49:25  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00240000.jsonl  (2000 rows)
+2026-03-13 05:49:25  INFO        Stats — 240,000 abstracts:
+2026-03-13 05:49:25  INFO          abstracts_no_entities                        :    118,546
+2026-03-13 05:49:25  INFO          abstracts_processed                          :    240,000
+2026-03-13 05:49:25  INFO          abstracts_with_entities                      :    121,454
+2026-03-13 05:49:25  INFO          entities_accepted                            :    342,254
+2026-03-13 05:49:25  INFO          l1_dosage_stripped                           :        259
+2026-03-13 05:49:25  INFO          l1_drop_blocklist                            :      1,413
+2026-03-13 05:49:25  INFO          l1_drop_empty_after_boundary                 :      7,239
+2026-03-13 05:49:25  INFO          l1_drop_empty_word                           :     69,203
+2026-03-13 05:49:25  INFO          l1_drop_pure_numeric                         :     11,524
+2026-03-13 05:49:25  INFO          l1_drop_too_short                            :     65,385
+2026-03-13 05:49:25  INFO          negated_entities                             :    207,153
+2026-03-13 05:49:25  INFO          offset_failures                              :    456,278
+2026-03-13 05:49:25  INFO          umls_resolved                                :    243,053
+2026-03-13 05:49:25  INFO          umls_unresolved                              :     99,201
+2026-03-13 06:05:07  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00242000.jsonl  (2000 rows)
+2026-03-13 06:21:28  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00244000.jsonl  (2000 rows)
+2026-03-13 06:38:04  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00246000.jsonl  (2000 rows)
+2026-03-13 06:54:19  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00248000.jsonl  (2000 rows)
+2026-03-13 07:09:53  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00250000.jsonl  (2000 rows)
+2026-03-13 07:09:53  INFO        Stats — 250,000 abstracts:
+2026-03-13 07:09:53  INFO          abstracts_no_entities                        :    124,009
+2026-03-13 07:09:53  INFO          abstracts_processed                          :    250,000
+2026-03-13 07:09:53  INFO          abstracts_with_entities                      :    125,991
+2026-03-13 07:09:53  INFO          entities_accepted                            :    354,356
+2026-03-13 07:09:53  INFO          l1_dosage_stripped                           :        266
+2026-03-13 07:09:53  INFO          l1_drop_blocklist                            :      1,493
+2026-03-13 07:09:53  INFO          l1_drop_empty_after_boundary                 :      7,551
+2026-03-13 07:09:53  INFO          l1_drop_empty_word                           :     72,194
+2026-03-13 07:09:53  INFO          l1_drop_pure_numeric                         :     11,825
+2026-03-13 07:09:53  INFO          l1_drop_too_short                            :     67,435
+2026-03-13 07:09:53  INFO          negated_entities                             :    214,012
+2026-03-13 07:09:53  INFO          offset_failures                              :    472,510
+2026-03-13 07:09:53  INFO          umls_resolved                                :    251,731
+2026-03-13 07:09:53  INFO          umls_unresolved                              :    102,625
+2026-03-13 07:25:25  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00252000.jsonl  (2000 rows)
+2026-03-13 07:41:58  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00254000.jsonl  (2000 rows)
+2026-03-13 07:57:43  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00256000.jsonl  (2000 rows)
+2026-03-13 08:13:51  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00258000.jsonl  (2000 rows)
+2026-03-13 08:30:08  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00260000.jsonl  (2000 rows)
+2026-03-13 08:30:08  INFO        Stats — 260,000 abstracts:
+2026-03-13 08:30:08  INFO          abstracts_no_entities                        :    129,478
+2026-03-13 08:30:08  INFO          abstracts_processed                          :    260,000
+2026-03-13 08:30:08  INFO          abstracts_with_entities                      :    130,522
+2026-03-13 08:30:08  INFO          entities_accepted                            :    366,430
+2026-03-13 08:30:08  INFO          l1_dosage_stripped                           :        270
+2026-03-13 08:30:08  INFO          l1_drop_blocklist                            :      1,544
+2026-03-13 08:30:08  INFO          l1_drop_empty_after_boundary                 :      7,799
+2026-03-13 08:30:08  INFO          l1_drop_empty_word                           :     75,222
+2026-03-13 08:30:08  INFO          l1_drop_pure_numeric                         :     12,142
+2026-03-13 08:30:08  INFO          l1_drop_too_short                            :     69,949
+2026-03-13 08:30:08  INFO          negated_entities                             :    220,943
+2026-03-13 08:30:08  INFO          offset_failures                              :    488,937
+2026-03-13 08:30:08  INFO          umls_resolved                                :    260,283
+2026-03-13 08:30:08  INFO          umls_unresolved                              :    106,147
+2026-03-13 08:45:57  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00262000.jsonl  (2000 rows)
+2026-03-13 09:01:43  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00264000.jsonl  (2000 rows)
+2026-03-13 09:18:09  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00266000.jsonl  (2000 rows)
+2026-03-13 09:35:42  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00268000.jsonl  (2000 rows)
+2026-03-13 09:51:54  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00270000.jsonl  (2000 rows)
+2026-03-13 09:51:54  INFO        Stats — 270,000 abstracts:
+2026-03-13 09:51:54  INFO          abstracts_no_entities                        :    134,887
+2026-03-13 09:51:54  INFO          abstracts_processed                          :    270,000
+2026-03-13 09:51:54  INFO          abstracts_with_entities                      :    135,113
+2026-03-13 09:51:54  INFO          entities_accepted                            :    378,509
+2026-03-13 09:51:54  INFO          l1_dosage_stripped                           :        277
+2026-03-13 09:51:54  INFO          l1_drop_blocklist                            :      1,589
+2026-03-13 09:51:54  INFO          l1_drop_empty_after_boundary                 :      8,210
+2026-03-13 09:51:54  INFO          l1_drop_empty_word                           :     78,476
+2026-03-13 09:51:54  INFO          l1_drop_pure_numeric                         :     12,493
+2026-03-13 09:51:54  INFO          l1_drop_too_short                            :     71,951
+2026-03-13 09:51:54  INFO          negated_entities                             :    228,076
+2026-03-13 09:51:54  INFO          offset_failures                              :    505,388
+2026-03-13 09:51:54  INFO          umls_resolved                                :    268,764
+2026-03-13 09:51:54  INFO          umls_unresolved                              :    109,745
+2026-03-13 10:08:53  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00272000.jsonl  (2000 rows)
+2026-03-13 10:26:35  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00274000.jsonl  (2000 rows)
+2026-03-13 10:42:38  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00276000.jsonl  (2000 rows)
+2026-03-13 10:58:57  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00278000.jsonl  (2000 rows)
+2026-03-13 11:15:19  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00280000.jsonl  (2000 rows)
+2026-03-13 11:15:19  INFO        Stats — 280,000 abstracts:
+2026-03-13 11:15:19  INFO          abstracts_no_entities                        :    140,294
+2026-03-13 11:15:19  INFO          abstracts_processed                          :    280,000
+2026-03-13 11:15:19  INFO          abstracts_with_entities                      :    139,706
+2026-03-13 11:15:19  INFO          entities_accepted                            :    390,831
+2026-03-13 11:15:19  INFO          l1_dosage_stripped                           :        285
+2026-03-13 11:15:19  INFO          l1_drop_blocklist                            :      1,646
+2026-03-13 11:15:19  INFO          l1_drop_empty_after_boundary                 :      8,522
+2026-03-13 11:15:19  INFO          l1_drop_empty_word                           :     81,753
+2026-03-13 11:15:19  INFO          l1_drop_pure_numeric                         :     12,835
+2026-03-13 11:15:19  INFO          l1_drop_too_short                            :     73,848
+2026-03-13 11:15:19  INFO          negated_entities                             :    234,802
+2026-03-13 11:15:19  INFO          offset_failures                              :    521,952
+2026-03-13 11:15:19  INFO          umls_resolved                                :    277,450
+2026-03-13 11:15:19  INFO          umls_unresolved                              :    113,381
+2026-03-13 11:31:06  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00282000.jsonl  (2000 rows)
+2026-03-13 11:47:28  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00284000.jsonl  (2000 rows)
+2026-03-13 12:03:47  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00286000.jsonl  (2000 rows)
+2026-03-13 12:21:14  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00288000.jsonl  (2000 rows)
+2026-03-13 12:39:11  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00290000.jsonl  (2000 rows)
+2026-03-13 12:39:11  INFO        Stats — 290,000 abstracts:
+2026-03-13 12:39:11  INFO          abstracts_no_entities                        :    145,743
+2026-03-13 12:39:11  INFO          abstracts_processed                          :    290,000
+2026-03-13 12:39:11  INFO          abstracts_with_entities                      :    144,257
+2026-03-13 12:39:11  INFO          entities_accepted                            :    402,621
+2026-03-13 12:39:11  INFO          l1_dosage_stripped                           :        307
+2026-03-13 12:39:11  INFO          l1_drop_blocklist                            :      1,693
+2026-03-13 12:39:11  INFO          l1_drop_empty_after_boundary                 :      8,712
+2026-03-13 12:39:11  INFO          l1_drop_empty_word                           :     84,903
+2026-03-13 12:39:11  INFO          l1_drop_pure_numeric                         :     13,113
+2026-03-13 12:39:11  INFO          l1_drop_too_short                            :     75,833
+2026-03-13 12:39:11  INFO          negated_entities                             :    241,993
+2026-03-13 12:39:11  INFO          offset_failures                              :    537,144
+2026-03-13 12:39:11  INFO          umls_resolved                                :    285,818
+2026-03-13 12:39:11  INFO          umls_unresolved                              :    116,803
+2026-03-13 12:55:45  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00292000.jsonl  (2000 rows)
+2026-03-13 13:12:54  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00294000.jsonl  (2000 rows)
+2026-03-13 13:29:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00296000.jsonl  (2000 rows)
+2026-03-13 13:46:35  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00298000.jsonl  (2000 rows)
+2026-03-13 14:03:39  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00300000.jsonl  (2000 rows)
+2026-03-13 14:03:39  INFO        Stats — 300,000 abstracts:
+2026-03-13 14:03:39  INFO          abstracts_no_entities                        :    151,315
+2026-03-13 14:03:39  INFO          abstracts_processed                          :    300,000
+2026-03-13 14:03:39  INFO          abstracts_with_entities                      :    148,685
+2026-03-13 14:03:39  INFO          entities_accepted                            :    414,449
+2026-03-13 14:03:39  INFO          l1_dosage_stripped                           :        317
+2026-03-13 14:03:39  INFO          l1_drop_blocklist                            :      1,722
+2026-03-13 14:03:39  INFO          l1_drop_empty_after_boundary                 :      9,057
+2026-03-13 14:03:39  INFO          l1_drop_empty_word                           :     88,318
+2026-03-13 14:03:39  INFO          l1_drop_pure_numeric                         :     13,428
+2026-03-13 14:03:39  INFO          l1_drop_too_short                            :     77,736
+2026-03-13 14:03:39  INFO          negated_entities                             :    248,431
+2026-03-13 14:03:39  INFO          offset_failures                              :    553,542
+2026-03-13 14:03:39  INFO          umls_resolved                                :    294,112
+2026-03-13 14:03:39  INFO          umls_unresolved                              :    120,337
+2026-03-13 14:20:45  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00302000.jsonl  (2000 rows)
+2026-03-13 14:37:38  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00304000.jsonl  (2000 rows)
+2026-03-13 14:53:46  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00306000.jsonl  (2000 rows)
+2026-03-13 15:10:32  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00308000.jsonl  (2000 rows)
+2026-03-13 15:27:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00310000.jsonl  (2000 rows)
+2026-03-13 15:27:21  INFO        Stats — 310,000 abstracts:
+2026-03-13 15:27:21  INFO          abstracts_no_entities                        :    156,779
+2026-03-13 15:27:21  INFO          abstracts_processed                          :    310,000
+2026-03-13 15:27:21  INFO          abstracts_with_entities                      :    153,221
+2026-03-13 15:27:21  INFO          entities_accepted                            :    426,417
+2026-03-13 15:27:21  INFO          l1_dosage_stripped                           :        326
+2026-03-13 15:27:21  INFO          l1_drop_blocklist                            :      1,781
+2026-03-13 15:27:21  INFO          l1_drop_empty_after_boundary                 :      9,340
+2026-03-13 15:27:21  INFO          l1_drop_empty_word                           :     91,620
+2026-03-13 15:27:21  INFO          l1_drop_pure_numeric                         :     13,718
+2026-03-13 15:27:21  INFO          l1_drop_too_short                            :     79,622
+2026-03-13 15:27:21  INFO          negated_entities                             :    255,320
+2026-03-13 15:27:21  INFO          offset_failures                              :    569,445
+2026-03-13 15:27:21  INFO          umls_resolved                                :    302,448
+2026-03-13 15:27:21  INFO          umls_unresolved                              :    123,969
+2026-03-13 15:45:05  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00312000.jsonl  (2000 rows)
+2026-03-13 16:03:06  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00314000.jsonl  (2000 rows)
+2026-03-13 16:21:08  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00316000.jsonl  (2000 rows)
+2026-03-13 16:39:37  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00318000.jsonl  (2000 rows)
+2026-03-13 16:57:20  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00320000.jsonl  (2000 rows)
+2026-03-13 16:57:20  INFO        Stats — 320,000 abstracts:
+2026-03-13 16:57:20  INFO          abstracts_no_entities                        :    162,306
+2026-03-13 16:57:20  INFO          abstracts_processed                          :    320,000
+2026-03-13 16:57:20  INFO          abstracts_with_entities                      :    157,694
+2026-03-13 16:57:20  INFO          entities_accepted                            :    438,219
+2026-03-13 16:57:20  INFO          l1_dosage_stripped                           :        336
+2026-03-13 16:57:20  INFO          l1_drop_blocklist                            :      1,820
+2026-03-13 16:57:20  INFO          l1_drop_empty_after_boundary                 :      9,558
+2026-03-13 16:57:20  INFO          l1_drop_empty_word                           :     95,129
+2026-03-13 16:57:20  INFO          l1_drop_pure_numeric                         :     14,037
+2026-03-13 16:57:20  INFO          l1_drop_too_short                            :     81,378
+2026-03-13 16:57:20  INFO          negated_entities                             :    261,907
+2026-03-13 16:57:20  INFO          offset_failures                              :    585,433
+2026-03-13 16:57:20  INFO          umls_resolved                                :    310,717
+2026-03-13 16:57:20  INFO          umls_unresolved                              :    127,502
+2026-03-13 17:13:54  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00322000.jsonl  (2000 rows)
+2026-03-13 17:29:57  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00324000.jsonl  (2000 rows)
+2026-03-13 17:46:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00326000.jsonl  (2000 rows)
+2026-03-13 18:03:45  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00328000.jsonl  (2000 rows)
+2026-03-13 18:19:50  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00330000.jsonl  (2000 rows)
+2026-03-13 18:19:50  INFO        Stats — 330,000 abstracts:
+2026-03-13 18:19:50  INFO          abstracts_no_entities                        :    167,884
+2026-03-13 18:19:50  INFO          abstracts_processed                          :    330,000
+2026-03-13 18:19:50  INFO          abstracts_with_entities                      :    162,116
+2026-03-13 18:19:50  INFO          entities_accepted                            :    449,284
+2026-03-13 18:19:50  INFO          l1_dosage_stripped                           :        351
+2026-03-13 18:19:50  INFO          l1_drop_blocklist                            :      1,865
+2026-03-13 18:19:50  INFO          l1_drop_empty_after_boundary                 :      9,705
+2026-03-13 18:19:50  INFO          l1_drop_empty_word                           :     98,478
+2026-03-13 18:19:50  INFO          l1_drop_pure_numeric                         :     14,298
+2026-03-13 18:19:50  INFO          l1_drop_too_short                            :     83,151
+2026-03-13 18:19:50  INFO          negated_entities                             :    267,964
+2026-03-13 18:19:50  INFO          offset_failures                              :    599,938
+2026-03-13 18:19:50  INFO          umls_resolved                                :    318,515
+2026-03-13 18:19:50  INFO          umls_unresolved                              :    130,769
+2026-03-13 18:36:19  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00332000.jsonl  (2000 rows)
+2026-03-13 18:52:45  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00334000.jsonl  (2000 rows)
+2026-03-13 19:08:35  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00336000.jsonl  (2000 rows)
+2026-03-13 19:24:42  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00338000.jsonl  (2000 rows)
+2026-03-13 19:40:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00340000.jsonl  (2000 rows)
+2026-03-13 19:40:56  INFO        Stats — 340,000 abstracts:
+2026-03-13 19:40:56  INFO          abstracts_no_entities                        :    173,661
+2026-03-13 19:40:56  INFO          abstracts_processed                          :    340,000
+2026-03-13 19:40:56  INFO          abstracts_with_entities                      :    166,339
+2026-03-13 19:40:56  INFO          entities_accepted                            :    459,479
+2026-03-13 19:40:56  INFO          l1_dosage_stripped                           :        364
+2026-03-13 19:40:56  INFO          l1_drop_blocklist                            :      1,920
+2026-03-13 19:40:56  INFO          l1_drop_empty_after_boundary                 :      9,765
+2026-03-13 19:40:56  INFO          l1_drop_empty_word                           :    101,698
+2026-03-13 19:40:56  INFO          l1_drop_pure_numeric                         :     14,526
+2026-03-13 19:40:56  INFO          l1_drop_too_short                            :     84,771
+2026-03-13 19:40:56  INFO          negated_entities                             :    273,506
+2026-03-13 19:40:56  INFO          offset_failures                              :    612,128
+2026-03-13 19:40:56  INFO          umls_resolved                                :    325,907
+2026-03-13 19:40:56  INFO          umls_unresolved                              :    133,572
+2026-03-13 19:56:32  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00342000.jsonl  (2000 rows)
+2026-03-13 20:12:29  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00344000.jsonl  (2000 rows)
+2026-03-13 20:28:24  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00346000.jsonl  (2000 rows)
+2026-03-13 20:45:50  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00348000.jsonl  (2000 rows)
+2026-03-13 21:01:50  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00350000.jsonl  (2000 rows)
+2026-03-13 21:01:50  INFO        Stats — 350,000 abstracts:
+2026-03-13 21:01:50  INFO          abstracts_no_entities                        :    179,479
+2026-03-13 21:01:50  INFO          abstracts_processed                          :    350,000
+2026-03-13 21:01:50  INFO          abstracts_with_entities                      :    170,521
+2026-03-13 21:01:50  INFO          entities_accepted                            :    469,848
+2026-03-13 21:01:50  INFO          l1_dosage_stripped                           :        367
+2026-03-13 21:01:50  INFO          l1_drop_blocklist                            :      1,969
+2026-03-13 21:01:50  INFO          l1_drop_empty_after_boundary                 :      9,816
+2026-03-13 21:01:50  INFO          l1_drop_empty_word                           :    104,940
+2026-03-13 21:01:50  INFO          l1_drop_pure_numeric                         :     14,700
+2026-03-13 21:01:50  INFO          l1_drop_too_short                            :     86,246
+2026-03-13 21:01:50  INFO          negated_entities                             :    278,789
+2026-03-13 21:01:50  INFO          offset_failures                              :    624,353
+2026-03-13 21:01:50  INFO          umls_resolved                                :    333,311
+2026-03-13 21:01:50  INFO          umls_unresolved                              :    136,537
+2026-03-13 21:17:47  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00352000.jsonl  (2000 rows)
+2026-03-13 21:35:07  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00354000.jsonl  (2000 rows)
+2026-03-13 21:52:47  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00356000.jsonl  (2000 rows)
+2026-03-13 22:10:33  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00358000.jsonl  (2000 rows)
+2026-03-13 22:26:28  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00360000.jsonl  (2000 rows)
+2026-03-13 22:26:28  INFO        Stats — 360,000 abstracts:
+2026-03-13 22:26:28  INFO          abstracts_no_entities                        :    185,190
+2026-03-13 22:26:28  INFO          abstracts_processed                          :    360,000
+2026-03-13 22:26:28  INFO          abstracts_with_entities                      :    174,810
+2026-03-13 22:26:28  INFO          entities_accepted                            :    480,375
+2026-03-13 22:26:28  INFO          l1_dosage_stripped                           :        403
+2026-03-13 22:26:28  INFO          l1_drop_blocklist                            :      2,000
+2026-03-13 22:26:28  INFO          l1_drop_empty_after_boundary                 :      9,873
+2026-03-13 22:26:28  INFO          l1_drop_empty_word                           :    108,177
+2026-03-13 22:26:28  INFO          l1_drop_pure_numeric                         :     14,926
+2026-03-13 22:26:28  INFO          l1_drop_too_short                            :     87,729
+2026-03-13 22:26:28  INFO          negated_entities                             :    284,793
+2026-03-13 22:26:28  INFO          offset_failures                              :    636,762
+2026-03-13 22:26:28  INFO          umls_resolved                                :    340,880
+2026-03-13 22:26:28  INFO          umls_unresolved                              :    139,495
+2026-03-13 22:42:25  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00362000.jsonl  (2000 rows)
+2026-03-13 22:58:48  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00364000.jsonl  (2000 rows)
+2026-03-13 23:15:13  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00366000.jsonl  (2000 rows)
+2026-03-13 23:31:39  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00368000.jsonl  (2000 rows)
+2026-03-13 23:48:06  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00370000.jsonl  (2000 rows)
+2026-03-13 23:48:06  INFO        Stats — 370,000 abstracts:
+2026-03-13 23:48:06  INFO          abstracts_no_entities                        :    190,933
+2026-03-13 23:48:06  INFO          abstracts_processed                          :    370,000
+2026-03-13 23:48:06  INFO          abstracts_with_entities                      :    179,067
+2026-03-13 23:48:06  INFO          entities_accepted                            :    490,941
+2026-03-13 23:48:06  INFO          l1_dosage_stripped                           :        414
+2026-03-13 23:48:06  INFO          l1_drop_blocklist                            :      2,061
+2026-03-13 23:48:06  INFO          l1_drop_empty_after_boundary                 :      9,926
+2026-03-13 23:48:06  INFO          l1_drop_empty_word                           :    111,570
+2026-03-13 23:48:06  INFO          l1_drop_pure_numeric                         :     15,172
+2026-03-13 23:48:06  INFO          l1_drop_too_short                            :     89,145
+2026-03-13 23:48:06  INFO          negated_entities                             :    290,351
+2026-03-13 23:48:06  INFO          offset_failures                              :    649,201
+2026-03-13 23:48:06  INFO          umls_resolved                                :    348,384
+2026-03-13 23:48:06  INFO          umls_unresolved                              :    142,557
+2026-03-14 00:04:42  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00372000.jsonl  (2000 rows)
+2026-03-14 00:21:03  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00374000.jsonl  (2000 rows)
+2026-03-14 00:37:55  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00376000.jsonl  (2000 rows)
+2026-03-14 00:54:13  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00378000.jsonl  (2000 rows)
+2026-03-14 01:10:30  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00380000.jsonl  (2000 rows)
+2026-03-14 01:10:30  INFO        Stats — 380,000 abstracts:
+2026-03-14 01:10:30  INFO          abstracts_no_entities                        :    196,697
+2026-03-14 01:10:30  INFO          abstracts_processed                          :    380,000
+2026-03-14 01:10:30  INFO          abstracts_with_entities                      :    183,303
+2026-03-14 01:10:30  INFO          entities_accepted                            :    501,633
+2026-03-14 01:10:30  INFO          l1_dosage_stripped                           :        424
+2026-03-14 01:10:30  INFO          l1_drop_blocklist                            :      2,099
+2026-03-14 01:10:30  INFO          l1_drop_empty_after_boundary                 :      9,977
+2026-03-14 01:10:30  INFO          l1_drop_empty_word                           :    114,996
+2026-03-14 01:10:30  INFO          l1_drop_pure_numeric                         :     15,443
+2026-03-14 01:10:30  INFO          l1_drop_too_short                            :     90,705
+2026-03-14 01:10:30  INFO          negated_entities                             :    295,776
+2026-03-14 01:10:30  INFO          offset_failures                              :    661,899
+2026-03-14 01:10:30  INFO          umls_resolved                                :    356,041
+2026-03-14 01:10:30  INFO          umls_unresolved                              :    145,592
+2026-03-14 01:27:41  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00382000.jsonl  (2000 rows)
+2026-03-14 01:45:15  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00384000.jsonl  (2000 rows)
+2026-03-14 02:01:31  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00386000.jsonl  (2000 rows)
+2026-03-14 02:17:36  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00388000.jsonl  (2000 rows)
+2026-03-14 02:33:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00390000.jsonl  (2000 rows)
+2026-03-14 02:33:56  INFO        Stats — 390,000 abstracts:
+2026-03-14 02:33:56  INFO          abstracts_no_entities                        :    202,511
+2026-03-14 02:33:56  INFO          abstracts_processed                          :    390,000
+2026-03-14 02:33:56  INFO          abstracts_with_entities                      :    187,489
+2026-03-14 02:33:56  INFO          entities_accepted                            :    512,054
+2026-03-14 02:33:56  INFO          l1_dosage_stripped                           :        442
+2026-03-14 02:33:56  INFO          l1_drop_blocklist                            :      2,136
+2026-03-14 02:33:56  INFO          l1_drop_empty_after_boundary                 :     10,030
+2026-03-14 02:33:56  INFO          l1_drop_empty_word                           :    118,124
+2026-03-14 02:33:56  INFO          l1_drop_pure_numeric                         :     15,650
+2026-03-14 02:33:56  INFO          l1_drop_too_short                            :     92,081
+2026-03-14 02:33:56  INFO          negated_entities                             :    300,859
+2026-03-14 02:33:56  INFO          offset_failures                              :    674,295
+2026-03-14 02:33:56  INFO          umls_resolved                                :    363,470
+2026-03-14 02:33:56  INFO          umls_unresolved                              :    148,584
+2026-03-14 02:50:26  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00392000.jsonl  (2000 rows)
+2026-03-14 03:06:49  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00394000.jsonl  (2000 rows)
+2026-03-14 03:23:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00396000.jsonl  (2000 rows)
+2026-03-14 03:39:27  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00398000.jsonl  (2000 rows)
+2026-03-14 03:55:47  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00400000.jsonl  (2000 rows)
+2026-03-14 03:55:47  INFO        Stats — 400,000 abstracts:
+2026-03-14 03:55:47  INFO          abstracts_no_entities                        :    208,340
+2026-03-14 03:55:47  INFO          abstracts_processed                          :    400,000
+2026-03-14 03:55:47  INFO          abstracts_with_entities                      :    191,660
+2026-03-14 03:55:47  INFO          entities_accepted                            :    522,188
+2026-03-14 03:55:47  INFO          l1_dosage_stripped                           :        453
+2026-03-14 03:55:47  INFO          l1_drop_blocklist                            :      2,171
+2026-03-14 03:55:47  INFO          l1_drop_empty_after_boundary                 :     10,087
+2026-03-14 03:55:47  INFO          l1_drop_empty_word                           :    121,236
+2026-03-14 03:55:47  INFO          l1_drop_pure_numeric                         :     15,871
+2026-03-14 03:55:47  INFO          l1_drop_too_short                            :     93,465
+2026-03-14 03:55:47  INFO          negated_entities                             :    306,060
+2026-03-14 03:55:47  INFO          offset_failures                              :    686,375
+2026-03-14 03:55:47  INFO          umls_resolved                                :    370,679
+2026-03-14 03:55:47  INFO          umls_unresolved                              :    151,509
+2026-03-14 04:12:20  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00402000.jsonl  (2000 rows)
+2026-03-14 04:28:44  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00404000.jsonl  (2000 rows)
+2026-03-14 04:45:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00406000.jsonl  (2000 rows)
+2026-03-14 05:03:18  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00408000.jsonl  (2000 rows)
+2026-03-14 05:21:25  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00410000.jsonl  (2000 rows)
+2026-03-14 05:21:25  INFO        Stats — 410,000 abstracts:
+2026-03-14 05:21:25  INFO          abstracts_no_entities                        :    214,135
+2026-03-14 05:21:25  INFO          abstracts_processed                          :    410,000
+2026-03-14 05:21:25  INFO          abstracts_with_entities                      :    195,865
+2026-03-14 05:21:25  INFO          entities_accepted                            :    532,302
+2026-03-14 05:21:25  INFO          l1_dosage_stripped                           :        462
+2026-03-14 05:21:25  INFO          l1_drop_blocklist                            :      2,207
+2026-03-14 05:21:25  INFO          l1_drop_empty_after_boundary                 :     10,158
+2026-03-14 05:21:25  INFO          l1_drop_empty_word                           :    124,507
+2026-03-14 05:21:25  INFO          l1_drop_pure_numeric                         :     16,096
+2026-03-14 05:21:25  INFO          l1_drop_too_short                            :     94,908
+2026-03-14 05:21:25  INFO          negated_entities                             :    310,981
+2026-03-14 05:21:25  INFO          offset_failures                              :    697,989
+2026-03-14 05:21:25  INFO          umls_resolved                                :    377,852
+2026-03-14 05:21:25  INFO          umls_unresolved                              :    154,450
+2026-03-14 05:39:25  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00412000.jsonl  (2000 rows)
+2026-03-14 05:55:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00414000.jsonl  (2000 rows)
+2026-03-14 06:12:32  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00416000.jsonl  (2000 rows)
+2026-03-14 06:28:38  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00418000.jsonl  (2000 rows)
+2026-03-14 06:44:52  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00420000.jsonl  (2000 rows)
+2026-03-14 06:44:52  INFO        Stats — 420,000 abstracts:
+2026-03-14 06:44:52  INFO          abstracts_no_entities                        :    219,975
+2026-03-14 06:44:52  INFO          abstracts_processed                          :    420,000
+2026-03-14 06:44:52  INFO          abstracts_with_entities                      :    200,025
+2026-03-14 06:44:52  INFO          entities_accepted                            :    542,406
+2026-03-14 06:44:52  INFO          l1_dosage_stripped                           :        475
+2026-03-14 06:44:52  INFO          l1_drop_blocklist                            :      2,230
+2026-03-14 06:44:52  INFO          l1_drop_empty_after_boundary                 :     10,200
+2026-03-14 06:44:52  INFO          l1_drop_empty_word                           :    127,666
+2026-03-14 06:44:52  INFO          l1_drop_pure_numeric                         :     16,254
+2026-03-14 06:44:52  INFO          l1_drop_too_short                            :     96,256
+2026-03-14 06:44:52  INFO          negated_entities                             :    316,095
+2026-03-14 06:44:52  INFO          offset_failures                              :    709,718
+2026-03-14 06:44:52  INFO          umls_resolved                                :    385,102
+2026-03-14 06:44:52  INFO          umls_unresolved                              :    157,304
+2026-03-14 07:01:07  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00422000.jsonl  (2000 rows)
+2026-03-14 07:17:29  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00424000.jsonl  (2000 rows)
+2026-03-14 07:33:37  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00426000.jsonl  (2000 rows)
+2026-03-14 07:50:20  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00428000.jsonl  (2000 rows)
+2026-03-14 08:06:48  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00430000.jsonl  (2000 rows)
+2026-03-14 08:06:48  INFO        Stats — 430,000 abstracts:
+2026-03-14 08:06:48  INFO          abstracts_no_entities                        :    225,822
+2026-03-14 08:06:48  INFO          abstracts_processed                          :    430,000
+2026-03-14 08:06:48  INFO          abstracts_with_entities                      :    204,178
+2026-03-14 08:06:48  INFO          entities_accepted                            :    552,416
+2026-03-14 08:06:48  INFO          l1_dosage_stripped                           :        485
+2026-03-14 08:06:48  INFO          l1_drop_blocklist                            :      2,262
+2026-03-14 08:06:48  INFO          l1_drop_empty_after_boundary                 :     10,251
+2026-03-14 08:06:48  INFO          l1_drop_empty_word                           :    131,003
+2026-03-14 08:06:48  INFO          l1_drop_pure_numeric                         :     16,381
+2026-03-14 08:06:48  INFO          l1_drop_too_short                            :     97,773
+2026-03-14 08:06:48  INFO          negated_entities                             :    321,506
+2026-03-14 08:06:48  INFO          offset_failures                              :    721,685
+2026-03-14 08:06:48  INFO          umls_resolved                                :    392,225
+2026-03-14 08:06:48  INFO          umls_unresolved                              :    160,191
+2026-03-14 08:22:48  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00432000.jsonl  (2000 rows)
+2026-03-14 08:39:20  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00434000.jsonl  (2000 rows)
+2026-03-14 08:56:45  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00436000.jsonl  (2000 rows)
+2026-03-14 09:14:57  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00438000.jsonl  (2000 rows)
+2026-03-14 09:32:42  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00440000.jsonl  (2000 rows)
+2026-03-14 09:32:42  INFO        Stats — 440,000 abstracts:
+2026-03-14 09:32:42  INFO          abstracts_no_entities                        :    231,712
+2026-03-14 09:32:42  INFO          abstracts_processed                          :    440,000
+2026-03-14 09:32:42  INFO          abstracts_with_entities                      :    208,288
+2026-03-14 09:32:42  INFO          entities_accepted                            :    562,408
+2026-03-14 09:32:42  INFO          l1_dosage_stripped                           :        498
+2026-03-14 09:32:42  INFO          l1_drop_blocklist                            :      2,286
+2026-03-14 09:32:42  INFO          l1_drop_empty_after_boundary                 :     10,310
+2026-03-14 09:32:42  INFO          l1_drop_empty_word                           :    134,339
+2026-03-14 09:32:42  INFO          l1_drop_pure_numeric                         :     16,561
+2026-03-14 09:32:42  INFO          l1_drop_too_short                            :     99,021
+2026-03-14 09:32:42  INFO          negated_entities                             :    326,231
+2026-03-14 09:32:42  INFO          offset_failures                              :    732,886
+2026-03-14 09:32:42  INFO          umls_resolved                                :    399,311
+2026-03-14 09:32:42  INFO          umls_unresolved                              :    163,097
+2026-03-14 09:49:46  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00442000.jsonl  (2000 rows)
+2026-03-14 10:06:15  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00444000.jsonl  (2000 rows)
+2026-03-14 10:22:38  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00446000.jsonl  (2000 rows)
+2026-03-14 10:39:08  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00448000.jsonl  (2000 rows)
+2026-03-14 10:55:27  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00450000.jsonl  (2000 rows)
+2026-03-14 10:55:27  INFO        Stats — 450,000 abstracts:
+2026-03-14 10:55:27  INFO          abstracts_no_entities                        :    237,634
+2026-03-14 10:55:27  INFO          abstracts_processed                          :    450,000
+2026-03-14 10:55:27  INFO          abstracts_with_entities                      :    212,366
+2026-03-14 10:55:27  INFO          entities_accepted                            :    572,277
+2026-03-14 10:55:27  INFO          l1_dosage_stripped                           :        520
+2026-03-14 10:55:27  INFO          l1_drop_blocklist                            :      2,325
+2026-03-14 10:55:27  INFO          l1_drop_empty_after_boundary                 :     10,368
+2026-03-14 10:55:27  INFO          l1_drop_empty_word                           :    137,556
+2026-03-14 10:55:27  INFO          l1_drop_pure_numeric                         :     16,693
+2026-03-14 10:55:27  INFO          l1_drop_too_short                            :    100,279
+2026-03-14 10:55:27  INFO          negated_entities                             :    331,291
+2026-03-14 10:55:27  INFO          offset_failures                              :    744,075
+2026-03-14 10:55:27  INFO          umls_resolved                                :    406,319
+2026-03-14 10:55:27  INFO          umls_unresolved                              :    165,958
+2026-03-14 11:11:46  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00452000.jsonl  (2000 rows)
+2026-03-14 11:28:15  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00454000.jsonl  (2000 rows)
+2026-03-14 11:44:40  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00456000.jsonl  (2000 rows)
+2026-03-14 12:01:42  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00458000.jsonl  (2000 rows)
+2026-03-14 12:18:26  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00460000.jsonl  (2000 rows)
+2026-03-14 12:18:26  INFO        Stats — 460,000 abstracts:
+2026-03-14 12:18:26  INFO          abstracts_no_entities                        :    243,509
+2026-03-14 12:18:26  INFO          abstracts_processed                          :    460,000
+2026-03-14 12:18:26  INFO          abstracts_with_entities                      :    216,491
+2026-03-14 12:18:26  INFO          entities_accepted                            :    582,496
+2026-03-14 12:18:26  INFO          l1_dosage_stripped                           :        556
+2026-03-14 12:18:26  INFO          l1_drop_blocklist                            :      2,375
+2026-03-14 12:18:26  INFO          l1_drop_empty_after_boundary                 :     10,429
+2026-03-14 12:18:26  INFO          l1_drop_empty_word                           :    140,778
+2026-03-14 12:18:26  INFO          l1_drop_pure_numeric                         :     16,938
+2026-03-14 12:18:26  INFO          l1_drop_too_short                            :    101,543
+2026-03-14 12:18:26  INFO          negated_entities                             :    336,448
+2026-03-14 12:18:26  INFO          offset_failures                              :    756,362
+2026-03-14 12:18:26  INFO          umls_resolved                                :    413,549
+2026-03-14 12:18:26  INFO          umls_unresolved                              :    168,947
+2026-03-14 12:35:03  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00462000.jsonl  (2000 rows)
+2026-03-14 12:51:34  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00464000.jsonl  (2000 rows)
+2026-03-14 13:08:06  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00466000.jsonl  (2000 rows)
+2026-03-14 13:24:46  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00468000.jsonl  (2000 rows)
+2026-03-14 13:41:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00470000.jsonl  (2000 rows)
+2026-03-14 13:41:12  INFO        Stats — 470,000 abstracts:
+2026-03-14 13:41:12  INFO          abstracts_no_entities                        :    249,434
+2026-03-14 13:41:12  INFO          abstracts_processed                          :    470,000
+2026-03-14 13:41:12  INFO          abstracts_with_entities                      :    220,566
+2026-03-14 13:41:12  INFO          entities_accepted                            :    592,427
+2026-03-14 13:41:12  INFO          l1_dosage_stripped                           :        572
+2026-03-14 13:41:12  INFO          l1_drop_blocklist                            :      2,415
+2026-03-14 13:41:12  INFO          l1_drop_empty_after_boundary                 :     10,498
+2026-03-14 13:41:12  INFO          l1_drop_empty_word                           :    144,081
+2026-03-14 13:41:12  INFO          l1_drop_pure_numeric                         :     17,195
+2026-03-14 13:41:12  INFO          l1_drop_too_short                            :    102,917
+2026-03-14 13:41:12  INFO          negated_entities                             :    341,092
+2026-03-14 13:41:12  INFO          offset_failures                              :    768,429
+2026-03-14 13:41:12  INFO          umls_resolved                                :    420,479
+2026-03-14 13:41:12  INFO          umls_unresolved                              :    171,948
+2026-03-14 13:57:40  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00472000.jsonl  (2000 rows)
+2026-03-14 14:15:03  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00474000.jsonl  (2000 rows)
+2026-03-14 14:31:30  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00476000.jsonl  (2000 rows)
+2026-03-14 14:48:08  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00478000.jsonl  (2000 rows)
+2026-03-14 15:04:48  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00480000.jsonl  (2000 rows)
+2026-03-14 15:04:48  INFO        Stats — 480,000 abstracts:
+2026-03-14 15:04:48  INFO          abstracts_no_entities                        :    255,283
+2026-03-14 15:04:48  INFO          abstracts_processed                          :    480,000
+2026-03-14 15:04:48  INFO          abstracts_with_entities                      :    224,717
+2026-03-14 15:04:48  INFO          entities_accepted                            :    602,745
+2026-03-14 15:04:48  INFO          l1_dosage_stripped                           :        605
+2026-03-14 15:04:48  INFO          l1_drop_blocklist                            :      2,462
+2026-03-14 15:04:48  INFO          l1_drop_empty_after_boundary                 :     10,570
+2026-03-14 15:04:48  INFO          l1_drop_empty_word                           :    147,280
+2026-03-14 15:04:48  INFO          l1_drop_pure_numeric                         :     17,348
+2026-03-14 15:04:48  INFO          l1_drop_too_short                            :    104,237
+2026-03-14 15:04:48  INFO          negated_entities                             :    346,029
+2026-03-14 15:04:48  INFO          offset_failures                              :    780,635
+2026-03-14 15:04:48  INFO          umls_resolved                                :    427,805
+2026-03-14 15:04:48  INFO          umls_unresolved                              :    174,940
+2026-03-14 15:23:05  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00482000.jsonl  (2000 rows)
+2026-03-14 15:41:22  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00484000.jsonl  (2000 rows)
+2026-03-14 15:58:25  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00486000.jsonl  (2000 rows)
+2026-03-14 16:16:00  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00488000.jsonl  (2000 rows)
+2026-03-14 16:34:33  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00490000.jsonl  (2000 rows)
+2026-03-14 16:34:33  INFO        Stats — 490,000 abstracts:
+2026-03-14 16:34:33  INFO          abstracts_no_entities                        :    261,071
+2026-03-14 16:34:33  INFO          abstracts_processed                          :    490,000
+2026-03-14 16:34:33  INFO          abstracts_with_entities                      :    228,929
+2026-03-14 16:34:33  INFO          entities_accepted                            :    613,369
+2026-03-14 16:34:33  INFO          l1_dosage_stripped                           :        617
+2026-03-14 16:34:33  INFO          l1_drop_blocklist                            :      2,500
+2026-03-14 16:34:33  INFO          l1_drop_empty_after_boundary                 :     10,625
+2026-03-14 16:34:33  INFO          l1_drop_empty_word                           :    150,598
+2026-03-14 16:34:33  INFO          l1_drop_pure_numeric                         :     17,492
+2026-03-14 16:34:33  INFO          l1_drop_too_short                            :    105,592
+2026-03-14 16:34:33  INFO          negated_entities                             :    350,734
+2026-03-14 16:34:33  INFO          offset_failures                              :    792,859
+2026-03-14 16:34:33  INFO          umls_resolved                                :    435,146
+2026-03-14 16:34:33  INFO          umls_unresolved                              :    178,223
+2026-03-14 16:52:30  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00492000.jsonl  (2000 rows)
+2026-03-14 17:09:28  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00494000.jsonl  (2000 rows)
+2026-03-14 17:26:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00496000.jsonl  (2000 rows)
+2026-03-14 17:43:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00498000.jsonl  (2000 rows)
+2026-03-14 17:59:53  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00500000.jsonl  (2000 rows)
+2026-03-14 17:59:53  INFO        Stats — 500,000 abstracts:
+2026-03-14 17:59:53  INFO          abstracts_no_entities                        :    266,920
+2026-03-14 17:59:53  INFO          abstracts_processed                          :    500,000
+2026-03-14 17:59:53  INFO          abstracts_with_entities                      :    233,080
+2026-03-14 17:59:53  INFO          entities_accepted                            :    623,771
+2026-03-14 17:59:53  INFO          l1_dosage_stripped                           :        639
+2026-03-14 17:59:53  INFO          l1_drop_blocklist                            :      2,548
+2026-03-14 17:59:53  INFO          l1_drop_empty_after_boundary                 :     10,707
+2026-03-14 17:59:53  INFO          l1_drop_empty_word                           :    153,926
+2026-03-14 17:59:53  INFO          l1_drop_pure_numeric                         :     17,662
+2026-03-14 17:59:53  INFO          l1_drop_too_short                            :    106,933
+2026-03-14 17:59:53  INFO          negated_entities                             :    355,613
+2026-03-14 17:59:53  INFO          offset_failures                              :    805,293
+2026-03-14 17:59:53  INFO          umls_resolved                                :    442,365
+2026-03-14 17:59:53  INFO          umls_unresolved                              :    181,406
+2026-03-14 18:16:41  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00502000.jsonl  (2000 rows)
+2026-03-14 18:33:26  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00504000.jsonl  (2000 rows)
+2026-03-14 18:50:23  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00506000.jsonl  (2000 rows)
+2026-03-14 19:08:49  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00508000.jsonl  (2000 rows)
+2026-03-14 19:26:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00510000.jsonl  (2000 rows)
+2026-03-14 19:26:12  INFO        Stats — 510,000 abstracts:
+2026-03-14 19:26:12  INFO          abstracts_no_entities                        :    272,753
+2026-03-14 19:26:12  INFO          abstracts_processed                          :    510,000
+2026-03-14 19:26:12  INFO          abstracts_with_entities                      :    237,247
+2026-03-14 19:26:12  INFO          entities_accepted                            :    634,144
+2026-03-14 19:26:12  INFO          l1_dosage_stripped                           :        654
+2026-03-14 19:26:12  INFO          l1_drop_blocklist                            :      2,574
+2026-03-14 19:26:12  INFO          l1_drop_empty_after_boundary                 :     10,766
+2026-03-14 19:26:12  INFO          l1_drop_empty_word                           :    157,381
+2026-03-14 19:26:12  INFO          l1_drop_pure_numeric                         :     17,883
+2026-03-14 19:26:12  INFO          l1_drop_too_short                            :    108,278
+2026-03-14 19:26:12  INFO          negated_entities                             :    360,315
+2026-03-14 19:26:12  INFO          offset_failures                              :    817,424
+2026-03-14 19:26:12  INFO          umls_resolved                                :    449,612
+2026-03-14 19:26:12  INFO          umls_unresolved                              :    184,532
+2026-03-14 19:44:59  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00512000.jsonl  (2000 rows)
+2026-03-14 20:03:32  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00514000.jsonl  (2000 rows)
+2026-03-14 20:21:42  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00516000.jsonl  (2000 rows)
+2026-03-14 20:40:38  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00518000.jsonl  (2000 rows)
+2026-03-14 20:59:28  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00520000.jsonl  (2000 rows)
+2026-03-14 20:59:28  INFO        Stats — 520,000 abstracts:
+2026-03-14 20:59:28  INFO          abstracts_no_entities                        :    278,632
+2026-03-14 20:59:28  INFO          abstracts_processed                          :    520,000
+2026-03-14 20:59:28  INFO          abstracts_with_entities                      :    241,368
+2026-03-14 20:59:28  INFO          entities_accepted                            :    644,485
+2026-03-14 20:59:28  INFO          l1_dosage_stripped                           :        663
+2026-03-14 20:59:28  INFO          l1_drop_blocklist                            :      2,606
+2026-03-14 20:59:28  INFO          l1_drop_empty_after_boundary                 :     10,824
+2026-03-14 20:59:28  INFO          l1_drop_empty_word                           :    160,654
+2026-03-14 20:59:28  INFO          l1_drop_pure_numeric                         :     18,074
+2026-03-14 20:59:28  INFO          l1_drop_too_short                            :    109,653
+2026-03-14 20:59:28  INFO          negated_entities                             :    364,984
+2026-03-14 20:59:28  INFO          offset_failures                              :    830,024
+2026-03-14 20:59:28  INFO          umls_resolved                                :    456,778
+2026-03-14 20:59:28  INFO          umls_unresolved                              :    187,707
+2026-03-14 21:18:00  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00522000.jsonl  (2000 rows)
+2026-03-14 21:35:21  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00524000.jsonl  (2000 rows)
+2026-03-14 21:52:38  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00526000.jsonl  (2000 rows)
+2026-03-14 22:09:19  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00528000.jsonl  (2000 rows)
+2026-03-14 22:26:51  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00530000.jsonl  (2000 rows)
+2026-03-14 22:26:51  INFO        Stats — 530,000 abstracts:
+2026-03-14 22:26:51  INFO          abstracts_no_entities                        :    284,457
+2026-03-14 22:26:51  INFO          abstracts_processed                          :    530,000
+2026-03-14 22:26:51  INFO          abstracts_with_entities                      :    245,543
+2026-03-14 22:26:51  INFO          entities_accepted                            :    655,037
+2026-03-14 22:26:51  INFO          l1_dosage_stripped                           :        686
+2026-03-14 22:26:51  INFO          l1_drop_blocklist                            :      2,670
+2026-03-14 22:26:51  INFO          l1_drop_empty_after_boundary                 :     10,866
+2026-03-14 22:26:51  INFO          l1_drop_empty_word                           :    164,372
+2026-03-14 22:26:51  INFO          l1_drop_pure_numeric                         :     18,274
+2026-03-14 22:26:51  INFO          l1_drop_too_short                            :    110,953
+2026-03-14 22:26:51  INFO          negated_entities                             :    369,680
+2026-03-14 22:26:51  INFO          offset_failures                              :    842,836
+2026-03-14 22:26:51  INFO          umls_resolved                                :    464,041
+2026-03-14 22:26:51  INFO          umls_unresolved                              :    190,996
+2026-03-14 22:44:09  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00532000.jsonl  (2000 rows)
+2026-03-14 23:01:12  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00534000.jsonl  (2000 rows)
+2026-03-14 23:18:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00536000.jsonl  (2000 rows)
+2026-03-14 23:35:18  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00538000.jsonl  (2000 rows)
+2026-03-14 23:52:00  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00540000.jsonl  (2000 rows)
+2026-03-14 23:52:00  INFO        Stats — 540,000 abstracts:
+2026-03-14 23:52:00  INFO          abstracts_no_entities                        :    290,080
+2026-03-14 23:52:00  INFO          abstracts_processed                          :    540,000
+2026-03-14 23:52:00  INFO          abstracts_with_entities                      :    249,920
+2026-03-14 23:52:00  INFO          entities_accepted                            :    666,185
+2026-03-14 23:52:00  INFO          l1_dosage_stripped                           :        698
+2026-03-14 23:52:00  INFO          l1_drop_blocklist                            :      2,712
+2026-03-14 23:52:00  INFO          l1_drop_empty_after_boundary                 :     10,923
+2026-03-14 23:52:00  INFO          l1_drop_empty_word                           :    167,918
+2026-03-14 23:52:00  INFO          l1_drop_pure_numeric                         :     18,512
+2026-03-14 23:52:00  INFO          l1_drop_too_short                            :    112,353
+2026-03-14 23:52:00  INFO          negated_entities                             :    374,069
+2026-03-14 23:52:00  INFO          offset_failures                              :    856,394
+2026-03-14 23:52:00  INFO          umls_resolved                                :    471,693
+2026-03-14 23:52:00  INFO          umls_unresolved                              :    194,492
+2026-03-15 00:09:36  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00542000.jsonl  (2000 rows)
+2026-03-15 00:28:09  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00544000.jsonl  (2000 rows)
+2026-03-15 00:45:31  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00546000.jsonl  (2000 rows)
+2026-03-15 01:03:01  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00548000.jsonl  (2000 rows)
+2026-03-15 01:20:24  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00550000.jsonl  (2000 rows)
+2026-03-15 01:20:24  INFO        Stats — 550,000 abstracts:
+2026-03-15 01:20:24  INFO          abstracts_no_entities                        :    295,733
+2026-03-15 01:20:24  INFO          abstracts_processed                          :    550,000
+2026-03-15 01:20:24  INFO          abstracts_with_entities                      :    254,267
+2026-03-15 01:20:24  INFO          entities_accepted                            :    677,262
+2026-03-15 01:20:24  INFO          l1_dosage_stripped                           :        718
+2026-03-15 01:20:24  INFO          l1_drop_blocklist                            :      2,769
+2026-03-15 01:20:24  INFO          l1_drop_empty_after_boundary                 :     11,002
+2026-03-15 01:20:24  INFO          l1_drop_empty_word                           :    171,324
+2026-03-15 01:20:24  INFO          l1_drop_pure_numeric                         :     18,744
+2026-03-15 01:20:24  INFO          l1_drop_too_short                            :    113,800
+2026-03-15 01:20:24  INFO          negated_entities                             :    378,718
+2026-03-15 01:20:24  INFO          offset_failures                              :    870,373
+2026-03-15 01:20:24  INFO          umls_resolved                                :    479,354
+2026-03-15 01:20:24  INFO          umls_unresolved                              :    197,908
+2026-03-15 01:37:40  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00552000.jsonl  (2000 rows)
+2026-03-15 01:54:55  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00554000.jsonl  (2000 rows)
+2026-03-15 02:12:26  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00556000.jsonl  (2000 rows)
+2026-03-15 02:29:39  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00558000.jsonl  (2000 rows)
+2026-03-15 02:46:58  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00560000.jsonl  (2000 rows)
+2026-03-15 02:46:58  INFO        Stats — 560,000 abstracts:
+2026-03-15 02:46:58  INFO          abstracts_no_entities                        :    301,065
+2026-03-15 02:46:58  INFO          abstracts_processed                          :    560,000
+2026-03-15 02:46:58  INFO          abstracts_with_entities                      :    258,935
+2026-03-15 02:46:58  INFO          entities_accepted                            :    689,685
+2026-03-15 02:46:58  INFO          l1_dosage_stripped                           :        737
+2026-03-15 02:46:58  INFO          l1_drop_blocklist                            :      2,801
+2026-03-15 02:46:58  INFO          l1_drop_empty_after_boundary                 :     11,168
+2026-03-15 02:46:58  INFO          l1_drop_empty_word                           :    174,614
+2026-03-15 02:46:58  INFO          l1_drop_pure_numeric                         :     19,086
+2026-03-15 02:46:58  INFO          l1_drop_too_short                            :    115,773
+2026-03-15 02:46:58  INFO          negated_entities                             :    384,752
+2026-03-15 02:46:58  INFO          offset_failures                              :    886,942
+2026-03-15 02:46:58  INFO          umls_resolved                                :    487,706
+2026-03-15 02:46:58  INFO          umls_unresolved                              :    201,979
+2026-03-15 03:05:52  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00562000.jsonl  (2000 rows)
+2026-03-15 03:24:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00564000.jsonl  (2000 rows)
+2026-03-15 03:43:32  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00566000.jsonl  (2000 rows)
+2026-03-15 04:01:44  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00568000.jsonl  (2000 rows)
+2026-03-15 04:20:23  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00570000.jsonl  (2000 rows)
+2026-03-15 04:20:23  INFO        Stats — 570,000 abstracts:
+2026-03-15 04:20:23  INFO          abstracts_no_entities                        :    306,485
+2026-03-15 04:20:23  INFO          abstracts_processed                          :    570,000
+2026-03-15 04:20:23  INFO          abstracts_with_entities                      :    263,515
+2026-03-15 04:20:23  INFO          entities_accepted                            :    701,322
+2026-03-15 04:20:23  INFO          l1_dosage_stripped                           :        763
+2026-03-15 04:20:23  INFO          l1_drop_blocklist                            :      2,845
+2026-03-15 04:20:23  INFO          l1_drop_empty_after_boundary                 :     11,297
+2026-03-15 04:20:23  INFO          l1_drop_empty_word                           :    177,912
+2026-03-15 04:20:23  INFO          l1_drop_pure_numeric                         :     19,369
+2026-03-15 04:20:23  INFO          l1_drop_too_short                            :    117,405
+2026-03-15 04:20:23  INFO          negated_entities                             :    389,945
+2026-03-15 04:20:23  INFO          offset_failures                              :    902,385
+2026-03-15 04:20:23  INFO          umls_resolved                                :    495,644
+2026-03-15 04:20:23  INFO          umls_unresolved                              :    205,678
+2026-03-15 04:38:29  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00572000.jsonl  (2000 rows)
+2026-03-15 04:57:06  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00574000.jsonl  (2000 rows)
+2026-03-15 05:13:18  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00576000.jsonl  (2000 rows)
+2026-03-15 05:29:10  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00578000.jsonl  (2000 rows)
+2026-03-15 05:45:16  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00580000.jsonl  (2000 rows)
+2026-03-15 05:45:16  INFO        Stats — 580,000 abstracts:
+2026-03-15 05:45:16  INFO          abstracts_no_entities                        :    312,165
+2026-03-15 05:45:16  INFO          abstracts_processed                          :    580,000
+2026-03-15 05:45:16  INFO          abstracts_with_entities                      :    267,835
+2026-03-15 05:45:16  INFO          entities_accepted                            :    712,010
+2026-03-15 05:45:16  INFO          l1_dosage_stripped                           :        774
+2026-03-15 05:45:16  INFO          l1_drop_blocklist                            :      2,878
+2026-03-15 05:45:16  INFO          l1_drop_empty_after_boundary                 :     11,348
+2026-03-15 05:45:16  INFO          l1_drop_empty_word                           :    181,276
+2026-03-15 05:45:16  INFO          l1_drop_pure_numeric                         :     19,520
+2026-03-15 05:45:16  INFO          l1_drop_too_short                            :    118,741
+2026-03-15 05:45:16  INFO          negated_entities                             :    394,903
+2026-03-15 05:45:16  INFO          offset_failures                              :    914,704
+2026-03-15 05:45:16  INFO          umls_resolved                                :    503,263
+2026-03-15 05:45:16  INFO          umls_unresolved                              :    208,747
+2026-03-15 06:00:56  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00582000.jsonl  (2000 rows)
+2026-03-15 06:16:57  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00584000.jsonl  (2000 rows)
+2026-03-15 06:19:43  INFO        Checkpoint: /home/satyartha.p/Manan/CVD_BERT_phase1/checkpoints/chem_ner/ckpt_00584342.jsonl  (342 rows)
+2026-03-15 06:19:43  INFO      Streaming CSV closed: /home/satyartha.p/Manan/CVD_BERT_phase1/results/chemical/chem_NER_BERT3+GLiNER4_threshold2of4_results.csv  (584,342 rows written)
+2026-03-15 06:19:43  INFO        Stats — FINAL:
+2026-03-15 06:19:43  INFO          abstracts_no_entities                        :    314,632
+2026-03-15 06:19:43  INFO          abstracts_processed                          :    584,342
+2026-03-15 06:19:43  INFO          abstracts_with_entities                      :    269,710
+2026-03-15 06:19:43  INFO          entities_accepted                            :    716,814
+2026-03-15 06:19:43  INFO          l1_dosage_stripped                           :        781
+2026-03-15 06:19:43  INFO          l1_drop_blocklist                            :      2,907
+2026-03-15 06:19:43  INFO          l1_drop_empty_after_boundary                 :     11,374
+2026-03-15 06:19:43  INFO          l1_drop_empty_word                           :    182,796
+2026-03-15 06:19:43  INFO          l1_drop_pure_numeric                         :     19,605
+2026-03-15 06:19:43  INFO          l1_drop_too_short                            :    119,240
+2026-03-15 06:19:43  INFO          negated_entities                             :    396,670
+2026-03-15 06:19:43  INFO          offset_failures                              :    920,318
+2026-03-15 06:19:43  INFO          umls_resolved                                :    506,656
+2026-03-15 06:19:43  INFO          umls_unresolved                              :    210,158
+2026-03-15 06:19:56  INFO      ================================================================================
+2026-03-15 06:19:56  INFO      RANDOM SAMPLE — CHEMICAL  (10 of 584,342 rows)
+2026-03-15 06:19:56  INFO      ================================================================================
+2026-03-15 06:19:56  INFO        PMID    : 19034177
+2026-03-15 06:19:56  INFO        Year    : 2008
+2026-03-15 06:19:56  INFO        Journal : Journal of pediatric orthopedics
+2026-03-15 06:19:56  INFO        Title   : Mortality and life-threatening events after vertical expandable prosthetic titanium rib surgery in c
+2026-03-15 06:19:56  INFO        offset_failures                         : demerol(m2)
+2026-03-15 06:19:56  INFO        processing_notes                        : nan
+2026-03-15 06:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-15 06:19:56  INFO        PMID    : 33818935
+2026-03-15 06:19:56  INFO        Year    : 2021
+2026-03-15 06:19:56  INFO        Journal : Urologiia (Moscow, Russia : 1999)
+2026-03-15 06:19:56  INFO        Title   : [Effect of Tadalafil SZ on endothelial function in patients with erectile dysfunction].
+2026-03-15 06:19:56  INFO        offset_failures                         : nitricoxide(m1) | tadalafil(m2)
+2026-03-15 06:19:56  INFO        processing_notes                        : nan
+2026-03-15 06:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-15 06:19:56  INFO        PMID    : 40466843
+2026-03-15 06:19:56  INFO        Year    : 2025
+2026-03-15 06:19:56  INFO        Journal : Heart rhythm
+2026-03-15 06:19:56  INFO        Title   : Stroke risks in women vs men in Asian patients with atrial fibrillation: A temporal trend analysis a
+2026-03-15 06:19:56  INFO        offset_failures                         : nan
+2026-03-15 06:19:56  INFO        processing_notes                        : nan
+2026-03-15 06:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-15 06:19:56  INFO        PMID    : 7656543
+2026-03-15 06:19:56  INFO        Year    : 1995
+2026-03-15 06:19:56  INFO        Journal : Clinics in chest medicine
+2026-03-15 06:19:56  INFO        Title   : Thrombolytic therapy for venous thromboembolism. Complications and contraindications.
+2026-03-15 06:19:56  INFO        offset_failures                         : nan
+2026-03-15 06:19:56  INFO        processing_notes                        : nan
+2026-03-15 06:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-15 06:19:56  INFO        PMID    : 7554188
+2026-03-15 06:19:56  INFO        Year    : 1995
+2026-03-15 06:19:56  INFO        Journal : Circulation
+2026-03-15 06:19:56  INFO        Title   : Mental stress-induced ischemia in the laboratory and ambulatory ischemia during daily life. Associat
+2026-03-15 06:19:56  INFO        offset_failures                         : nan
+2026-03-15 06:19:56  INFO        processing_notes                        : nan
+2026-03-15 06:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-15 06:19:56  INFO        PMID    : 25153633
+2026-03-15 06:19:56  INFO        Year    : 2014
+2026-03-15 06:19:56  INFO        Journal : International journal of molecular sciences
+2026-03-15 06:19:56  INFO        Title   : Simvastatin attenuates the oxidative stress, endothelial thrombogenicity and the inducibility of atr
+2026-03-15 06:19:56  INFO        offset_failures                         : sodiumcalcium(m1) | nitricoxide(m1) | nitricoxide(m1)
+2026-03-15 06:19:56  INFO        processing_notes                        : nan
+2026-03-15 06:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-15 06:19:56  INFO        PMID    : 30570234
+2026-03-15 06:19:56  INFO        Year    : 2018
+2026-03-15 06:19:56  INFO        Journal : Revue medicale de Liege
+2026-03-15 06:19:56  INFO        Title   : [Management of hyperglycaemia of type 2 diabetes. Paradigm change according to the ADA-EASD consensu
+2026-03-15 06:19:56  INFO        offset_failures                         : nan
+2026-03-15 06:19:56  INFO        processing_notes                        : nan
+2026-03-15 06:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-15 06:19:56  INFO        PMID    : 9146617
+2026-03-15 06:19:56  INFO        Year    : 1997
+2026-03-15 06:19:56  INFO        Journal : The Journal of urology
+2026-03-15 06:19:56  INFO        Title   : Transvesical prostatectomy in elderly patients.
+2026-03-15 06:19:56  INFO        offset_failures                         : nan
+2026-03-15 06:19:56  INFO        processing_notes                        : nan
+2026-03-15 06:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-15 06:19:56  INFO        PMID    : 17003811
+2026-03-15 06:19:56  INFO        Year    : 2007
+2026-03-15 06:19:56  INFO        Journal : Kidney international
+2026-03-15 06:19:56  INFO        Title   : Impact of obesity on arteriovenous fistula outcomes in dialysis patients.
+2026-03-15 06:19:56  INFO        offset_failures                         : nan
+2026-03-15 06:19:56  INFO        processing_notes                        : nan
+2026-03-15 06:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-15 06:19:56  INFO        PMID    : 23918401
+2026-03-15 06:19:56  INFO        Year    : 2013
+2026-03-15 06:19:56  INFO        Journal : Proceedings of the National Academy of Sciences of the Unite
+2026-03-15 06:19:56  INFO        Title   : On-chip phenotypic analysis of inflammatory monocytes in atherogenesis and myocardial infarction.
+2026-03-15 06:19:56  INFO        offset_failures                         : nan
+2026-03-15 06:19:56  INFO        processing_notes                        : nan
+2026-03-15 06:19:56  INFO      --------------------------------------------------------------------------------
+2026-03-15 06:19:56  INFO      ================================================================================
+2026-03-15 06:19:56  INFO      chem_ner.py COMPLETE

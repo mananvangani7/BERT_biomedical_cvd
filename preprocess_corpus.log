@@ -1,0 +1,17 @@
+2026-03-09 12:03:39  INFO      ============================================================
+2026-03-09 12:03:39  INFO      CORPUS PREPROCESSING
+2026-03-09 12:03:39  INFO        Input  : /home/satyartha.p/Manan/Pubmed_1995_2025_abst/cvd_canoni/cvd.csv
+2026-03-09 12:03:39  INFO        Output : /home/satyartha.p/Manan/CVD_BERT_phase1/cvd_preprocessed.csv
+2026-03-09 12:03:39  INFO      ============================================================
+2026-03-09 12:03:56  INFO        Rows loaded from CSV            : 745,962
+2026-03-09 12:03:58  INFO        Null/short abstracts dropped    : 77,680
+2026-03-09 12:03:58  INFO        After null drop                 : 668,282
+2026-03-09 12:04:14  INFO        Non-English removed             : 586  (0.09%)
+2026-03-09 12:04:14  INFO        After language filter           : 667,696
+2026-03-09 12:04:14  INFO        Duplicate PMIDs removed         : 83,354  (12.48%)
+2026-03-09 12:04:14  INFO      ============================================================
+2026-03-09 12:04:14  INFO        Raw: 745,962  →  null/short: -77,680  →  non-English: -586  →  duplicates: -83,354
+2026-03-09 12:04:14  INFO        FINAL CORPUS SIZE (N)           : 584,342  ← used by all NER scripts
+2026-03-09 12:04:14  INFO      ============================================================
+2026-03-09 12:04:36  INFO        Written: /home/satyartha.p/Manan/CVD_BERT_phase1/cvd_preprocessed.csv
+2026-03-09 12:04:36  INFO      preprocess_corpus.py COMPLETE
