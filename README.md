@@ -133,7 +133,7 @@ Entity nodes are deduplicated on UMLS CUI where resolved (cross-paper canonical 
 | rels_paper_organism.csv | 348,104 | Paper→Organism relationships |
 | rels_paper_negated.csv | 8 | Paper→NegatedEntity relationships |
 
-> **Download:** The full kg_tables/ folder is available on Google Drive: [link — to be added].  
+> **Download:** The full kg_tables/ folder and Phase 2 lexicon outputs are available on Google Drive: [Results & Outputs](https://drive.google.com/drive/folders/1cXJlUm1wEsaJaRsdvryvT7Md6IrTCM7j?usp=sharing)  
 > Place the CSVs in `neo4j/kg_tables/` and update the `file:///` paths in `kg_load.cypher` before loading into Neo4j.
 
 ---
