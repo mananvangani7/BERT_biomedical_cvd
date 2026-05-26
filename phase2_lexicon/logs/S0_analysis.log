@@ -1,0 +1,130 @@
+2026-05-12 17:50:57  INFO      ======================================================================
+2026-05-12 17:50:57  INFO      S0 — DEEP DATABASE ANALYSIS  [run_final_7]
+2026-05-12 17:50:57  INFO      Output dir : /home/satyartha.p/Manan/CVD_BERT_phase2/run_final_7/00_analysis
+2026-05-12 17:50:57  INFO      Workers    : 16
+2026-05-12 17:50:57  INFO      ======================================================================
+2026-05-12 17:50:57  INFO      ============================================================
+2026-05-12 17:50:57  INFO      ANALYSING: MeSH XML
+2026-05-12 17:51:18  INFO        MeSH: 30,956 total descriptors | 470 C14
+2026-05-12 17:51:18  INFO        Elapsed: 21.3s
+2026-05-12 17:51:19  INFO      ============================================================
+2026-05-12 17:51:19  INFO      ANALYSING: MRCONSO.RRF
+2026-05-12 17:51:25  INFO        MRCONSO: 2M rows | 240,520 CUIs | 22,426 MSH | 10,852 NCBI
+2026-05-12 17:51:30  INFO        MRCONSO: 4M rows | 746,948 CUIs | 25,924 MSH | 84,133 NCBI
+2026-05-12 17:51:36  INFO        MRCONSO: 6M rows | 1,377,853 CUIs | 27,800 MSH | 194,593 NCBI
+2026-05-12 17:51:42  INFO        MRCONSO: 8M rows | 2,241,432 CUIs | 29,066 MSH | 346,705 NCBI
+2026-05-12 17:51:48  INFO        MRCONSO: 10M rows | 3,195,784 CUIs | 30,720 MSH | 642,553 NCBI
+2026-05-12 17:51:49  INFO        MRCONSO: 10,491,848 rows | 3,453,664 CUIs | 30,956 MSH mappings | 748,035 NCBI mappings
+2026-05-12 17:51:49  INFO        C14 coverage: 470/470 (100.00%)
+2026-05-12 17:51:49  INFO        Elapsed: 0.5 min
+2026-05-12 17:51:50  INFO      ============================================================
+2026-05-12 17:51:50  INFO      ANALYSING: MRREL.RRF
+2026-05-12 17:52:01  INFO        MRREL: 5M rows scanned
+2026-05-12 17:52:13  INFO        MRREL: 10M rows scanned
+2026-05-12 17:52:25  INFO        MRREL: 15M rows scanned
+2026-05-12 17:52:36  INFO        MRREL: 20M rows scanned
+2026-05-12 17:52:48  INFO        MRREL: 25M rows scanned
+2026-05-12 17:52:59  INFO        MRREL: 30M rows scanned
+2026-05-12 17:53:11  INFO        MRREL: 35M rows scanned
+2026-05-12 17:53:20  INFO        MRREL: 38,622,346 rows | 3,418,814 CUI1 | 3,418,814 CUI2
+2026-05-12 17:53:20  INFO        Elapsed: 1.5 min
+2026-05-12 17:53:21  INFO      ============================================================
+2026-05-12 17:53:21  INFO      ANALYSING: MRSTY.RRF
+2026-05-12 17:53:29  INFO        MRSTY: 3,797,542 rows | 3,453,664 CUIs | 127 unique TUIs
+2026-05-12 17:53:29  INFO        Elapsed: 0.1 min
+2026-05-12 17:53:29  INFO      ============================================================
+2026-05-12 17:53:29  INFO      ANALYSING: SemMedDB PREDICATION
+2026-05-12 17:54:15  INFO        PREDICATION: 10M rows | 141,579 subj CUIs | 2,028,142 PMIDs
+2026-05-12 17:55:01  INFO        PREDICATION: 20M rows | 176,980 subj CUIs | 4,013,143 PMIDs
+2026-05-12 17:55:46  INFO        PREDICATION: 30M rows | 196,193 subj CUIs | 6,375,615 PMIDs
+2026-05-12 17:56:32  INFO        PREDICATION: 40M rows | 214,686 subj CUIs | 8,456,877 PMIDs
+2026-05-12 17:57:19  INFO        PREDICATION: 50M rows | 231,150 subj CUIs | 10,457,270 PMIDs
+2026-05-12 17:58:05  INFO        PREDICATION: 60M rows | 243,342 subj CUIs | 12,400,784 PMIDs
+2026-05-12 17:58:51  INFO        PREDICATION: 70M rows | 253,391 subj CUIs | 14,362,174 PMIDs
+2026-05-12 17:59:36  INFO        PREDICATION: 80M rows | 258,076 subj CUIs | 15,713,985 PMIDs
+2026-05-12 18:00:22  INFO        PREDICATION: 90M rows | 261,824 subj CUIs | 17,099,484 PMIDs
+2026-05-12 18:01:07  INFO        PREDICATION: 100M rows | 265,672 subj CUIs | 18,550,247 PMIDs
+2026-05-12 18:01:54  INFO        PREDICATION: 110M rows | 312,713 subj CUIs | 20,244,312 PMIDs
+2026-05-12 18:02:37  INFO        PREDICATION: 119,484,316 rows | 4,223,800 target | 335,597 subj CUIs | 21,956,848 PMIDs
+2026-05-12 18:02:37  INFO        RISK_FACTOR_OF count: 0 (expected 0)
+2026-05-12 18:02:37  INFO        Elapsed: 9.1 min
+2026-05-12 18:02:39  INFO      ============================================================
+2026-05-12 18:02:39  INFO      ANALYSING: SemMedDB PREDICATION_AUX
+2026-05-12 18:03:13  INFO        AUX: 10M rows
+2026-05-12 18:03:47  INFO        AUX: 20M rows
+2026-05-12 18:04:22  INFO        AUX: 30M rows
+2026-05-12 18:04:56  INFO        AUX: 40M rows
+2026-05-12 18:05:31  INFO        AUX: 50M rows
+2026-05-12 18:06:05  INFO        AUX: 60M rows
+2026-05-12 18:06:39  INFO        AUX: 70M rows
+2026-05-12 18:07:14  INFO        AUX: 80M rows
+2026-05-12 18:07:48  INFO        AUX: 90M rows
+2026-05-12 18:08:22  INFO        AUX: 100M rows
+2026-05-12 18:08:56  INFO        AUX: 110M rows
+2026-05-12 18:09:31  INFO        AUX: 120M rows
+2026-05-12 18:10:05  INFO        AUX: 130M rows
+2026-05-12 18:10:07  INFO        AUX: 130,480,181 rows | ratio to PRED: 1.092
+2026-05-12 18:10:07  INFO        Elapsed: 7.5 min
+2026-05-12 18:10:07  INFO      ============================================================
+2026-05-12 18:10:07  INFO      ANALYSING: SemMedDB SENTENCE
+2026-05-12 18:10:38  INFO        SENTENCE: 10M rows
+2026-05-12 18:11:10  INFO        SENTENCE: 20M rows
+2026-05-12 18:11:43  INFO        SENTENCE: 30M rows
+2026-05-12 18:12:15  INFO        SENTENCE: 40M rows
+2026-05-12 18:12:47  INFO        SENTENCE: 50M rows
+2026-05-12 18:13:18  INFO        SENTENCE: 60M rows
+2026-05-12 18:13:50  INFO        SENTENCE: 70M rows
+2026-05-12 18:14:21  INFO        SENTENCE: 80M rows
+2026-05-12 18:14:55  INFO        SENTENCE: 90M rows
+2026-05-12 18:15:26  INFO        SENTENCE: 100M rows
+2026-05-12 18:15:59  INFO        SENTENCE: 110M rows
+2026-05-12 18:16:31  INFO        SENTENCE: 120M rows
+2026-05-12 18:17:04  INFO        SENTENCE: 130M rows
+2026-05-12 18:17:36  INFO        SENTENCE: 140M rows
+2026-05-12 18:18:09  INFO        SENTENCE: 150M rows
+2026-05-12 18:18:42  INFO        SENTENCE: 160M rows
+2026-05-12 18:19:18  INFO        SENTENCE: 170M rows
+2026-05-12 18:19:50  INFO        SENTENCE: 180M rows
+2026-05-12 18:20:22  INFO        SENTENCE: 190M rows
+2026-05-12 18:20:55  INFO        SENTENCE: 200M rows
+2026-05-12 18:21:27  INFO        SENTENCE: 210M rows
+2026-05-12 18:22:01  INFO        SENTENCE: 220M rows
+2026-05-12 18:22:34  INFO        SENTENCE: 230M rows
+2026-05-12 18:23:06  INFO        SENTENCE: 240M rows
+2026-05-12 18:23:39  INFO        SENTENCE: 250M rows
+2026-05-12 18:24:14  INFO        SENTENCE: 260M rows
+2026-05-12 18:24:32  INFO        SENTENCE: 263,160,520 rows | 263,160,520 unique sent IDs | 37,056,648 PMIDs
+2026-05-12 18:24:32  INFO        Elapsed: 14.4 min
+2026-05-12 18:25:06  INFO      ============================================================
+2026-05-12 18:25:06  INFO      ANALYSING: CTD chemicals
+2026-05-12 18:25:07  INFO        CTD chem: 108,937 rows | 9,594 mm+CVD | 2,210 unique chems | mapped=1,400 unmapped=810
+2026-05-12 18:25:07  INFO        Elapsed: 0.0 min
+2026-05-12 18:25:07  INFO      ============================================================
+2026-05-12 18:25:07  INFO      ANALYSING: CTD genes
+2026-05-12 18:25:07  INFO      ============================================================
+2026-05-12 18:25:07  INFO      RUNNING CROSS-CHECKS
+2026-05-12 18:25:07  INFO        Cross-checks complete. CTD-SemMedDB CUI overlap: 1,345
+2026-05-12 18:25:07  INFO        ======================================================================
+2026-05-12 18:25:07  INFO        S0 SUMMARY — GO / NO-GO CHECKLIST FOR S1
+2026-05-12 18:25:07  INFO        ======================================================================
+2026-05-12 18:25:07  INFO        
+2026-05-12 18:25:07  INFO        [MeSH]     C14 descriptors found          : 470  ✓ OK
+2026-05-12 18:25:07  INFO        [MRCONSO]  MSH D-ID → CUI map built       : 30,956  ✗ PROBLEM — INVESTIGATE
+2026-05-12 18:25:07  INFO        [MRCONSO]  NCBI gene → CUI map built      : 748,035  ✓ OK
+2026-05-12 18:25:07  INFO        [SEMMED]   CAUSES rows                    : 3,319,449  ✓ OK
+2026-05-12 18:25:07  INFO        [SEMMED]   PREDISPOSES rows               : 904,351  ✓ OK
+2026-05-12 18:25:07  INFO        [SEMMED]   RISK_FACTOR_OF rows            : 0  ✓ OK
+2026-05-12 18:25:07  INFO        [SEMMED]   Total target predicate rows    : 4,223,800
+2026-05-12 18:25:07  INFO        [SEMMED]   Unique subject CUIs            : 335,597
+2026-05-12 18:25:07  INFO        [CTD CHEM] CVD mm rows → unique chems     : 2,210  ✓ OK
+2026-05-12 18:25:07  INFO        [CTD CHEM] CUI-mapped                     : 1,400  (63.35%)
+2026-05-12 18:25:07  INFO        [CTD GENE] CVD mm rows → unique genes     : 0  ✗ PROBLEM — INVESTIGATE
+2026-05-12 18:25:07  INFO        [CTD GENE] CUI-mapped                     : 0  (N/A)
+2026-05-12 18:25:07  INFO        [MERGE]    SemMedDB ∩ CTD CUI overlap     : 1,345
+2026-05-12 18:25:07  INFO        [MERGE]    Total unique CUIs to process   : 335,652
+2026-05-12 18:25:07  INFO        
+2026-05-12 18:25:07  INFO        READY FOR S1: NO — investigate problems above
+2026-05-12 18:25:07  INFO      ======================================================================
+2026-05-12 18:25:07  INFO      S0 COMPLETE — total elapsed: 34.2 min
+2026-05-12 18:25:07  INFO      All reports: /home/satyartha.p/Manan/CVD_BERT_phase2/run_final_7/00_analysis
+2026-05-12 18:25:07  INFO      ======================================================================

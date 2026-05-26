@@ -1,0 +1,290 @@
+2026-05-12 19:20:21  INFO      ======================================================================
+2026-05-12 19:20:21  INFO      S3 — Candidate Filtering  [run_final_7]
+2026-05-12 19:20:21  INFO        PAR_CHD_THRESHOLD    : 0.2
+2026-05-12 19:20:21  INFO        Excluded STY types   : 21
+2026-05-12 19:20:21  INFO          Archaeon
+2026-05-12 19:20:21  INFO          Bacterium
+2026-05-12 19:20:21  INFO          Biomedical Occupation or Discipline
+2026-05-12 19:20:21  INFO          Bird
+2026-05-12 19:20:21  INFO          Body Substance
+2026-05-12 19:20:21  INFO          Diagnostic Procedure
+2026-05-12 19:20:21  INFO          Eukaryote
+2026-05-12 19:20:21  INFO          Finding
+2026-05-12 19:20:21  INFO          Functional Concept
+2026-05-12 19:20:21  INFO          Fungus
+2026-05-12 19:20:21  INFO          Laboratory or Test Result
+2026-05-12 19:20:21  INFO          Mammal
+2026-05-12 19:20:21  INFO          Manufactured Object
+2026-05-12 19:20:21  INFO          Medical Device
+2026-05-12 19:20:21  INFO          Plant
+2026-05-12 19:20:21  INFO          Reptile
+2026-05-12 19:20:21  INFO          Research Device
+2026-05-12 19:20:21  INFO          Spatial Concept
+2026-05-12 19:20:21  INFO          Temporal Concept
+2026-05-12 19:20:21  INFO          Therapeutic or Preventive Procedure
+2026-05-12 19:20:21  INFO          Virus
+2026-05-12 19:20:21  INFO      ======================================================================
+2026-05-12 19:20:21  INFO      Loading 16_final_candidates.csv...
+2026-05-12 19:20:21  INFO      ======================================================================
+2026-05-12 19:20:21  INFO      INPUT — 16_final_candidates.csv
+2026-05-12 19:20:21  INFO      ======================================================================
+2026-05-12 19:20:21  INFO        Total                    : 22,495
+2026-05-12 19:20:21  INFO      
+2026-05-12 19:20:21  INFO        ── Source breakdown ──────────────────────────────────────────
+2026-05-12 19:20:21  INFO        SEMMEDDB               :  19,410  (86.29% of total)
+2026-05-12 19:20:21  INFO        CTD                    :   1,912  (8.50% of total)
+2026-05-12 19:20:21  INFO        SEMMEDDB|CTD           :   1,173  (5.21% of total)
+2026-05-12 19:20:21  INFO      
+2026-05-12 19:20:21  INFO        Signal stats — all candidates:
+2026-05-12 19:20:21  INFO          SEMMEDDB (n=19,410):
+2026-05-12 19:20:21  INFO            semmeddb_pmids                   median=2.0  p75=5.0  max=5867
+2026-05-12 19:20:21  INFO            semmeddb_n_diseases              median=2.0  p75=4.0  max=244
+2026-05-12 19:20:21  INFO          CTD (n=1,912):
+2026-05-12 19:20:21  INFO            ctd_pmids                        median=1.0  p75=2.0  max=150
+2026-05-12 19:20:21  INFO            ctd_n_diseases                   median=1.0  p75=2.0  max=43
+2026-05-12 19:20:21  INFO          SEMMEDDB|CTD (n=1,173):
+2026-05-12 19:20:21  INFO            semmeddb_pmids                   median=5.0  p75=16.0  max=2031
+2026-05-12 19:20:21  INFO            semmeddb_n_diseases              median=4.0  p75=8.0  max=86
+2026-05-12 19:20:21  INFO            ctd_pmids                        median=3.0  p75=9.0  max=894
+2026-05-12 19:20:21  INFO            ctd_n_diseases                   median=3.0  p75=7.0  max=125
+2026-05-12 19:20:21  INFO      
+2026-05-12 19:20:21  INFO        ── STY coverage ──────────────────────────────────────────────
+2026-05-12 19:20:21  INFO        Has semantic type        :  21,814  (96.97% of total)
+2026-05-12 19:20:21  INFO        Null semantic type       :     681  (3.03% of total)
+2026-05-12 19:20:21  INFO        Note: null STY = pipeline gap from S1b CTD normalisation,
+2026-05-12 19:20:21  INFO              not a UMLS gap. Every UMLS CUI has a MRSTY entry.
+2026-05-12 19:20:21  INFO          SEMMEDDB               null STY: 681 / 19,410  (3.51%)
+2026-05-12 19:20:21  INFO      
+2026-05-12 19:20:21  INFO        ── MRREL coverage ────────────────────────────────────────────
+2026-05-12 19:20:21  INFO        Has MRREL data           :  18,636  (82.85% of total)
+2026-05-12 19:20:21  INFO        No MRREL data            :   3,859  (17.15% of total)
+2026-05-12 19:20:21  INFO          SEMMEDDB               has MRREL: 16,145/19,410  (83.18%)
+2026-05-12 19:20:21  INFO          CTD                    has MRREL:  1,388/ 1,912  (72.59%)
+2026-05-12 19:20:21  INFO          SEMMEDDB|CTD           has MRREL:  1,103/ 1,173  (94.03%)
+2026-05-12 19:20:21  INFO      
+2026-05-12 19:20:21  INFO      ======================================================================
+2026-05-12 19:20:21  INFO      FILTER 1 — CVD ANCHOR REMOVAL
+2026-05-12 19:20:21  INFO      ======================================================================
+2026-05-12 19:20:21  INFO        Rule: remove if CUI ∈ CVD anchor set (873 UMLS CUIs)
+2026-05-12 19:20:21  INFO        Rationale: CVD anchor entities ARE cardiovascular diseases.
+2026-05-12 19:20:21  INFO        They are the OBJECTS of causal relationships, not subjects.
+2026-05-12 19:20:21  INFO        Cannot be risk factors by definition. Hard gate, no failure mode.
+2026-05-12 19:20:21  INFO        CVD anchor CUIs loaded   : 873
+2026-05-12 19:20:21  INFO      
+2026-05-12 19:20:21  INFO        Removed — CVD anchor CUIs:
+2026-05-12 19:20:21  INFO          Total removed            :     526  (2.34% of input)
+2026-05-12 19:20:21  INFO          SEMMEDDB               :     526  (2.71% of SEMMEDDB)  (2.34% of total)
+2026-05-12 19:20:21  INFO          CTD                    :       0  (0.00% of CTD)  (0.00% of total)
+2026-05-12 19:20:21  INFO          SEMMEDDB|CTD           :       0  (0.00% of SEMMEDDB|CTD)  (0.00% of total)
+2026-05-12 19:20:21  INFO      
+2026-05-12 19:20:21  INFO        After CVD anchor removal:
+2026-05-12 19:20:21  INFO          Total                    :  21,969  (97.66% of input)
+2026-05-12 19:20:21  INFO          SEMMEDDB               :  18,884  (85.96% of kept)  (83.95% of total)
+2026-05-12 19:20:21  INFO          CTD                    :   1,912  (8.70% of kept)  (8.50% of total)
+2026-05-12 19:20:21  INFO          SEMMEDDB|CTD           :   1,173  (5.34% of kept)  (5.21% of total)
+2026-05-12 19:20:21  INFO      
+2026-05-12 19:20:21  INFO        Top 15 removed (by semmeddb_pmids):
+2026-05-12 19:20:21  INFO          Hypertensive disease                      src=SEMMEDDB  semmed_pmids=5,867  sty=Disease or Syndrome
+2026-05-12 19:20:21  INFO          Atrial Fibrillation                       src=SEMMEDDB  semmed_pmids=2,223  sty=Disease or Syndrome
+2026-05-12 19:20:21  INFO          Myocardial Infarction                     src=SEMMEDDB  semmed_pmids=1,910  sty=Disease or Syndrome
+2026-05-12 19:20:21  INFO          Atherosclerosis                           src=SEMMEDDB  semmed_pmids=1,738  sty=Disease or Syndrome
+2026-05-12 19:20:21  INFO          Coronary Arteriosclerosis                 src=SEMMEDDB  semmed_pmids=1,434  sty=Disease or Syndrome
+2026-05-12 19:20:21  INFO          Cerebrovascular accident                  src=SEMMEDDB  semmed_pmids=1,160  sty=Disease or Syndrome
+2026-05-12 19:20:21  INFO          Thrombosis                                src=SEMMEDDB  semmed_pmids=  942  sty=Pathologic Function
+2026-05-12 19:20:21  INFO          Heart failure                             src=SEMMEDDB  semmed_pmids=  926  sty=Disease or Syndrome
+2026-05-12 19:20:21  INFO          Thrombus                                  src=SEMMEDDB  semmed_pmids=  902  sty=Pathologic Function
+2026-05-12 19:20:21  INFO          Heart Diseases                            src=SEMMEDDB  semmed_pmids=  847  sty=Disease or Syndrome
+2026-05-12 19:20:21  INFO          Myocardial Ischemia                       src=SEMMEDDB  semmed_pmids=  824  sty=Disease or Syndrome
+2026-05-12 19:20:21  INFO          Cardiomyopathies                          src=SEMMEDDB  semmed_pmids=  715  sty=Disease or Syndrome
+2026-05-12 19:20:21  INFO          Cardiovascular Diseases                   src=SEMMEDDB  semmed_pmids=  653  sty=Disease or Syndrome
+2026-05-12 19:20:21  INFO          Cardiomyopathy, Dilated                   src=SEMMEDDB  semmed_pmids=  637  sty=Disease or Syndrome
+2026-05-12 19:20:21  INFO          Ventricular Fibrillation                  src=SEMMEDDB  semmed_pmids=  636  sty=Disease or Syndrome
+2026-05-12 19:20:22  INFO        Saved: intermediary/17_after_cvd_filter.csv  (21,969 rows)
+2026-05-12 19:20:22  INFO        Saved: lexicon/removed_cvd_anchor.csv  (526 rows)
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO      ======================================================================
+2026-05-12 19:20:22  INFO      FILTER 2 — SEMANTIC TYPE FILTER
+2026-05-12 19:20:22  INFO      ======================================================================
+2026-05-12 19:20:22  INFO        Rule: remove if semantic_type ∈ excluded set
+2026-05-12 19:20:22  INFO        Pass: null semantic_type (pipeline gap — not a UMLS gap)
+2026-05-12 19:20:22  INFO        Excluded types (21):
+2026-05-12 19:20:22  INFO          Archaeon                                      n=25
+2026-05-12 19:20:22  INFO          Bacterium                                     n=681
+2026-05-12 19:20:22  INFO          Biomedical Occupation or Discipline           n=5
+2026-05-12 19:20:22  INFO          Bird                                          n=18
+2026-05-12 19:20:22  INFO          Body Substance                                n=63
+2026-05-12 19:20:22  INFO          Diagnostic Procedure                          n=276
+2026-05-12 19:20:22  INFO          Eukaryote                                     n=292
+2026-05-12 19:20:22  INFO          Finding                                       n=1,750
+2026-05-12 19:20:22  INFO          Functional Concept                            n=9
+2026-05-12 19:20:22  INFO          Fungus                                        n=150
+2026-05-12 19:20:22  INFO          Laboratory or Test Result                     n=108
+2026-05-12 19:20:22  INFO          Mammal                                        n=48
+2026-05-12 19:20:22  INFO          Manufactured Object                           n=22
+2026-05-12 19:20:22  INFO          Medical Device                                n=367
+2026-05-12 19:20:22  INFO          Plant                                         n=238
+2026-05-12 19:20:22  INFO          Reptile                                       n=13
+2026-05-12 19:20:22  INFO          Research Device                               n=5
+2026-05-12 19:20:22  INFO          Spatial Concept                               n=7
+2026-05-12 19:20:22  INFO          Temporal Concept                              n=3
+2026-05-12 19:20:22  INFO          Therapeutic or Preventive Procedure           n=1,363
+2026-05-12 19:20:22  INFO          Virus                                         n=119
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO        Removed — semantic type filter:
+2026-05-12 19:20:22  INFO          Total removed            :   5,562  (25.32% of input)
+2026-05-12 19:20:22  INFO          SEMMEDDB               :   4,661  (24.68% of SEMMEDDB)  (21.22% of total)
+2026-05-12 19:20:22  INFO          CTD                    :     856  (44.77% of CTD)  (3.90% of total)
+2026-05-12 19:20:22  INFO          SEMMEDDB|CTD           :      45  (3.84% of SEMMEDDB|CTD)  (0.20% of total)
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO        Removed by STY group:
+2026-05-12 19:20:22  INFO          Organisms              : 1,584  (28.48% of removed)  (7.04% of total)
+2026-05-12 19:20:22  INFO            SEMMEDDB               : 726
+2026-05-12 19:20:22  INFO            CTD                    : 818
+2026-05-12 19:20:22  INFO            SEMMEDDB|CTD           : 40
+2026-05-12 19:20:22  INFO          Devices                :   372  (6.69% of removed)  (1.65% of total)
+2026-05-12 19:20:22  INFO            SEMMEDDB               : 372
+2026-05-12 19:20:22  INFO          Abstract concepts      :    19  (0.34% of removed)  (0.08% of total)
+2026-05-12 19:20:22  INFO            SEMMEDDB               : 19
+2026-05-12 19:20:22  INFO          Disciplines            :     5  (0.09% of removed)  (0.02% of total)
+2026-05-12 19:20:22  INFO            SEMMEDDB               : 5
+2026-05-12 19:20:22  INFO          Physical objects       :    22  (0.40% of removed)  (0.10% of total)
+2026-05-12 19:20:22  INFO            SEMMEDDB               : 21
+2026-05-12 19:20:22  INFO            CTD                    : 1
+2026-05-12 19:20:22  INFO          Finding                : 1,750  (31.46% of removed)  (7.78% of total)
+2026-05-12 19:20:22  INFO            SEMMEDDB               : 1,749
+2026-05-12 19:20:22  INFO            SEMMEDDB|CTD           : 1
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO        After STY filter:
+2026-05-12 19:20:22  INFO          Total                    :  16,407  (72.94% of input)
+2026-05-12 19:20:22  INFO          SEMMEDDB               :  14,223  (86.69% of kept)  (63.23% of total)
+2026-05-12 19:20:22  INFO          CTD                    :   1,056  (6.44% of kept)  (4.69% of total)
+2026-05-12 19:20:22  INFO          SEMMEDDB|CTD           :   1,128  (6.88% of kept)  (5.01% of total)
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO        Null STY entities retained: 681  (4.15% of kept)
+2026-05-12 19:20:22  INFO        Saved: intermediary/18_after_sty_filter.csv  (16,407 rows)
+2026-05-12 19:20:22  INFO        Saved: lexicon/removed_by_sty.csv  (5,562 rows)
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO      ======================================================================
+2026-05-12 19:20:22  INFO      FILTER 3 — PAR:CHD RATIO FILTER
+2026-05-12 19:20:22  INFO      ======================================================================
+2026-05-12 19:20:22  INFO        Formula  : par_chd_ratio = umls_par_count / (umls_par_count + umls_chd_count)  [0=root, 1=leaf]
+2026-05-12 19:20:22  INFO        Threshold: 0.2
+2026-05-12 19:20:22  INFO        Rule     : REMOVE if 0 < ratio < 0.2
+2026-05-12 19:20:22  INFO                 : KEEP   if ratio >= 0.2
+2026-05-12 19:20:22  INFO                 : KEEP   if par==0 AND chd==0 (no MRREL data)
+2026-05-12 19:20:22  INFO        Failure mode: entities with no MRREL data cannot be evaluated.
+2026-05-12 19:20:22  INFO          Retained to maximise recall — excluding them would bias against
+2026-05-12 19:20:22  INFO          newer/less-studied RFs underrepresented in UMLS hierarchy.
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO        MRREL coverage (post-filter-1 and -2):
+2026-05-12 19:20:22  INFO          Has MRREL data           :  13,040  (79.48% of current pool)
+2026-05-12 19:20:22  INFO          No MRREL data (retained) :   3,367  (20.52% of current pool)
+2026-05-12 19:20:22  INFO          SEMMEDDB               has=11,432/14,223  no_mrrel=2,791/14,223
+2026-05-12 19:20:22  INFO          CTD                    has=550/1,056  no_mrrel=506/1,056
+2026-05-12 19:20:22  INFO          SEMMEDDB|CTD           has=1,058/1,128  no_mrrel=70/1,128
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO        Par:chd ratio distribution (entities WITH MRREL, n=13,040):
+2026-05-12 19:20:22  INFO          p05: 0.1034
+2026-05-12 19:20:22  INFO          p10: 0.1778
+2026-05-12 19:20:22  INFO          p25: 0.3830
+2026-05-12 19:20:22  INFO          p50: 0.6190
+2026-05-12 19:20:22  INFO          p75: 1.0000
+2026-05-12 19:20:22  INFO          p90: 1.0000
+2026-05-12 19:20:22  INFO          p95: 1.0000
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO        Ratio for known noise entities (expected: below 0.2):
+2026-05-12 19:20:22  INFO          Disease                                  ratio=0.0212  par=11  chd=509  → REMOVED
+2026-05-12 19:20:22  INFO          Pharmaceutical Preparations              ratio=0.0203  par=25  chd=1204  → REMOVED
+2026-05-12 19:20:22  INFO          Mutation                                 ratio=0.1311  par=8  chd=53  → REMOVED
+2026-05-12 19:20:22  INFO          Inflammation                             ratio=0.1375  par=22  chd=138  → REMOVED
+2026-05-12 19:20:22  INFO          Syndrome                                 ratio=0.0104  par=7  chd=663  → REMOVED
+2026-05-12 19:20:22  INFO          Complication                             ratio=0.0168  par=9  chd=528  → REMOVED
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO        Ratio for genuine RF entities (expected: above 0.2):
+2026-05-12 19:20:22  INFO          Smoking                                  ratio=0.5000  par=8  chd=8  ✓ KEPT
+2026-05-12 19:20:22  INFO          Obesity                                  ratio=0.2789  par=41  chd=106  ✓ KEPT
+2026-05-12 19:20:22  INFO          Hypercholesterolemia                     ratio=0.4468  par=21  chd=26  ✓ KEPT
+2026-05-12 19:20:22  INFO          C-reactive protein                       ratio=0.6316  par=12  chd=7  ✓ KEPT
+2026-05-12 19:20:22  INFO          Hyperhomocysteinemia                     ratio=0.8182  par=9  chd=2  ✓ KEPT
+2026-05-12 19:20:22  INFO          Sleep Apnea, Obstructive                 ratio=0.7647  par=26  chd=8  ✓ KEPT
+2026-05-12 19:20:22  INFO          Diabetes Mellitus                        ratio=0.1520  par=45  chd=251  ✗ BORDERLINE
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO        Removed — par:chd ratio < 0.2:
+2026-05-12 19:20:22  INFO          Total removed            :   1,541  (9.39% of input)
+2026-05-12 19:20:22  INFO          SEMMEDDB               :   1,417  (9.96% of SEMMEDDB)  (8.64% of total)
+2026-05-12 19:20:22  INFO          CTD                    :      22  (2.08% of CTD)  (0.13% of total)
+2026-05-12 19:20:22  INFO          SEMMEDDB|CTD           :     102  (9.04% of SEMMEDDB|CTD)  (0.62% of total)
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO        Removed by tier (pre-tier, using composite_score if available):
+2026-05-12 19:20:22  INFO          SEMMEDDB               : 1,417  of 14,223  (9.96%)
+2026-05-12 19:20:22  INFO          CTD                    :    22  of  1,056  (2.08%)
+2026-05-12 19:20:22  INFO          SEMMEDDB|CTD           :   102  of  1,128  (9.04%)
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO        Top 20 removed (by semmeddb_pmids):
+2026-05-12 19:20:22  INFO          Disease                                   ratio=0.021  par=  11  chd=  509  src=SEMMEDDB  pmids= 3355
+2026-05-12 19:20:22  INFO          Mutation                                  ratio=0.131  par=   8  chd=   53  src=SEMMEDDB  pmids= 2395
+2026-05-12 19:20:22  INFO          Pharmaceutical Preparations               ratio=0.020  par=  25  chd= 1204  src=SEMMEDDB  pmids= 1730
+2026-05-12 19:20:22  INFO          Inflammation                              ratio=0.137  par=  22  chd=  138  src=SEMMEDDB  pmids= 1711
+2026-05-12 19:20:22  INFO          Age                                       ratio=0.119  par=  13  chd=   96  src=SEMMEDDB  pmids= 1460
+2026-05-12 19:20:22  INFO          Diabetes Mellitus                         ratio=0.152  par=  45  chd=  251  src=SEMMEDDB  pmids= 1414
+2026-05-12 19:20:22  INFO          Diet                                      ratio=0.068  par=  15  chd=  205  src=SEMMEDDB  pmids= 1374
+2026-05-12 19:20:22  INFO          Ischemia                                  ratio=0.200  par=  12  chd=   48  src=SEMMEDDB  pmids= 1358
+2026-05-12 19:20:22  INFO          Lipoproteins                              ratio=0.158  par=  16  chd=   85  src=SEMMEDDB  pmids= 1050
+2026-05-12 19:20:22  INFO          Genes                                     ratio=0.043  par=  12  chd=  269  src=SEMMEDDB  pmids=  960
+2026-05-12 19:20:22  INFO          Wounds and Injuries                       ratio=0.050  par=   6  chd=  115  src=SEMMEDDB  pmids=  790
+2026-05-12 19:20:22  INFO          Complication                              ratio=0.017  par=   9  chd=  528  src=SEMMEDDB  pmids=  721
+2026-05-12 19:20:22  INFO          Process                                   ratio=0.125  par=   2  chd=   14  src=SEMMEDDB  pmids=  719
+2026-05-12 19:20:22  INFO          Syndrome                                  ratio=0.010  par=   7  chd=  663  src=SEMMEDDB  pmids=  701
+2026-05-12 19:20:22  INFO          Acute myocardial infarction               ratio=0.153  par=  25  chd=  138  src=SEMMEDDB  pmids=  652
+2026-05-12 19:20:22  INFO          Lipids                                    ratio=0.129  par=  16  chd=  108  src=SEMMEDDB|CTD  pmids=  571
+2026-05-12 19:20:22  INFO          MicroRNAs                                 ratio=0.139  par=   5  chd=   31  src=SEMMEDDB  pmids=  530
+2026-05-12 19:20:22  INFO          Hemorrhage                                ratio=0.112  par=  50  chd=  397  src=SEMMEDDB  pmids=  483
+2026-05-12 19:20:22  INFO          Symptoms                                  ratio=0.068  par=  17  chd=  232  src=SEMMEDDB  pmids=  474
+2026-05-12 19:20:22  INFO          Catecholamines                            ratio=0.179  par=  22  chd=  101  src=SEMMEDDB|CTD  pmids=  460
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO        After ratio filter — FINAL FILTERED POOL:
+2026-05-12 19:20:22  INFO          Total                    :  14,866  (66.09% of input)
+2026-05-12 19:20:22  INFO          SEMMEDDB               :  12,806  (86.14% of kept)  (56.93% of total)
+2026-05-12 19:20:22  INFO          CTD                    :   1,034  (6.96% of kept)  (4.60% of total)
+2026-05-12 19:20:22  INFO          SEMMEDDB|CTD           :   1,026  (6.90% of kept)  (4.56% of total)
+2026-05-12 19:20:22  INFO        Signal stats — filtered candidates:
+2026-05-12 19:20:22  INFO          SEMMEDDB (n=12,806):
+2026-05-12 19:20:22  INFO            semmeddb_pmids                   median=2.0  p75=4.0  max=3273
+2026-05-12 19:20:22  INFO            semmeddb_n_diseases              median=2.0  p75=3.0  max=154
+2026-05-12 19:20:22  INFO          CTD (n=1,034):
+2026-05-12 19:20:22  INFO            ctd_pmids                        median=1.0  p75=2.0  max=150
+2026-05-12 19:20:22  INFO            ctd_n_diseases                   median=1.0  p75=2.0  max=43
+2026-05-12 19:20:22  INFO          SEMMEDDB|CTD (n=1,026):
+2026-05-12 19:20:22  INFO            semmeddb_pmids                   median=5.0  p75=15.0  max=2031
+2026-05-12 19:20:22  INFO            semmeddb_n_diseases              median=3.0  p75=8.0  max=86
+2026-05-12 19:20:22  INFO            ctd_pmids                        median=3.0  p75=11.0  max=894
+2026-05-12 19:20:22  INFO            ctd_n_diseases                   median=3.0  p75=7.0  max=125
+2026-05-12 19:20:22  INFO        Saved: intermediary/19_filtered_candidates.csv  (14,866 rows)
+2026-05-12 19:20:22  INFO        Saved: lexicon/removed_by_ratio.csv  (1,541 rows)
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO      ======================================================================
+2026-05-12 19:20:22  INFO      FILTER SUMMARY
+2026-05-12 19:20:22  INFO      ======================================================================
+2026-05-12 19:20:22  INFO        Input                    :  22,495
+2026-05-12 19:20:22  INFO        Removed — CVD anchor     :     526  (2.34%)
+2026-05-12 19:20:22  INFO        Removed — STY filter     :   5,562  (24.73%)
+2026-05-12 19:20:22  INFO        Removed — ratio filter   :   1,541  (6.85%)
+2026-05-12 19:20:22  INFO        Total removed            :   7,629  (33.91%)
+2026-05-12 19:20:22  INFO        Final filtered pool      :  14,866  (66.09%)
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO        Final pool by source:
+2026-05-12 19:20:22  INFO          SEMMEDDB               :  12,806  (86.14% of kept)  (56.93% of total)
+2026-05-12 19:20:22  INFO          CTD                    :   1,034  (6.96% of kept)  (4.60% of total)
+2026-05-12 19:20:22  INFO          SEMMEDDB|CTD           :   1,026  (6.90% of kept)  (4.56% of total)
+2026-05-12 19:20:22  INFO        Saved: 00_analysis/S3_filter_stats.txt
+2026-05-12 19:20:22  INFO      
+2026-05-12 19:20:22  INFO      ======================================================================
+2026-05-12 19:20:22  INFO      S3 COMPLETE
+2026-05-12 19:20:22  INFO        Input                    : 22,495
+2026-05-12 19:20:22  INFO        Removed — CVD anchor     : 526
+2026-05-12 19:20:22  INFO        Removed — STY            : 5,562
+2026-05-12 19:20:22  INFO        Removed — ratio          : 1,541
+2026-05-12 19:20:22  INFO        Final filtered pool      : 14,866
+2026-05-12 19:20:22  INFO        Next step                : S2_visualise_signal_space.py
+2026-05-12 19:20:22  INFO        Elapsed                  : 0.0 min
+2026-05-12 19:20:22  INFO      ======================================================================

@@ -1,0 +1,125 @@
+2026-05-12 19:23:42  INFO      ======================================================================
+2026-05-12 19:23:42  INFO      S4 — Tier Assignment  [run_final_7]
+2026-05-12 19:23:42  INFO        TOP_PCT        : 75  (T2 = top 25%)
+2026-05-12 19:23:42  INFO        SEMMEDDB sigs  : ['semmeddb_pmids', 'semmeddb_n_diseases']
+2026-05-12 19:23:42  INFO        CTD sigs       : ['ctd_pmids', 'ctd_n_diseases']
+2026-05-12 19:23:42  INFO        Input          : /home/satyartha.p/Manan/CVD_BERT_phase2/run_final_7/intermediary/19_filtered_candidates.csv
+2026-05-12 19:23:42  INFO      ======================================================================
+2026-05-12 19:23:42  INFO      Loading 19_filtered_candidates.csv...
+2026-05-12 19:23:42  INFO      ======================================================================
+2026-05-12 19:23:42  INFO      INPUT — 19_filtered_candidates.csv (clean pool from S3)
+2026-05-12 19:23:42  INFO      ======================================================================
+2026-05-12 19:23:42  INFO        Total                    : 14,866
+2026-05-12 19:23:42  INFO        SEMMEDDB               :  12,806  (86.14% of total)
+2026-05-12 19:23:42  INFO        CTD                    :   1,034  (6.96% of total)
+2026-05-12 19:23:42  INFO        SEMMEDDB|CTD           :   1,026  (6.90% of total)
+2026-05-12 19:23:42  INFO        Signal stats — filtered candidates (n=14,866):
+2026-05-12 19:23:42  INFO          SEMMEDDB (n=12,806):
+2026-05-12 19:23:42  INFO            semmeddb_pmids                   median=2.0  p75=4.0  max=3273
+2026-05-12 19:23:42  INFO            semmeddb_n_diseases              median=2.0  p75=3.0  max=154
+2026-05-12 19:23:42  INFO          CTD (n=1,034):
+2026-05-12 19:23:42  INFO            ctd_pmids                        median=1.0  p75=2.0  max=150
+2026-05-12 19:23:42  INFO            ctd_n_diseases                   median=1.0  p75=2.0  max=43
+2026-05-12 19:23:42  INFO          SEMMEDDB|CTD (n=1,026):
+2026-05-12 19:23:42  INFO            semmeddb_pmids                   median=5.0  p75=15.0  max=2031
+2026-05-12 19:23:42  INFO            semmeddb_n_diseases              median=3.0  p75=8.0  max=86
+2026-05-12 19:23:42  INFO            ctd_pmids                        median=3.0  p75=11.0  max=894
+2026-05-12 19:23:42  INFO            ctd_n_diseases                   median=3.0  p75=7.0  max=125
+2026-05-12 19:23:42  INFO      
+2026-05-12 19:23:42  INFO      ======================================================================
+2026-05-12 19:23:42  INFO      TIER 1 — MULTI-SOURCE CONFIRMED
+2026-05-12 19:23:42  INFO      ======================================================================
+2026-05-12 19:23:42  INFO        Definition: source == SEMMEDDB|CTD
+2026-05-12 19:23:42  INFO        Rationale : independently identified by NLP extraction (SemMedDB)
+2026-05-12 19:23:42  INFO                    AND human curation (CTD). No scoring needed.
+2026-05-12 19:23:42  INFO        T1 count                 :   1,026  (6.90% of total)
+2026-05-12 19:23:42  INFO        Signal stats — T1 (n=1,026):
+2026-05-12 19:23:42  INFO          SEMMEDDB|CTD (n=1,026):
+2026-05-12 19:23:42  INFO            semmeddb_pmids                   median=5.0  p75=15.0  max=2031
+2026-05-12 19:23:42  INFO            semmeddb_n_diseases              median=3.0  p75=8.0  max=86
+2026-05-12 19:23:42  INFO            ctd_pmids                        median=3.0  p75=11.0  max=894
+2026-05-12 19:23:42  INFO            ctd_n_diseases                   median=3.0  p75=7.0  max=125
+2026-05-12 19:23:42  INFO      
+2026-05-12 19:23:42  INFO      ======================================================================
+2026-05-12 19:23:42  INFO      SEMMEDDB STRATUM SCORING
+2026-05-12 19:23:42  INFO      ======================================================================
+2026-05-12 19:23:42  INFO        Signals: ['semmeddb_pmids', 'semmeddb_n_diseases']
+2026-05-12 19:23:42  INFO        Method : percentile rank each signal within pool,
+2026-05-12 19:23:42  INFO                 then geometric mean → composite score
+2026-05-12 19:23:42  INFO        Gate   : composite score >= p75 → T2, else T3
+2026-05-12 19:23:44  INFO        Pool size                :  12,806  (86.14% of total)
+2026-05-12 19:23:44  INFO        p75 threshold          : 0.7303
+2026-05-12 19:23:44  INFO        T2 (score >= p75)      :   3,251  (25.39% of SemMedDB pool)  (21.87% of total)
+2026-05-12 19:23:44  INFO        T3 (score <  p75)      :   9,555  (74.61% of SemMedDB pool)  (64.27% of total)
+2026-05-12 19:23:44  INFO        Score distribution:
+2026-05-12 19:23:44  INFO          p10: 0.2453
+2026-05-12 19:23:44  INFO          p25: 0.2453
+2026-05-12 19:23:44  INFO          p50: 0.3765
+2026-05-12 19:23:44  INFO          p75: 0.7303
+2026-05-12 19:23:44  INFO          p90: 0.8957
+2026-05-12 19:23:44  INFO          p95: 0.9480
+2026-05-12 19:23:44  INFO        Signal stats — SemMedDB T2 (n=3,251):
+2026-05-12 19:23:44  INFO          SEMMEDDB (n=3,251):
+2026-05-12 19:23:44  INFO            semmeddb_pmids                   median=10.0  p75=21.0  max=3273
+2026-05-12 19:23:44  INFO            semmeddb_n_diseases              median=6.0  p75=11.0  max=154
+2026-05-12 19:23:44  INFO        Signal stats — SemMedDB T3 (n=9,555):
+2026-05-12 19:23:44  INFO          SEMMEDDB (n=9,555):
+2026-05-12 19:23:44  INFO            semmeddb_pmids                   median=1.0  p75=2.0  max=48
+2026-05-12 19:23:44  INFO            semmeddb_n_diseases              median=1.0  p75=2.0  max=5
+2026-05-12 19:23:44  INFO      
+2026-05-12 19:23:44  INFO      ======================================================================
+2026-05-12 19:23:44  INFO      CTD STRATUM SCORING
+2026-05-12 19:23:44  INFO      ======================================================================
+2026-05-12 19:23:44  INFO        Signals: ['ctd_pmids', 'ctd_n_diseases']
+2026-05-12 19:23:45  INFO        Pool size                :   1,034  (6.96% of total)
+2026-05-12 19:23:45  INFO        p75 threshold          : 0.7075
+2026-05-12 19:23:45  INFO        T2 (score >= p75)      :     307  (29.69% of CTD pool)  (2.07% of total)
+2026-05-12 19:23:45  INFO        T3 (score <  p75)      :     727  (70.31% of CTD pool)  (4.89% of total)
+2026-05-12 19:23:45  INFO        Score distribution:
+2026-05-12 19:23:45  INFO          p10: 0.3134
+2026-05-12 19:23:45  INFO          p25: 0.3134
+2026-05-12 19:23:45  INFO          p50: 0.3134
+2026-05-12 19:23:45  INFO          p75: 0.7075
+2026-05-12 19:23:45  INFO          p90: 0.8948
+2026-05-12 19:23:45  INFO          p95: 0.9466
+2026-05-12 19:23:45  INFO        Signal stats — CTD T2 (n=307):
+2026-05-12 19:23:45  INFO          CTD (n=307):
+2026-05-12 19:23:45  INFO            ctd_pmids                        median=3.0  p75=7.0  max=150
+2026-05-12 19:23:45  INFO            ctd_n_diseases                   median=3.0  p75=6.0  max=43
+2026-05-12 19:23:45  INFO        Signal stats — CTD T3 (n=727):
+2026-05-12 19:23:45  INFO          CTD (n=727):
+2026-05-12 19:23:45  INFO            ctd_pmids                        median=1.0  p75=1.0  max=9
+2026-05-12 19:23:45  INFO            ctd_n_diseases                   median=1.0  p75=1.0  max=7
+2026-05-12 19:23:45  INFO      
+2026-05-12 19:23:45  INFO      ======================================================================
+2026-05-12 19:23:45  INFO      TIER ASSIGNMENT RESULTS
+2026-05-12 19:23:45  INFO      ======================================================================
+2026-05-12 19:23:45  INFO        T1 (multi-source)        :   1,026  (6.90% of total)
+2026-05-12 19:23:45  INFO        T2 (top 25% per stratum)  :   3,558  (23.93% of total)
+2026-05-12 19:23:45  INFO          T2 from SemMedDB       :   3,251  (21.87% of total)
+2026-05-12 19:23:45  INFO          T2 from CTD            :     307  (2.07% of total)
+2026-05-12 19:23:45  INFO        T3 (bottom 75% per stratum) :  10,282  (69.16% of total)
+2026-05-12 19:23:45  INFO          T3 from SemMedDB       :   9,555  (64.27% of total)
+2026-05-12 19:23:45  INFO          T3 from CTD            :     727  (4.89% of total)
+2026-05-12 19:23:45  INFO      
+2026-05-12 19:23:45  INFO        SemMedDB threshold (p75) : 0.7303
+2026-05-12 19:23:45  INFO        CTD threshold (p75)      : 0.7075
+2026-05-12 19:23:45  INFO      
+2026-05-12 19:23:45  INFO      ======================================================================
+2026-05-12 19:23:45  INFO      SAVING FILES
+2026-05-12 19:23:45  INFO      ======================================================================
+2026-05-12 19:23:45  INFO        Saved: lexicon/cvd_rf_lexicon_v6.csv  (14,866 rows)
+2026-05-12 19:23:45  INFO        Saved: lexicon/T1_entities.csv  (1,026 rows)
+2026-05-12 19:23:45  INFO        Saved: lexicon/T2_entities.csv  (3,558 rows)
+2026-05-12 19:23:45  INFO        Saved: lexicon/T3_entities.csv  (10,282 rows)
+2026-05-12 19:23:59  INFO        Saved: lexicon/cvd_rf_lexicon_v6.xlsx  (tabs: all / T1 / T2 / T3)
+2026-05-12 19:23:59  INFO        Saved: 00_analysis/S4_tier_stats.txt
+2026-05-12 19:23:59  INFO      
+2026-05-12 19:23:59  INFO      ======================================================================
+2026-05-12 19:23:59  INFO      S4 COMPLETE
+2026-05-12 19:23:59  INFO        T1 : 1,026
+2026-05-12 19:23:59  INFO        T2 : 3,558
+2026-05-12 19:23:59  INFO        T3 : 10,282
+2026-05-12 19:23:59  INFO        Next step : S2_visualise_signal_space.py
+2026-05-12 19:23:59  INFO        Elapsed   : 0.3 min
+2026-05-12 19:23:59  INFO      ======================================================================

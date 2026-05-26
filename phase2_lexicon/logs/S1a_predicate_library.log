@@ -1,0 +1,80 @@
+2026-05-12 18:46:14  INFO      =================================================================
+2026-05-12 18:46:14  INFO      S1a — Predicate Expression Library  [run_final_7]
+2026-05-12 18:46:14  INFO        Output           : /home/satyartha.p/Manan/CVD_BERT_phase2/run_final_7
+2026-05-12 18:46:14  INFO        Sentence parse   : fields[5:-3] rejoin (variable field count)
+2026-05-12 18:46:14  INFO        Offset method    : int(col9) - sent_start, int(col10) - sent_start
+2026-05-12 18:46:14  INFO        Trusted roles    : ['ADJ', 'COMPLEX', 'VERB']
+2026-05-12 18:46:14  INFO        Dropped roles    : NOM PREP INFER SPEC MOD/HEAD
+2026-05-12 18:46:14  INFO        Target predicates: ['CAUSES', 'PREDISPOSES', 'RISK_FACTOR_OF']
+2026-05-12 18:46:14  INFO        Clean filter     : applied as separate output
+2026-05-12 18:46:14  INFO      =================================================================
+2026-05-12 18:46:14  INFO      Step 1: Scanning PREDICATION ...
+2026-05-12 18:51:09  INFO        Rows scanned          : 119,484,316
+2026-05-12 18:51:09  INFO        Target predication IDs: 4,223,800
+2026-05-12 18:51:10  INFO        Unique sentence IDs   : 3,584,784
+2026-05-12 18:51:10  INFO      Step 2: Building sentence map ...
+2026-05-12 18:51:10  INFO        Parse: fields[5:-3] rejoined — verified correct for 9-30 field lines
+2026-05-12 18:58:30  INFO        200,000,000 lines  2,959,290 found
+2026-05-12 18:59:37  INFO        230,000,000 lines  3,469,823 found
+2026-05-12 19:00:51  INFO        Lines read      : 263,160,520
+2026-05-12 19:00:51  INFO        Sentences found : 3,584,783
+2026-05-12 19:00:51  INFO        IDs not found   : 1
+2026-05-12 19:00:51  INFO      Step 3: Scanning PREDICATION_AUX ...
+2026-05-12 19:00:51  INFO        Trusted roles : ['ADJ', 'COMPLEX', 'VERB']
+2026-05-12 19:00:51  INFO        Dropped roles : PREP INFER SPEC MOD/HEAD
+2026-05-12 19:07:07  INFO        AUX rows scanned        : 130,480,181
+2026-05-12 19:07:07  INFO        Target PRED hits        : 4,223,800
+2026-05-12 19:07:07  INFO        Skipped (dropped role)  : 1,465,544
+2026-05-12 19:07:07  INFO        No sentence found       : 1
+2026-05-12 19:07:07  INFO        Bad / out-of-bounds / truncated : 527
+2026-05-12 19:07:07  INFO        Empty span              : 0
+2026-05-12 19:07:07  INFO        Unique expressions      : 2,970
+2026-05-12 19:07:07  INFO        Role breakdown (target hits only):
+2026-05-12 19:07:07  INFO          KEPT     ADJ             833,675  (kept=833,675  skipped=0)
+2026-05-12 19:07:07  INFO          KEPT     COMPLEX          70,684  (kept=70,684  skipped=0)
+2026-05-12 19:07:07  INFO          SKIPPED  INFER            93,040  (kept=0  skipped=93,040)
+2026-05-12 19:07:07  INFO          SKIPPED  NOM           1,091,997  (kept=0  skipped=1,091,997)
+2026-05-12 19:07:07  INFO          SKIPPED  PREP            280,507  (kept=0  skipped=280,507)
+2026-05-12 19:07:07  INFO          KEPT     VERB          1,853,897  (kept=1,853,897  skipped=0)
+2026-05-12 19:07:09  INFO        Raw library : /home/satyartha.p/Manan/CVD_BERT_phase2/run_final_7/libraries/predicate_expression_library.csv  (2,970 expressions)
+2026-05-12 19:07:09  INFO        Clean library: /home/satyartha.p/Manan/CVD_BERT_phase2/run_final_7/libraries/predicate_expression_library_clean.csv  (813 expressions)
+2026-05-12 19:07:09  INFO        Removed by clean filter: 2,157
+2026-05-12 19:07:11  INFO      =================================================================
+2026-05-12 19:07:11  INFO      S1a COMPLETE
+2026-05-12 19:07:11  INFO        Raw expressions   : 2,970
+2026-05-12 19:07:11  INFO        Clean expressions : 813
+2026-05-12 19:07:11  INFO        Total occurrences : 2,757,728
+2026-05-12 19:07:11  INFO        Median frequency  : 1.0
+2026-05-12 19:07:11  INFO        Elapsed           : 21.0 min
+2026-05-12 19:07:11  INFO        Top 30 clean expressions:
+2026-05-12 19:07:11  INFO             989,246  induced
+2026-05-12 19:07:11  INFO             315,149  caused
+2026-05-12 19:07:11  INFO             134,758  cause
+2026-05-12 19:07:11  INFO             108,306  induce
+2026-05-12 19:07:11  INFO              85,838  causes
+2026-05-12 19:07:11  INFO              76,530  induces
+2026-05-12 19:07:11  INFO              71,974  leading
+2026-05-12 19:07:11  INFO              70,452  resulting
+2026-05-12 19:07:11  INFO              61,465  lead
+2026-05-12 19:07:11  INFO              58,973  causing
+2026-05-12 19:07:11  INFO              54,670  secondary
+2026-05-12 19:07:11  INFO              49,041  resulted
+2026-05-12 19:07:11  INFO              48,779  contribute
+2026-05-12 19:07:11  INFO              48,078  produced
+2026-05-12 19:07:11  INFO              48,039  responsible
+2026-05-12 19:07:11  INFO              42,790  leads
+2026-05-12 19:07:11  INFO              35,945  results
+2026-05-12 19:07:11  INFO              34,288  result
+2026-05-12 19:07:11  INFO              24,876  promotes
+2026-05-12 19:07:11  INFO              24,053  promote
+2026-05-12 19:07:11  INFO              23,582  produce
+2026-05-12 19:07:11  INFO              22,668  led
+2026-05-12 19:07:11  INFO              21,805  predict
+2026-05-12 19:07:11  INFO              21,149  contributes
+2026-05-12 19:07:11  INFO              19,044  increase the risk
+2026-05-12 19:07:11  INFO              16,731  predictive
+2026-05-12 19:07:11  INFO              13,858  triggered
+2026-05-12 19:07:11  INFO              13,611  increases the risk
+2026-05-12 19:07:11  INFO              11,954  as a result
+2026-05-12 19:07:11  INFO              11,836  produces
+2026-05-12 19:07:11  INFO      =================================================================
